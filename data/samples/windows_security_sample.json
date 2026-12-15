@@ -1,0 +1,74 @@
+[
+ {
+  "TimeCreated": "2026-10-28T01:00:00.000Z",
+  "EventID": 4625,
+  "TargetUserName": "user40",
+  "IpAddress": "192.0.2.200",
+  "Computer": "ws-40",
+  "LogonType": 3
+ },
+ {
+  "TimeCreated": "2026-10-28T01:00:20.000Z",
+  "EventID": 4625,
+  "TargetUserName": "user40",
+  "IpAddress": "192.0.2.200",
+  "Computer": "ws-40",
+  "LogonType": 3
+ },
+ {
+  "TimeCreated": "2026-10-28T01:00:40.000Z",
+  "EventID": 4625,
+  "TargetUserName": "user40",
+  "IpAddress": "192.0.2.200",
+  "Computer": "ws-40",
+  "LogonType": 3
+ },
+ {
+  "TimeCreated": "2026-10-28T01:01:00.000Z",
+  "EventID": 4625,
+  "TargetUserName": "user40",
+  "IpAddress": "192.0.2.200",
+  "Computer": "ws-40",
+  "LogonType": 3
+ },
+ {
+  "TimeCreated": "2026-10-28T01:01:20.000Z",
+  "EventID": 4625,
+  "TargetUserName": "user40",
+  "IpAddress": "192.0.2.200",
+  "Computer": "ws-40",
+  "LogonType": 3
+ },
+ {
+  "TimeCreated": "2026-10-28T01:01:40.000Z",
+  "EventID": 4625,
+  "TargetUserName": "user40",
+  "IpAddress": "192.0.2.200",
+  "Computer": "ws-40",
+  "LogonType": 3
+ },
+ {
+  "TimeCreated": "2026-10-28T01:02:00.000Z",
+  "EventID": 4625,
+  "TargetUserName": "user40",
+  "IpAddress": "192.0.2.200",
+  "Computer": "ws-40",
+  "LogonType": 3
+ },
+ {
+  "TimeCreated": "2026-10-28T01:02:20.000Z",
+  "EventID": 4625,
+  "TargetUserName": "user40",
+  "IpAddress": "192.0.2.200",
+  "Computer": "ws-40",
+  "LogonType": 3
+ },
+ {
+  "TimeCreated": "2026-10-28T01:03:20.000Z",
+  "EventID": 4624,
+  "TargetUserName": "user40",
+  "IpAddress": "192.0.2.200",
+  "Computer": "ws-40",
+  "LogonType": 3
+ }
+]

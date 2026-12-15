@@ -1,0 +1,17 @@
+{
+  "file": "data/samples/demo_auth_logs.csv",
+  "total_records": 3601,
+  "expected_rejected": 4,
+  "expected_rejections": {
+    "unparseable_timestamp": 1,
+    "missing_user": 1,
+    "missing_timestamp": 1,
+    "column_count_mismatch": 1
+  },
+  "expected_duplicates_in_file": 2,
+  "expected_accepted_on_empty_db": 3595,
+  "expected_flags": {
+    "invalid_src_ip": 1
+  },
+  "note": "Synthetic file. Malformed rows were injected deliberately to exercise validation."
+}

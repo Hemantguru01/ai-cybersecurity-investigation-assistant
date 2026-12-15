@@ -1,0 +1,193 @@
+{
+  "curated_cases": {
+    "total": 9,
+    "correct": 9,
+    "results": [
+      {
+        "name": "same account, close in time -> one incident",
+        "expected": [
+          [
+            "a1",
+            "a2"
+          ]
+        ],
+        "got": [
+          [
+            "a1",
+            "a2"
+          ]
+        ],
+        "correct": true
+      },
+      {
+        "name": "different accounts and IPs at the same time -> separate",
+        "expected": [
+          [
+            "a1"
+          ],
+          [
+            "a2"
+          ]
+        ],
+        "got": [
+          [
+            "a1"
+          ],
+          [
+            "a2"
+          ]
+        ],
+        "correct": true
+      },
+      {
+        "name": "same account, 5 hours apart, different IPs -> separate",
+        "expected": [
+          [
+            "a1"
+          ],
+          [
+            "a2"
+          ]
+        ],
+        "got": [
+          [
+            "a1"
+          ],
+          [
+            "a2"
+          ]
+        ],
+        "correct": true
+      },
+      {
+        "name": "same account and IP, 10 hours apart -> strong link",
+        "expected": [
+          [
+            "a1",
+            "a2"
+          ]
+        ],
+        "got": [
+          [
+            "a1",
+            "a2"
+          ]
+        ],
+        "correct": true
+      },
+      {
+        "name": "spray links to a later alert from the same IP but not to targeted accounts",
+        "expected": [
+          [
+            "a1"
+          ],
+          [
+            "a2",
+            "s1"
+          ]
+        ],
+        "got": [
+          [
+            "a1"
+          ],
+          [
+            "a2",
+            "s1"
+          ]
+        ],
+        "correct": true
+      },
+      {
+        "name": "transitive chain via shared account then shared IP",
+        "expected": [
+          [
+            "a1",
+            "a2",
+            "a3"
+          ]
+        ],
+        "got": [
+          [
+            "a1",
+            "a2",
+            "a3"
+          ]
+        ],
+        "correct": true
+      },
+      {
+        "name": "system alerts on the same host within an hour, no account",
+        "expected": [
+          [
+            "s1",
+            "s2"
+          ]
+        ],
+        "got": [
+          [
+            "s1",
+            "s2"
+          ]
+        ],
+        "correct": true
+      },
+      {
+        "name": "generic 'system' account never links",
+        "expected": [
+          [
+            "s1"
+          ],
+          [
+            "s2"
+          ]
+        ],
+        "got": [
+          [
+            "s1"
+          ],
+          [
+            "s2"
+          ]
+        ],
+        "correct": true
+      },
+      {
+        "name": "port scan and unrelated auth alert at the same time -> separate",
+        "expected": [
+          [
+            "a1"
+          ],
+          [
+            "n1"
+          ]
+        ],
+        "got": [
+          [
+            "a1"
+          ],
+          [
+            "n1"
+          ]
+        ],
+        "correct": true
+      }
+    ]
+  },
+  "synthetic_scenarios": {
+    "scenarios_in_manifest": 19,
+    "scenario_instances_with_alerts": 15,
+    "instances_in_single_incident": 15,
+    "fragmented_instances": {},
+    "incidents_total": 31,
+    "incidents_mixing_different_malicious_scenarios": 1,
+    "mixed_scenario_label_sets": [
+      [
+        "brute_force_success",
+        "compromise_chain"
+      ]
+    ],
+    "mixed_note": "The generator labels the first stage of 'compromise_chain' as 'brute_force_success' (it reuses the brute_force helper), so that pair is one injected attack chain.",
+    "incidents_mixing_benign_and_malicious_alerts": 0,
+    "note": "Scenario instance = (scenario name, date of first alert). ML scoring disabled for this check."
+  }
+}

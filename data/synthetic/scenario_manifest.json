@@ -1,0 +1,334 @@
+{
+  "generator": "scripts/generate_synthetic_data.py",
+  "seed": 42,
+  "synthetic": true,
+  "start": "2026-10-01T00:00:00+00:00",
+  "days": 28,
+  "scenarios": [
+    {
+      "scenario": "brute_force",
+      "start": "2026-10-04T14:48:00Z",
+      "end": "2026-10-04T14:56:08Z",
+      "entities": {
+        "user": "user07",
+        "src_ip": "192.0.2.10"
+      },
+      "expected_rules": [
+        "AUTH-001"
+      ],
+      "description": "30 failed logins against user07 from 192.0.2.10"
+    },
+    {
+      "scenario": "password_spray",
+      "start": "2026-10-06T10:18:00Z",
+      "end": "2026-10-06T10:26:14Z",
+      "entities": {
+        "src_ip": "192.0.2.45",
+        "users": [
+          "user01",
+          "user02",
+          "user03",
+          "user04",
+          "user05",
+          "user06",
+          "user07",
+          "user08",
+          "user09",
+          "user10",
+          "user11",
+          "user12",
+          "user13",
+          "user14",
+          "user15",
+          "user16",
+          "user17",
+          "user18"
+        ]
+      },
+      "expected_rules": [
+        "AUTH-002"
+      ],
+      "description": "One source IP attempted 18 accounts once each"
+    },
+    {
+      "scenario": "low_and_slow_bruteforce",
+      "start": "2026-10-07T08:05:00Z",
+      "end": "2026-10-07T18:15:28Z",
+      "entities": {
+        "user": "user30",
+        "src_ip": "192.0.2.90"
+      },
+      "expected_rules": [],
+      "description": "24 failures spaced ~25 min apart (designed to stay under rule thresholds)"
+    },
+    {
+      "scenario": "distributed_credential_attack",
+      "start": "2026-10-09T15:01:00Z",
+      "end": "2026-10-09T15:29:00Z",
+      "entities": {
+        "user": "user20",
+        "src_ips": [
+          "192.0.2.101",
+          "192.0.2.102",
+          "192.0.2.103",
+          "192.0.2.104",
+          "192.0.2.105",
+          "192.0.2.106"
+        ]
+      },
+      "expected_rules": [
+        "AUTH-003"
+      ],
+      "description": "user20 targeted from 6 distinct IPs within ~28 min"
+    },
+    {
+      "scenario": "brute_force",
+      "start": "2026-10-11T09:11:00Z",
+      "end": "2026-10-11T09:18:50Z",
+      "entities": {
+        "user": "user15",
+        "src_ip": "192.0.2.11"
+      },
+      "expected_rules": [
+        "AUTH-001"
+      ],
+      "description": "18 failed logins against user15 from 192.0.2.11"
+    },
+    {
+      "scenario": "internal_port_scan",
+      "start": "2026-10-12T16:12:00Z",
+      "end": "2026-10-12T16:14:20Z",
+      "entities": {
+        "src_ip": "10.0.9.99",
+        "dst_ip": "10.0.10.5"
+      },
+      "expected_rules": [
+        "NET-001"
+      ],
+      "description": "10.0.9.99 connected to 140 distinct ports on 10.0.10.5 in ~2.5 minutes"
+    },
+    {
+      "scenario": "password_spray",
+      "start": "2026-10-14T11:26:00Z",
+      "end": "2026-10-14T11:35:54Z",
+      "entities": {
+        "src_ip": "192.0.2.46",
+        "users": [
+          "user11",
+          "user12",
+          "user13",
+          "user14",
+          "user15",
+          "user16",
+          "user17",
+          "user18",
+          "user19",
+          "user20",
+          "user21",
+          "user22",
+          "user23",
+          "user24",
+          "user25",
+          "user26",
+          "user27",
+          "user28",
+          "user29",
+          "user30"
+        ]
+      },
+      "expected_rules": [
+        "AUTH-002"
+      ],
+      "description": "One source IP attempted 20 accounts once each"
+    },
+    {
+      "scenario": "off_hours_new_ip_login",
+      "start": "2026-10-15T02:37:00Z",
+      "end": "2026-10-15T03:27:00Z",
+      "entities": {
+        "user": "user05",
+        "src_ip": "192.0.2.150"
+      },
+      "expected_rules": [
+        "AUTH-004"
+      ],
+      "description": "Successful login at 02:37 UTC from a never-seen IP for a day-shift user"
+    },
+    {
+      "scenario": "distributed_credential_attack",
+      "start": "2026-10-17T14:07:00Z",
+      "end": "2026-10-17T14:24:00Z",
+      "entities": {
+        "user": "user22",
+        "src_ips": [
+          "192.0.2.111",
+          "192.0.2.112",
+          "192.0.2.113",
+          "192.0.2.114",
+          "192.0.2.115"
+        ]
+      },
+      "expected_rules": [
+        "AUTH-003"
+      ],
+      "description": "user22 targeted from 5 distinct IPs within ~17 min"
+    },
+    {
+      "scenario": "low_and_slow_bruteforce",
+      "start": "2026-10-19T08:05:00Z",
+      "end": "2026-10-19T18:18:40Z",
+      "entities": {
+        "user": "user31",
+        "src_ip": "192.0.2.91"
+      },
+      "expected_rules": [],
+      "description": "24 failures spaced ~25 min apart (designed to stay under rule thresholds)"
+    },
+    {
+      "scenario": "brute_force",
+      "start": "2026-10-20T11:31:00Z",
+      "end": "2026-10-20T11:38:49Z",
+      "entities": {
+        "user": "user09",
+        "src_ip": "192.0.2.12"
+      },
+      "expected_rules": [
+        "AUTH-001"
+      ],
+      "description": "26 failed logins against user09 from 192.0.2.12"
+    },
+    {
+      "scenario": "brute_force_success",
+      "start": "2026-10-21T13:03:00Z",
+      "end": "2026-10-21T13:11:57Z",
+      "entities": {
+        "user": "user12",
+        "src_ip": "192.0.2.23"
+      },
+      "expected_rules": [
+        "AUTH-001",
+        "AUTH-005"
+      ],
+      "description": "22 failed logins against user12 from 192.0.2.23 followed by a success"
+    },
+    {
+      "scenario": "compromise_chain",
+      "start": "2026-10-21T13:11:57Z",
+      "end": "2026-10-22T03:26:00Z",
+      "entities": {
+        "user": "user12",
+        "src_ip": "192.0.2.23"
+      },
+      "expected_rules": [
+        "AUTH-001",
+        "AUTH-005",
+        "AUTH-004",
+        "SYS-001"
+      ],
+      "description": "Brute force, successful login, next-day 03:05 access, privileged-group change and audit log clearing"
+    },
+    {
+      "scenario": "password_spray",
+      "start": "2026-10-23T10:16:00Z",
+      "end": "2026-10-23T10:25:18Z",
+      "entities": {
+        "src_ip": "192.0.2.47",
+        "users": [
+          "user21",
+          "user22",
+          "user23",
+          "user24",
+          "user25",
+          "user26",
+          "user27",
+          "user28",
+          "user29",
+          "user30",
+          "user31",
+          "user32",
+          "user33",
+          "user34",
+          "user35",
+          "user36",
+          "user37",
+          "user38",
+          "user39",
+          "user40"
+        ]
+      },
+      "expected_rules": [
+        "AUTH-002"
+      ],
+      "description": "One source IP attempted 20 accounts once each"
+    },
+    {
+      "scenario": "off_hours_new_ip_login",
+      "start": "2026-10-24T02:37:00Z",
+      "end": "2026-10-24T03:27:00Z",
+      "entities": {
+        "user": "user25",
+        "src_ip": "192.0.2.77"
+      },
+      "expected_rules": [
+        "AUTH-004"
+      ],
+      "description": "Successful login at 02:37 UTC from a never-seen IP for a day-shift user"
+    },
+    {
+      "scenario": "distributed_credential_attack",
+      "start": "2026-10-25T13:19:00Z",
+      "end": "2026-10-25T13:29:00Z",
+      "entities": {
+        "user": "user18",
+        "src_ips": [
+          "192.0.2.121",
+          "192.0.2.122",
+          "192.0.2.123",
+          "192.0.2.124"
+        ]
+      },
+      "expected_rules": [
+        "AUTH-003"
+      ],
+      "description": "user18 targeted from 4 distinct IPs within ~10 min"
+    },
+    {
+      "scenario": "internal_port_scan",
+      "start": "2026-10-26T15:12:00Z",
+      "end": "2026-10-26T15:14:20Z",
+      "entities": {
+        "src_ip": "10.0.9.98",
+        "dst_ip": "10.0.10.6"
+      },
+      "expected_rules": [
+        "NET-001"
+      ],
+      "description": "10.0.9.98 connected to 140 distinct ports on 10.0.10.6 in ~2.5 minutes"
+    },
+    {
+      "scenario": "low_and_slow_bruteforce",
+      "start": "2026-10-27T08:05:00Z",
+      "end": "2026-10-27T18:17:09Z",
+      "entities": {
+        "user": "user32",
+        "src_ip": "192.0.2.92"
+      },
+      "expected_rules": [],
+      "description": "24 failures spaced ~25 min apart (designed to stay under rule thresholds)"
+    },
+    {
+      "scenario": "brute_force_success",
+      "start": "2026-10-27T16:07:00Z",
+      "end": "2026-10-27T16:14:21Z",
+      "entities": {
+        "user": "user27",
+        "src_ip": "192.0.2.13"
+      },
+      "expected_rules": [
+        "AUTH-001",
+        "AUTH-005"
+      ],
+      "description": "35 failed logins against user27 from 192.0.2.13 followed by a success"
+    }
+  ]
+}

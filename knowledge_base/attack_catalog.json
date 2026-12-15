@@ -1,0 +1,6537 @@
+{
+ "source": "MITRE ATT&CK Enterprise (STIX 2.1)",
+ "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack-20.1.json",
+ "sha256": "539a843a7b53ed9749740b2123dddae3726b1a4831841c32aca740b011b910b5",
+ "notice": "© The MITRE Corporation. This work is reproduced and distributed with the permission of The MITRE Corporation. Used under the ATT&CK Terms of Use.",
+ "techniques": {
+  "T1001": {
+   "name": "Data Obfuscation",
+   "full_name": "Data Obfuscation",
+   "url": "https://attack.mitre.org/techniques/T1001",
+   "tactics": [
+    "command-and-control"
+   ],
+   "is_subtechnique": false
+  },
+  "T1001.001": {
+   "name": "Junk Data",
+   "full_name": "Data Obfuscation: Junk Data",
+   "url": "https://attack.mitre.org/techniques/T1001/001",
+   "tactics": [
+    "command-and-control"
+   ],
+   "is_subtechnique": true
+  },
+  "T1001.002": {
+   "name": "Steganography",
+   "full_name": "Data Obfuscation: Steganography",
+   "url": "https://attack.mitre.org/techniques/T1001/002",
+   "tactics": [
+    "command-and-control"
+   ],
+   "is_subtechnique": true
+  },
+  "T1001.003": {
+   "name": "Protocol or Service Impersonation",
+   "full_name": "Data Obfuscation: Protocol or Service Impersonation",
+   "url": "https://attack.mitre.org/techniques/T1001/003",
+   "tactics": [
+    "command-and-control"
+   ],
+   "is_subtechnique": true
+  },
+  "T1003": {
+   "name": "OS Credential Dumping",
+   "full_name": "OS Credential Dumping",
+   "url": "https://attack.mitre.org/techniques/T1003",
+   "tactics": [
+    "credential-access"
+   ],
+   "is_subtechnique": false
+  },
+  "T1003.001": {
+   "name": "LSASS Memory",
+   "full_name": "OS Credential Dumping: LSASS Memory",
+   "url": "https://attack.mitre.org/techniques/T1003/001",
+   "tactics": [
+    "credential-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1003.002": {
+   "name": "Security Account Manager",
+   "full_name": "OS Credential Dumping: Security Account Manager",
+   "url": "https://attack.mitre.org/techniques/T1003/002",
+   "tactics": [
+    "credential-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1003.003": {
+   "name": "NTDS",
+   "full_name": "OS Credential Dumping: NTDS",
+   "url": "https://attack.mitre.org/techniques/T1003/003",
+   "tactics": [
+    "credential-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1003.004": {
+   "name": "LSA Secrets",
+   "full_name": "OS Credential Dumping: LSA Secrets",
+   "url": "https://attack.mitre.org/techniques/T1003/004",
+   "tactics": [
+    "credential-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1003.005": {
+   "name": "Cached Domain Credentials",
+   "full_name": "OS Credential Dumping: Cached Domain Credentials",
+   "url": "https://attack.mitre.org/techniques/T1003/005",
+   "tactics": [
+    "credential-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1003.006": {
+   "name": "DCSync",
+   "full_name": "OS Credential Dumping: DCSync",
+   "url": "https://attack.mitre.org/techniques/T1003/006",
+   "tactics": [
+    "credential-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1003.007": {
+   "name": "Proc Filesystem",
+   "full_name": "OS Credential Dumping: Proc Filesystem",
+   "url": "https://attack.mitre.org/techniques/T1003/007",
+   "tactics": [
+    "credential-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1003.008": {
+   "name": "/etc/passwd and /etc/shadow",
+   "full_name": "OS Credential Dumping: /etc/passwd and /etc/shadow",
+   "url": "https://attack.mitre.org/techniques/T1003/008",
+   "tactics": [
+    "credential-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1005": {
+   "name": "Data from Local System",
+   "full_name": "Data from Local System",
+   "url": "https://attack.mitre.org/techniques/T1005",
+   "tactics": [
+    "collection"
+   ],
+   "is_subtechnique": false
+  },
+  "T1006": {
+   "name": "Direct Volume Access",
+   "full_name": "Direct Volume Access",
+   "url": "https://attack.mitre.org/techniques/T1006",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": false
+  },
+  "T1007": {
+   "name": "System Service Discovery",
+   "full_name": "System Service Discovery",
+   "url": "https://attack.mitre.org/techniques/T1007",
+   "tactics": [
+    "discovery"
+   ],
+   "is_subtechnique": false
+  },
+  "T1008": {
+   "name": "Fallback Channels",
+   "full_name": "Fallback Channels",
+   "url": "https://attack.mitre.org/techniques/T1008",
+   "tactics": [
+    "command-and-control"
+   ],
+   "is_subtechnique": false
+  },
+  "T1010": {
+   "name": "Application Window Discovery",
+   "full_name": "Application Window Discovery",
+   "url": "https://attack.mitre.org/techniques/T1010",
+   "tactics": [
+    "discovery"
+   ],
+   "is_subtechnique": false
+  },
+  "T1011": {
+   "name": "Exfiltration Over Other Network Medium",
+   "full_name": "Exfiltration Over Other Network Medium",
+   "url": "https://attack.mitre.org/techniques/T1011",
+   "tactics": [
+    "exfiltration"
+   ],
+   "is_subtechnique": false
+  },
+  "T1011.001": {
+   "name": "Exfiltration Over Bluetooth",
+   "full_name": "Exfiltration Over Other Network Medium: Exfiltration Over Bluetooth",
+   "url": "https://attack.mitre.org/techniques/T1011/001",
+   "tactics": [
+    "exfiltration"
+   ],
+   "is_subtechnique": true
+  },
+  "T1012": {
+   "name": "Query Registry",
+   "full_name": "Query Registry",
+   "url": "https://attack.mitre.org/techniques/T1012",
+   "tactics": [
+    "discovery"
+   ],
+   "is_subtechnique": false
+  },
+  "T1014": {
+   "name": "Rootkit",
+   "full_name": "Rootkit",
+   "url": "https://attack.mitre.org/techniques/T1014",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": false
+  },
+  "T1016": {
+   "name": "System Network Configuration Discovery",
+   "full_name": "System Network Configuration Discovery",
+   "url": "https://attack.mitre.org/techniques/T1016",
+   "tactics": [
+    "discovery"
+   ],
+   "is_subtechnique": false
+  },
+  "T1016.001": {
+   "name": "Internet Connection Discovery",
+   "full_name": "System Network Configuration Discovery: Internet Connection Discovery",
+   "url": "https://attack.mitre.org/techniques/T1016/001",
+   "tactics": [
+    "discovery"
+   ],
+   "is_subtechnique": true
+  },
+  "T1016.002": {
+   "name": "Wi-Fi Discovery",
+   "full_name": "System Network Configuration Discovery: Wi-Fi Discovery",
+   "url": "https://attack.mitre.org/techniques/T1016/002",
+   "tactics": [
+    "discovery"
+   ],
+   "is_subtechnique": true
+  },
+  "T1018": {
+   "name": "Remote System Discovery",
+   "full_name": "Remote System Discovery",
+   "url": "https://attack.mitre.org/techniques/T1018",
+   "tactics": [
+    "discovery"
+   ],
+   "is_subtechnique": false
+  },
+  "T1020": {
+   "name": "Automated Exfiltration",
+   "full_name": "Automated Exfiltration",
+   "url": "https://attack.mitre.org/techniques/T1020",
+   "tactics": [
+    "exfiltration"
+   ],
+   "is_subtechnique": false
+  },
+  "T1020.001": {
+   "name": "Traffic Duplication",
+   "full_name": "Automated Exfiltration: Traffic Duplication",
+   "url": "https://attack.mitre.org/techniques/T1020/001",
+   "tactics": [
+    "exfiltration"
+   ],
+   "is_subtechnique": true
+  },
+  "T1021": {
+   "name": "Remote Services",
+   "full_name": "Remote Services",
+   "url": "https://attack.mitre.org/techniques/T1021",
+   "tactics": [
+    "lateral-movement"
+   ],
+   "is_subtechnique": false
+  },
+  "T1021.001": {
+   "name": "Remote Desktop Protocol",
+   "full_name": "Remote Services: Remote Desktop Protocol",
+   "url": "https://attack.mitre.org/techniques/T1021/001",
+   "tactics": [
+    "lateral-movement"
+   ],
+   "is_subtechnique": true
+  },
+  "T1021.002": {
+   "name": "SMB/Windows Admin Shares",
+   "full_name": "Remote Services: SMB/Windows Admin Shares",
+   "url": "https://attack.mitre.org/techniques/T1021/002",
+   "tactics": [
+    "lateral-movement"
+   ],
+   "is_subtechnique": true
+  },
+  "T1021.003": {
+   "name": "Distributed Component Object Model",
+   "full_name": "Remote Services: Distributed Component Object Model",
+   "url": "https://attack.mitre.org/techniques/T1021/003",
+   "tactics": [
+    "lateral-movement"
+   ],
+   "is_subtechnique": true
+  },
+  "T1021.004": {
+   "name": "SSH",
+   "full_name": "Remote Services: SSH",
+   "url": "https://attack.mitre.org/techniques/T1021/004",
+   "tactics": [
+    "lateral-movement"
+   ],
+   "is_subtechnique": true
+  },
+  "T1021.005": {
+   "name": "VNC",
+   "full_name": "Remote Services: VNC",
+   "url": "https://attack.mitre.org/techniques/T1021/005",
+   "tactics": [
+    "lateral-movement"
+   ],
+   "is_subtechnique": true
+  },
+  "T1021.006": {
+   "name": "Windows Remote Management",
+   "full_name": "Remote Services: Windows Remote Management",
+   "url": "https://attack.mitre.org/techniques/T1021/006",
+   "tactics": [
+    "lateral-movement"
+   ],
+   "is_subtechnique": true
+  },
+  "T1021.007": {
+   "name": "Cloud Services",
+   "full_name": "Remote Services: Cloud Services",
+   "url": "https://attack.mitre.org/techniques/T1021/007",
+   "tactics": [
+    "lateral-movement"
+   ],
+   "is_subtechnique": true
+  },
+  "T1021.008": {
+   "name": "Direct Cloud VM Connections",
+   "full_name": "Remote Services: Direct Cloud VM Connections",
+   "url": "https://attack.mitre.org/techniques/T1021/008",
+   "tactics": [
+    "lateral-movement"
+   ],
+   "is_subtechnique": true
+  },
+  "T1025": {
+   "name": "Data from Removable Media",
+   "full_name": "Data from Removable Media",
+   "url": "https://attack.mitre.org/techniques/T1025",
+   "tactics": [
+    "collection"
+   ],
+   "is_subtechnique": false
+  },
+  "T1027": {
+   "name": "Obfuscated Files or Information",
+   "full_name": "Obfuscated Files or Information",
+   "url": "https://attack.mitre.org/techniques/T1027",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": false
+  },
+  "T1027.001": {
+   "name": "Binary Padding",
+   "full_name": "Obfuscated Files or Information: Binary Padding",
+   "url": "https://attack.mitre.org/techniques/T1027/001",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1027.002": {
+   "name": "Software Packing",
+   "full_name": "Obfuscated Files or Information: Software Packing",
+   "url": "https://attack.mitre.org/techniques/T1027/002",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1027.003": {
+   "name": "Steganography",
+   "full_name": "Obfuscated Files or Information: Steganography",
+   "url": "https://attack.mitre.org/techniques/T1027/003",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1027.004": {
+   "name": "Compile After Delivery",
+   "full_name": "Obfuscated Files or Information: Compile After Delivery",
+   "url": "https://attack.mitre.org/techniques/T1027/004",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1027.005": {
+   "name": "Indicator Removal from Tools",
+   "full_name": "Obfuscated Files or Information: Indicator Removal from Tools",
+   "url": "https://attack.mitre.org/techniques/T1027/005",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1027.006": {
+   "name": "HTML Smuggling",
+   "full_name": "Obfuscated Files or Information: HTML Smuggling",
+   "url": "https://attack.mitre.org/techniques/T1027/006",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1027.007": {
+   "name": "Dynamic API Resolution",
+   "full_name": "Obfuscated Files or Information: Dynamic API Resolution",
+   "url": "https://attack.mitre.org/techniques/T1027/007",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1027.008": {
+   "name": "Stripped Payloads",
+   "full_name": "Obfuscated Files or Information: Stripped Payloads",
+   "url": "https://attack.mitre.org/techniques/T1027/008",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1027.009": {
+   "name": "Embedded Payloads",
+   "full_name": "Obfuscated Files or Information: Embedded Payloads",
+   "url": "https://attack.mitre.org/techniques/T1027/009",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1027.010": {
+   "name": "Command Obfuscation",
+   "full_name": "Obfuscated Files or Information: Command Obfuscation",
+   "url": "https://attack.mitre.org/techniques/T1027/010",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1027.011": {
+   "name": "Fileless Storage",
+   "full_name": "Obfuscated Files or Information: Fileless Storage",
+   "url": "https://attack.mitre.org/techniques/T1027/011",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1027.012": {
+   "name": "LNK Icon Smuggling",
+   "full_name": "Obfuscated Files or Information: LNK Icon Smuggling",
+   "url": "https://attack.mitre.org/techniques/T1027/012",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1027.013": {
+   "name": "Encrypted/Encoded File",
+   "full_name": "Obfuscated Files or Information: Encrypted/Encoded File",
+   "url": "https://attack.mitre.org/techniques/T1027/013",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1027.014": {
+   "name": "Polymorphic Code",
+   "full_name": "Obfuscated Files or Information: Polymorphic Code",
+   "url": "https://attack.mitre.org/techniques/T1027/014",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1027.015": {
+   "name": "Compression",
+   "full_name": "Obfuscated Files or Information: Compression",
+   "url": "https://attack.mitre.org/techniques/T1027/015",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1027.016": {
+   "name": "Junk Code Insertion",
+   "full_name": "Obfuscated Files or Information: Junk Code Insertion",
+   "url": "https://attack.mitre.org/techniques/T1027/016",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1027.017": {
+   "name": "SVG Smuggling",
+   "full_name": "Obfuscated Files or Information: SVG Smuggling",
+   "url": "https://attack.mitre.org/techniques/T1027/017",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1027.018": {
+   "name": "Invisible Unicode",
+   "full_name": "Obfuscated Files or Information: Invisible Unicode",
+   "url": "https://attack.mitre.org/techniques/T1027/018",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1029": {
+   "name": "Scheduled Transfer",
+   "full_name": "Scheduled Transfer",
+   "url": "https://attack.mitre.org/techniques/T1029",
+   "tactics": [
+    "exfiltration"
+   ],
+   "is_subtechnique": false
+  },
+  "T1030": {
+   "name": "Data Transfer Size Limits",
+   "full_name": "Data Transfer Size Limits",
+   "url": "https://attack.mitre.org/techniques/T1030",
+   "tactics": [
+    "exfiltration"
+   ],
+   "is_subtechnique": false
+  },
+  "T1033": {
+   "name": "System Owner/User Discovery",
+   "full_name": "System Owner/User Discovery",
+   "url": "https://attack.mitre.org/techniques/T1033",
+   "tactics": [
+    "discovery"
+   ],
+   "is_subtechnique": false
+  },
+  "T1036": {
+   "name": "Masquerading",
+   "full_name": "Masquerading",
+   "url": "https://attack.mitre.org/techniques/T1036",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": false
+  },
+  "T1036.001": {
+   "name": "Invalid Code Signature",
+   "full_name": "Masquerading: Invalid Code Signature",
+   "url": "https://attack.mitre.org/techniques/T1036/001",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1036.002": {
+   "name": "Right-to-Left Override",
+   "full_name": "Masquerading: Right-to-Left Override",
+   "url": "https://attack.mitre.org/techniques/T1036/002",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1036.003": {
+   "name": "Rename Legitimate Utilities",
+   "full_name": "Masquerading: Rename Legitimate Utilities",
+   "url": "https://attack.mitre.org/techniques/T1036/003",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1036.004": {
+   "name": "Masquerade Task or Service",
+   "full_name": "Masquerading: Masquerade Task or Service",
+   "url": "https://attack.mitre.org/techniques/T1036/004",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1036.005": {
+   "name": "Match Legitimate Resource Name or Location",
+   "full_name": "Masquerading: Match Legitimate Resource Name or Location",
+   "url": "https://attack.mitre.org/techniques/T1036/005",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1036.006": {
+   "name": "Space after Filename",
+   "full_name": "Masquerading: Space after Filename",
+   "url": "https://attack.mitre.org/techniques/T1036/006",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1036.007": {
+   "name": "Double File Extension",
+   "full_name": "Masquerading: Double File Extension",
+   "url": "https://attack.mitre.org/techniques/T1036/007",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1036.008": {
+   "name": "Masquerade File Type",
+   "full_name": "Masquerading: Masquerade File Type",
+   "url": "https://attack.mitre.org/techniques/T1036/008",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1036.009": {
+   "name": "Break Process Trees",
+   "full_name": "Masquerading: Break Process Trees",
+   "url": "https://attack.mitre.org/techniques/T1036/009",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1036.010": {
+   "name": "Masquerade Account Name",
+   "full_name": "Masquerading: Masquerade Account Name",
+   "url": "https://attack.mitre.org/techniques/T1036/010",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1036.011": {
+   "name": "Overwrite Process Arguments",
+   "full_name": "Masquerading: Overwrite Process Arguments",
+   "url": "https://attack.mitre.org/techniques/T1036/011",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1036.012": {
+   "name": "Browser Fingerprint",
+   "full_name": "Masquerading: Browser Fingerprint",
+   "url": "https://attack.mitre.org/techniques/T1036/012",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1037": {
+   "name": "Boot or Logon Initialization Scripts",
+   "full_name": "Boot or Logon Initialization Scripts",
+   "url": "https://attack.mitre.org/techniques/T1037",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": false
+  },
+  "T1037.001": {
+   "name": "Logon Script (Windows)",
+   "full_name": "Boot or Logon Initialization Scripts: Logon Script (Windows)",
+   "url": "https://attack.mitre.org/techniques/T1037/001",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1037.002": {
+   "name": "Login Hook",
+   "full_name": "Boot or Logon Initialization Scripts: Login Hook",
+   "url": "https://attack.mitre.org/techniques/T1037/002",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1037.003": {
+   "name": "Network Logon Script",
+   "full_name": "Boot or Logon Initialization Scripts: Network Logon Script",
+   "url": "https://attack.mitre.org/techniques/T1037/003",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1037.004": {
+   "name": "RC Scripts",
+   "full_name": "Boot or Logon Initialization Scripts: RC Scripts",
+   "url": "https://attack.mitre.org/techniques/T1037/004",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1037.005": {
+   "name": "Startup Items",
+   "full_name": "Boot or Logon Initialization Scripts: Startup Items",
+   "url": "https://attack.mitre.org/techniques/T1037/005",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1039": {
+   "name": "Data from Network Shared Drive",
+   "full_name": "Data from Network Shared Drive",
+   "url": "https://attack.mitre.org/techniques/T1039",
+   "tactics": [
+    "collection"
+   ],
+   "is_subtechnique": false
+  },
+  "T1040": {
+   "name": "Network Sniffing",
+   "full_name": "Network Sniffing",
+   "url": "https://attack.mitre.org/techniques/T1040",
+   "tactics": [
+    "credential-access",
+    "discovery"
+   ],
+   "is_subtechnique": false
+  },
+  "T1041": {
+   "name": "Exfiltration Over C2 Channel",
+   "full_name": "Exfiltration Over C2 Channel",
+   "url": "https://attack.mitre.org/techniques/T1041",
+   "tactics": [
+    "exfiltration"
+   ],
+   "is_subtechnique": false
+  },
+  "T1046": {
+   "name": "Network Service Discovery",
+   "full_name": "Network Service Discovery",
+   "url": "https://attack.mitre.org/techniques/T1046",
+   "tactics": [
+    "discovery"
+   ],
+   "is_subtechnique": false
+  },
+  "T1047": {
+   "name": "Windows Management Instrumentation",
+   "full_name": "Windows Management Instrumentation",
+   "url": "https://attack.mitre.org/techniques/T1047",
+   "tactics": [
+    "execution"
+   ],
+   "is_subtechnique": false
+  },
+  "T1048": {
+   "name": "Exfiltration Over Alternative Protocol",
+   "full_name": "Exfiltration Over Alternative Protocol",
+   "url": "https://attack.mitre.org/techniques/T1048",
+   "tactics": [
+    "exfiltration"
+   ],
+   "is_subtechnique": false
+  },
+  "T1048.001": {
+   "name": "Exfiltration Over Symmetric Encrypted Non-C2 Protocol",
+   "full_name": "Exfiltration Over Alternative Protocol: Exfiltration Over Symmetric Encrypted Non-C2 Protocol",
+   "url": "https://attack.mitre.org/techniques/T1048/001",
+   "tactics": [
+    "exfiltration"
+   ],
+   "is_subtechnique": true
+  },
+  "T1048.002": {
+   "name": "Exfiltration Over Asymmetric Encrypted Non-C2 Protocol",
+   "full_name": "Exfiltration Over Alternative Protocol: Exfiltration Over Asymmetric Encrypted Non-C2 Protocol",
+   "url": "https://attack.mitre.org/techniques/T1048/002",
+   "tactics": [
+    "exfiltration"
+   ],
+   "is_subtechnique": true
+  },
+  "T1048.003": {
+   "name": "Exfiltration Over Unencrypted Non-C2 Protocol",
+   "full_name": "Exfiltration Over Alternative Protocol: Exfiltration Over Unencrypted Non-C2 Protocol",
+   "url": "https://attack.mitre.org/techniques/T1048/003",
+   "tactics": [
+    "exfiltration"
+   ],
+   "is_subtechnique": true
+  },
+  "T1049": {
+   "name": "System Network Connections Discovery",
+   "full_name": "System Network Connections Discovery",
+   "url": "https://attack.mitre.org/techniques/T1049",
+   "tactics": [
+    "discovery"
+   ],
+   "is_subtechnique": false
+  },
+  "T1052": {
+   "name": "Exfiltration Over Physical Medium",
+   "full_name": "Exfiltration Over Physical Medium",
+   "url": "https://attack.mitre.org/techniques/T1052",
+   "tactics": [
+    "exfiltration"
+   ],
+   "is_subtechnique": false
+  },
+  "T1052.001": {
+   "name": "Exfiltration over USB",
+   "full_name": "Exfiltration Over Physical Medium: Exfiltration over USB",
+   "url": "https://attack.mitre.org/techniques/T1052/001",
+   "tactics": [
+    "exfiltration"
+   ],
+   "is_subtechnique": true
+  },
+  "T1053": {
+   "name": "Scheduled Task/Job",
+   "full_name": "Scheduled Task/Job",
+   "url": "https://attack.mitre.org/techniques/T1053",
+   "tactics": [
+    "execution",
+    "persistence",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": false
+  },
+  "T1053.002": {
+   "name": "At",
+   "full_name": "Scheduled Task/Job: At",
+   "url": "https://attack.mitre.org/techniques/T1053/002",
+   "tactics": [
+    "execution",
+    "persistence",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1053.003": {
+   "name": "Cron",
+   "full_name": "Scheduled Task/Job: Cron",
+   "url": "https://attack.mitre.org/techniques/T1053/003",
+   "tactics": [
+    "execution",
+    "persistence",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1053.005": {
+   "name": "Scheduled Task",
+   "full_name": "Scheduled Task/Job: Scheduled Task",
+   "url": "https://attack.mitre.org/techniques/T1053/005",
+   "tactics": [
+    "execution",
+    "persistence",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1053.006": {
+   "name": "Systemd Timers",
+   "full_name": "Scheduled Task/Job: Systemd Timers",
+   "url": "https://attack.mitre.org/techniques/T1053/006",
+   "tactics": [
+    "execution",
+    "persistence",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1053.007": {
+   "name": "Container Orchestration Job",
+   "full_name": "Scheduled Task/Job: Container Orchestration Job",
+   "url": "https://attack.mitre.org/techniques/T1053/007",
+   "tactics": [
+    "execution",
+    "persistence",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1055": {
+   "name": "Process Injection",
+   "full_name": "Process Injection",
+   "url": "https://attack.mitre.org/techniques/T1055",
+   "tactics": [
+    "stealth",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": false
+  },
+  "T1055.001": {
+   "name": "Dynamic-link Library Injection",
+   "full_name": "Process Injection: Dynamic-link Library Injection",
+   "url": "https://attack.mitre.org/techniques/T1055/001",
+   "tactics": [
+    "stealth",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1055.002": {
+   "name": "Portable Executable Injection",
+   "full_name": "Process Injection: Portable Executable Injection",
+   "url": "https://attack.mitre.org/techniques/T1055/002",
+   "tactics": [
+    "stealth",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1055.003": {
+   "name": "Thread Execution Hijacking",
+   "full_name": "Process Injection: Thread Execution Hijacking",
+   "url": "https://attack.mitre.org/techniques/T1055/003",
+   "tactics": [
+    "stealth",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1055.004": {
+   "name": "Asynchronous Procedure Call",
+   "full_name": "Process Injection: Asynchronous Procedure Call",
+   "url": "https://attack.mitre.org/techniques/T1055/004",
+   "tactics": [
+    "stealth",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1055.005": {
+   "name": "Thread Local Storage",
+   "full_name": "Process Injection: Thread Local Storage",
+   "url": "https://attack.mitre.org/techniques/T1055/005",
+   "tactics": [
+    "stealth",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1055.008": {
+   "name": "Ptrace System Calls",
+   "full_name": "Process Injection: Ptrace System Calls",
+   "url": "https://attack.mitre.org/techniques/T1055/008",
+   "tactics": [
+    "stealth",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1055.009": {
+   "name": "Proc Memory",
+   "full_name": "Process Injection: Proc Memory",
+   "url": "https://attack.mitre.org/techniques/T1055/009",
+   "tactics": [
+    "stealth",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1055.011": {
+   "name": "Extra Window Memory Injection",
+   "full_name": "Process Injection: Extra Window Memory Injection",
+   "url": "https://attack.mitre.org/techniques/T1055/011",
+   "tactics": [
+    "stealth",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1055.012": {
+   "name": "Process Hollowing",
+   "full_name": "Process Injection: Process Hollowing",
+   "url": "https://attack.mitre.org/techniques/T1055/012",
+   "tactics": [
+    "stealth",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1055.013": {
+   "name": "Process Doppelgänging",
+   "full_name": "Process Injection: Process Doppelgänging",
+   "url": "https://attack.mitre.org/techniques/T1055/013",
+   "tactics": [
+    "stealth",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1055.014": {
+   "name": "VDSO Hijacking",
+   "full_name": "Process Injection: VDSO Hijacking",
+   "url": "https://attack.mitre.org/techniques/T1055/014",
+   "tactics": [
+    "stealth",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1055.015": {
+   "name": "ListPlanting",
+   "full_name": "Process Injection: ListPlanting",
+   "url": "https://attack.mitre.org/techniques/T1055/015",
+   "tactics": [
+    "stealth",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1056": {
+   "name": "Input Capture",
+   "full_name": "Input Capture",
+   "url": "https://attack.mitre.org/techniques/T1056",
+   "tactics": [
+    "collection",
+    "credential-access"
+   ],
+   "is_subtechnique": false
+  },
+  "T1056.001": {
+   "name": "Keylogging",
+   "full_name": "Input Capture: Keylogging",
+   "url": "https://attack.mitre.org/techniques/T1056/001",
+   "tactics": [
+    "collection",
+    "credential-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1056.002": {
+   "name": "GUI Input Capture",
+   "full_name": "Input Capture: GUI Input Capture",
+   "url": "https://attack.mitre.org/techniques/T1056/002",
+   "tactics": [
+    "collection",
+    "credential-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1056.003": {
+   "name": "Web Portal Capture",
+   "full_name": "Input Capture: Web Portal Capture",
+   "url": "https://attack.mitre.org/techniques/T1056/003",
+   "tactics": [
+    "collection",
+    "credential-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1056.004": {
+   "name": "Credential API Hooking",
+   "full_name": "Input Capture: Credential API Hooking",
+   "url": "https://attack.mitre.org/techniques/T1056/004",
+   "tactics": [
+    "collection",
+    "credential-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1057": {
+   "name": "Process Discovery",
+   "full_name": "Process Discovery",
+   "url": "https://attack.mitre.org/techniques/T1057",
+   "tactics": [
+    "discovery"
+   ],
+   "is_subtechnique": false
+  },
+  "T1059": {
+   "name": "Command and Scripting Interpreter",
+   "full_name": "Command and Scripting Interpreter",
+   "url": "https://attack.mitre.org/techniques/T1059",
+   "tactics": [
+    "execution"
+   ],
+   "is_subtechnique": false
+  },
+  "T1059.001": {
+   "name": "PowerShell",
+   "full_name": "Command and Scripting Interpreter: PowerShell",
+   "url": "https://attack.mitre.org/techniques/T1059/001",
+   "tactics": [
+    "execution"
+   ],
+   "is_subtechnique": true
+  },
+  "T1059.002": {
+   "name": "AppleScript",
+   "full_name": "Command and Scripting Interpreter: AppleScript",
+   "url": "https://attack.mitre.org/techniques/T1059/002",
+   "tactics": [
+    "execution"
+   ],
+   "is_subtechnique": true
+  },
+  "T1059.003": {
+   "name": "Windows Command Shell",
+   "full_name": "Command and Scripting Interpreter: Windows Command Shell",
+   "url": "https://attack.mitre.org/techniques/T1059/003",
+   "tactics": [
+    "execution"
+   ],
+   "is_subtechnique": true
+  },
+  "T1059.004": {
+   "name": "Unix Shell",
+   "full_name": "Command and Scripting Interpreter: Unix Shell",
+   "url": "https://attack.mitre.org/techniques/T1059/004",
+   "tactics": [
+    "execution"
+   ],
+   "is_subtechnique": true
+  },
+  "T1059.005": {
+   "name": "Visual Basic",
+   "full_name": "Command and Scripting Interpreter: Visual Basic",
+   "url": "https://attack.mitre.org/techniques/T1059/005",
+   "tactics": [
+    "execution"
+   ],
+   "is_subtechnique": true
+  },
+  "T1059.006": {
+   "name": "Python",
+   "full_name": "Command and Scripting Interpreter: Python",
+   "url": "https://attack.mitre.org/techniques/T1059/006",
+   "tactics": [
+    "execution"
+   ],
+   "is_subtechnique": true
+  },
+  "T1059.007": {
+   "name": "JavaScript",
+   "full_name": "Command and Scripting Interpreter: JavaScript",
+   "url": "https://attack.mitre.org/techniques/T1059/007",
+   "tactics": [
+    "execution"
+   ],
+   "is_subtechnique": true
+  },
+  "T1059.008": {
+   "name": "Network Device CLI",
+   "full_name": "Command and Scripting Interpreter: Network Device CLI",
+   "url": "https://attack.mitre.org/techniques/T1059/008",
+   "tactics": [
+    "execution"
+   ],
+   "is_subtechnique": true
+  },
+  "T1059.009": {
+   "name": "Cloud API",
+   "full_name": "Command and Scripting Interpreter: Cloud API",
+   "url": "https://attack.mitre.org/techniques/T1059/009",
+   "tactics": [
+    "execution"
+   ],
+   "is_subtechnique": true
+  },
+  "T1059.010": {
+   "name": "AutoHotKey & AutoIT",
+   "full_name": "Command and Scripting Interpreter: AutoHotKey & AutoIT",
+   "url": "https://attack.mitre.org/techniques/T1059/010",
+   "tactics": [
+    "execution"
+   ],
+   "is_subtechnique": true
+  },
+  "T1059.011": {
+   "name": "Lua",
+   "full_name": "Command and Scripting Interpreter: Lua",
+   "url": "https://attack.mitre.org/techniques/T1059/011",
+   "tactics": [
+    "execution"
+   ],
+   "is_subtechnique": true
+  },
+  "T1059.012": {
+   "name": "Hypervisor CLI",
+   "full_name": "Command and Scripting Interpreter: Hypervisor CLI",
+   "url": "https://attack.mitre.org/techniques/T1059/012",
+   "tactics": [
+    "execution"
+   ],
+   "is_subtechnique": true
+  },
+  "T1059.013": {
+   "name": "Container CLI/API",
+   "full_name": "Command and Scripting Interpreter: Container CLI/API",
+   "url": "https://attack.mitre.org/techniques/T1059/013",
+   "tactics": [
+    "execution"
+   ],
+   "is_subtechnique": true
+  },
+  "T1068": {
+   "name": "Exploitation for Privilege Escalation",
+   "full_name": "Exploitation for Privilege Escalation",
+   "url": "https://attack.mitre.org/techniques/T1068",
+   "tactics": [
+    "privilege-escalation"
+   ],
+   "is_subtechnique": false
+  },
+  "T1069": {
+   "name": "Permission Groups Discovery",
+   "full_name": "Permission Groups Discovery",
+   "url": "https://attack.mitre.org/techniques/T1069",
+   "tactics": [
+    "discovery"
+   ],
+   "is_subtechnique": false
+  },
+  "T1069.001": {
+   "name": "Local Groups",
+   "full_name": "Permission Groups Discovery: Local Groups",
+   "url": "https://attack.mitre.org/techniques/T1069/001",
+   "tactics": [
+    "discovery"
+   ],
+   "is_subtechnique": true
+  },
+  "T1069.002": {
+   "name": "Domain Groups",
+   "full_name": "Permission Groups Discovery: Domain Groups",
+   "url": "https://attack.mitre.org/techniques/T1069/002",
+   "tactics": [
+    "discovery"
+   ],
+   "is_subtechnique": true
+  },
+  "T1069.003": {
+   "name": "Cloud Groups",
+   "full_name": "Permission Groups Discovery: Cloud Groups",
+   "url": "https://attack.mitre.org/techniques/T1069/003",
+   "tactics": [
+    "discovery"
+   ],
+   "is_subtechnique": true
+  },
+  "T1070": {
+   "name": "Indicator Removal",
+   "full_name": "Indicator Removal",
+   "url": "https://attack.mitre.org/techniques/T1070",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": false
+  },
+  "T1070.003": {
+   "name": "Clear Command History",
+   "full_name": "Indicator Removal: Clear Command History",
+   "url": "https://attack.mitre.org/techniques/T1070/003",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1070.004": {
+   "name": "File Deletion",
+   "full_name": "Indicator Removal: File Deletion",
+   "url": "https://attack.mitre.org/techniques/T1070/004",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1070.005": {
+   "name": "Network Share Connection Removal",
+   "full_name": "Indicator Removal: Network Share Connection Removal",
+   "url": "https://attack.mitre.org/techniques/T1070/005",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1070.006": {
+   "name": "Timestomp",
+   "full_name": "Indicator Removal: Timestomp",
+   "url": "https://attack.mitre.org/techniques/T1070/006",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1070.007": {
+   "name": "Clear Network Connection History and Configurations",
+   "full_name": "Indicator Removal: Clear Network Connection History and Configurations",
+   "url": "https://attack.mitre.org/techniques/T1070/007",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1070.008": {
+   "name": "Clear Mailbox Data",
+   "full_name": "Indicator Removal: Clear Mailbox Data",
+   "url": "https://attack.mitre.org/techniques/T1070/008",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1070.009": {
+   "name": "Clear Persistence",
+   "full_name": "Indicator Removal: Clear Persistence",
+   "url": "https://attack.mitre.org/techniques/T1070/009",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1070.010": {
+   "name": "Relocate Malware",
+   "full_name": "Indicator Removal: Relocate Malware",
+   "url": "https://attack.mitre.org/techniques/T1070/010",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1071": {
+   "name": "Application Layer Protocol",
+   "full_name": "Application Layer Protocol",
+   "url": "https://attack.mitre.org/techniques/T1071",
+   "tactics": [
+    "command-and-control"
+   ],
+   "is_subtechnique": false
+  },
+  "T1071.001": {
+   "name": "Web Protocols",
+   "full_name": "Application Layer Protocol: Web Protocols",
+   "url": "https://attack.mitre.org/techniques/T1071/001",
+   "tactics": [
+    "command-and-control"
+   ],
+   "is_subtechnique": true
+  },
+  "T1071.002": {
+   "name": "File Transfer Protocols",
+   "full_name": "Application Layer Protocol: File Transfer Protocols",
+   "url": "https://attack.mitre.org/techniques/T1071/002",
+   "tactics": [
+    "command-and-control"
+   ],
+   "is_subtechnique": true
+  },
+  "T1071.003": {
+   "name": "Mail Protocols",
+   "full_name": "Application Layer Protocol: Mail Protocols",
+   "url": "https://attack.mitre.org/techniques/T1071/003",
+   "tactics": [
+    "command-and-control"
+   ],
+   "is_subtechnique": true
+  },
+  "T1071.004": {
+   "name": "DNS",
+   "full_name": "Application Layer Protocol: DNS",
+   "url": "https://attack.mitre.org/techniques/T1071/004",
+   "tactics": [
+    "command-and-control"
+   ],
+   "is_subtechnique": true
+  },
+  "T1071.005": {
+   "name": "Publish/Subscribe Protocols",
+   "full_name": "Application Layer Protocol: Publish/Subscribe Protocols",
+   "url": "https://attack.mitre.org/techniques/T1071/005",
+   "tactics": [
+    "command-and-control"
+   ],
+   "is_subtechnique": true
+  },
+  "T1072": {
+   "name": "Software Deployment Tools",
+   "full_name": "Software Deployment Tools",
+   "url": "https://attack.mitre.org/techniques/T1072",
+   "tactics": [
+    "execution",
+    "lateral-movement"
+   ],
+   "is_subtechnique": false
+  },
+  "T1074": {
+   "name": "Data Staged",
+   "full_name": "Data Staged",
+   "url": "https://attack.mitre.org/techniques/T1074",
+   "tactics": [
+    "collection"
+   ],
+   "is_subtechnique": false
+  },
+  "T1074.001": {
+   "name": "Local Data Staging",
+   "full_name": "Data Staged: Local Data Staging",
+   "url": "https://attack.mitre.org/techniques/T1074/001",
+   "tactics": [
+    "collection"
+   ],
+   "is_subtechnique": true
+  },
+  "T1074.002": {
+   "name": "Remote Data Staging",
+   "full_name": "Data Staged: Remote Data Staging",
+   "url": "https://attack.mitre.org/techniques/T1074/002",
+   "tactics": [
+    "collection"
+   ],
+   "is_subtechnique": true
+  },
+  "T1078": {
+   "name": "Valid Accounts",
+   "full_name": "Valid Accounts",
+   "url": "https://attack.mitre.org/techniques/T1078",
+   "tactics": [
+    "stealth",
+    "persistence",
+    "privilege-escalation",
+    "initial-access"
+   ],
+   "is_subtechnique": false
+  },
+  "T1078.001": {
+   "name": "Default Accounts",
+   "full_name": "Valid Accounts: Default Accounts",
+   "url": "https://attack.mitre.org/techniques/T1078/001",
+   "tactics": [
+    "stealth",
+    "persistence",
+    "privilege-escalation",
+    "initial-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1078.002": {
+   "name": "Domain Accounts",
+   "full_name": "Valid Accounts: Domain Accounts",
+   "url": "https://attack.mitre.org/techniques/T1078/002",
+   "tactics": [
+    "stealth",
+    "persistence",
+    "privilege-escalation",
+    "initial-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1078.003": {
+   "name": "Local Accounts",
+   "full_name": "Valid Accounts: Local Accounts",
+   "url": "https://attack.mitre.org/techniques/T1078/003",
+   "tactics": [
+    "stealth",
+    "persistence",
+    "privilege-escalation",
+    "initial-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1078.004": {
+   "name": "Cloud Accounts",
+   "full_name": "Valid Accounts: Cloud Accounts",
+   "url": "https://attack.mitre.org/techniques/T1078/004",
+   "tactics": [
+    "stealth",
+    "persistence",
+    "privilege-escalation",
+    "initial-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1080": {
+   "name": "Taint Shared Content",
+   "full_name": "Taint Shared Content",
+   "url": "https://attack.mitre.org/techniques/T1080",
+   "tactics": [
+    "lateral-movement"
+   ],
+   "is_subtechnique": false
+  },
+  "T1082": {
+   "name": "System Information Discovery",
+   "full_name": "System Information Discovery",
+   "url": "https://attack.mitre.org/techniques/T1082",
+   "tactics": [
+    "discovery"
+   ],
+   "is_subtechnique": false
+  },
+  "T1083": {
+   "name": "File and Directory Discovery",
+   "full_name": "File and Directory Discovery",
+   "url": "https://attack.mitre.org/techniques/T1083",
+   "tactics": [
+    "discovery"
+   ],
+   "is_subtechnique": false
+  },
+  "T1087": {
+   "name": "Account Discovery",
+   "full_name": "Account Discovery",
+   "url": "https://attack.mitre.org/techniques/T1087",
+   "tactics": [
+    "discovery"
+   ],
+   "is_subtechnique": false
+  },
+  "T1087.001": {
+   "name": "Local Account",
+   "full_name": "Account Discovery: Local Account",
+   "url": "https://attack.mitre.org/techniques/T1087/001",
+   "tactics": [
+    "discovery"
+   ],
+   "is_subtechnique": true
+  },
+  "T1087.002": {
+   "name": "Domain Account",
+   "full_name": "Account Discovery: Domain Account",
+   "url": "https://attack.mitre.org/techniques/T1087/002",
+   "tactics": [
+    "discovery"
+   ],
+   "is_subtechnique": true
+  },
+  "T1087.003": {
+   "name": "Email Account",
+   "full_name": "Account Discovery: Email Account",
+   "url": "https://attack.mitre.org/techniques/T1087/003",
+   "tactics": [
+    "discovery"
+   ],
+   "is_subtechnique": true
+  },
+  "T1087.004": {
+   "name": "Cloud Account",
+   "full_name": "Account Discovery: Cloud Account",
+   "url": "https://attack.mitre.org/techniques/T1087/004",
+   "tactics": [
+    "discovery"
+   ],
+   "is_subtechnique": true
+  },
+  "T1090": {
+   "name": "Proxy",
+   "full_name": "Proxy",
+   "url": "https://attack.mitre.org/techniques/T1090",
+   "tactics": [
+    "command-and-control"
+   ],
+   "is_subtechnique": false
+  },
+  "T1090.001": {
+   "name": "Internal Proxy",
+   "full_name": "Proxy: Internal Proxy",
+   "url": "https://attack.mitre.org/techniques/T1090/001",
+   "tactics": [
+    "command-and-control"
+   ],
+   "is_subtechnique": true
+  },
+  "T1090.002": {
+   "name": "External Proxy",
+   "full_name": "Proxy: External Proxy",
+   "url": "https://attack.mitre.org/techniques/T1090/002",
+   "tactics": [
+    "command-and-control"
+   ],
+   "is_subtechnique": true
+  },
+  "T1090.003": {
+   "name": "Multi-hop Proxy",
+   "full_name": "Proxy: Multi-hop Proxy",
+   "url": "https://attack.mitre.org/techniques/T1090/003",
+   "tactics": [
+    "command-and-control"
+   ],
+   "is_subtechnique": true
+  },
+  "T1090.004": {
+   "name": "Domain Fronting",
+   "full_name": "Proxy: Domain Fronting",
+   "url": "https://attack.mitre.org/techniques/T1090/004",
+   "tactics": [
+    "command-and-control"
+   ],
+   "is_subtechnique": true
+  },
+  "T1091": {
+   "name": "Replication Through Removable Media",
+   "full_name": "Replication Through Removable Media",
+   "url": "https://attack.mitre.org/techniques/T1091",
+   "tactics": [
+    "lateral-movement",
+    "initial-access"
+   ],
+   "is_subtechnique": false
+  },
+  "T1092": {
+   "name": "Communication Through Removable Media",
+   "full_name": "Communication Through Removable Media",
+   "url": "https://attack.mitre.org/techniques/T1092",
+   "tactics": [
+    "command-and-control"
+   ],
+   "is_subtechnique": false
+  },
+  "T1095": {
+   "name": "Non-Application Layer Protocol",
+   "full_name": "Non-Application Layer Protocol",
+   "url": "https://attack.mitre.org/techniques/T1095",
+   "tactics": [
+    "command-and-control"
+   ],
+   "is_subtechnique": false
+  },
+  "T1098": {
+   "name": "Account Manipulation",
+   "full_name": "Account Manipulation",
+   "url": "https://attack.mitre.org/techniques/T1098",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": false
+  },
+  "T1098.001": {
+   "name": "Additional Cloud Credentials",
+   "full_name": "Account Manipulation: Additional Cloud Credentials",
+   "url": "https://attack.mitre.org/techniques/T1098/001",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1098.002": {
+   "name": "Additional Email Delegate Permissions",
+   "full_name": "Account Manipulation: Additional Email Delegate Permissions",
+   "url": "https://attack.mitre.org/techniques/T1098/002",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1098.003": {
+   "name": "Additional Cloud Roles",
+   "full_name": "Account Manipulation: Additional Cloud Roles",
+   "url": "https://attack.mitre.org/techniques/T1098/003",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1098.004": {
+   "name": "SSH Authorized Keys",
+   "full_name": "Account Manipulation: SSH Authorized Keys",
+   "url": "https://attack.mitre.org/techniques/T1098/004",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1098.005": {
+   "name": "Device Registration",
+   "full_name": "Account Manipulation: Device Registration",
+   "url": "https://attack.mitre.org/techniques/T1098/005",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1098.006": {
+   "name": "Additional Container Cluster Roles",
+   "full_name": "Account Manipulation: Additional Container Cluster Roles",
+   "url": "https://attack.mitre.org/techniques/T1098/006",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1098.007": {
+   "name": "Additional Local or Domain Groups",
+   "full_name": "Account Manipulation: Additional Local or Domain Groups",
+   "url": "https://attack.mitre.org/techniques/T1098/007",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1102": {
+   "name": "Web Service",
+   "full_name": "Web Service",
+   "url": "https://attack.mitre.org/techniques/T1102",
+   "tactics": [
+    "command-and-control"
+   ],
+   "is_subtechnique": false
+  },
+  "T1102.001": {
+   "name": "Dead Drop Resolver",
+   "full_name": "Web Service: Dead Drop Resolver",
+   "url": "https://attack.mitre.org/techniques/T1102/001",
+   "tactics": [
+    "command-and-control"
+   ],
+   "is_subtechnique": true
+  },
+  "T1102.002": {
+   "name": "Bidirectional Communication",
+   "full_name": "Web Service: Bidirectional Communication",
+   "url": "https://attack.mitre.org/techniques/T1102/002",
+   "tactics": [
+    "command-and-control"
+   ],
+   "is_subtechnique": true
+  },
+  "T1102.003": {
+   "name": "One-Way Communication",
+   "full_name": "Web Service: One-Way Communication",
+   "url": "https://attack.mitre.org/techniques/T1102/003",
+   "tactics": [
+    "command-and-control"
+   ],
+   "is_subtechnique": true
+  },
+  "T1104": {
+   "name": "Multi-Stage Channels",
+   "full_name": "Multi-Stage Channels",
+   "url": "https://attack.mitre.org/techniques/T1104",
+   "tactics": [
+    "command-and-control"
+   ],
+   "is_subtechnique": false
+  },
+  "T1105": {
+   "name": "Ingress Tool Transfer",
+   "full_name": "Ingress Tool Transfer",
+   "url": "https://attack.mitre.org/techniques/T1105",
+   "tactics": [
+    "command-and-control"
+   ],
+   "is_subtechnique": false
+  },
+  "T1106": {
+   "name": "Native API",
+   "full_name": "Native API",
+   "url": "https://attack.mitre.org/techniques/T1106",
+   "tactics": [
+    "execution"
+   ],
+   "is_subtechnique": false
+  },
+  "T1110": {
+   "name": "Brute Force",
+   "full_name": "Brute Force",
+   "url": "https://attack.mitre.org/techniques/T1110",
+   "tactics": [
+    "credential-access"
+   ],
+   "is_subtechnique": false
+  },
+  "T1110.001": {
+   "name": "Password Guessing",
+   "full_name": "Brute Force: Password Guessing",
+   "url": "https://attack.mitre.org/techniques/T1110/001",
+   "tactics": [
+    "credential-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1110.002": {
+   "name": "Password Cracking",
+   "full_name": "Brute Force: Password Cracking",
+   "url": "https://attack.mitre.org/techniques/T1110/002",
+   "tactics": [
+    "credential-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1110.003": {
+   "name": "Password Spraying",
+   "full_name": "Brute Force: Password Spraying",
+   "url": "https://attack.mitre.org/techniques/T1110/003",
+   "tactics": [
+    "credential-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1110.004": {
+   "name": "Credential Stuffing",
+   "full_name": "Brute Force: Credential Stuffing",
+   "url": "https://attack.mitre.org/techniques/T1110/004",
+   "tactics": [
+    "credential-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1111": {
+   "name": "Multi-Factor Authentication Interception",
+   "full_name": "Multi-Factor Authentication Interception",
+   "url": "https://attack.mitre.org/techniques/T1111",
+   "tactics": [
+    "credential-access"
+   ],
+   "is_subtechnique": false
+  },
+  "T1112": {
+   "name": "Modify Registry",
+   "full_name": "Modify Registry",
+   "url": "https://attack.mitre.org/techniques/T1112",
+   "tactics": [
+    "defense-impairment",
+    "persistence"
+   ],
+   "is_subtechnique": false
+  },
+  "T1113": {
+   "name": "Screen Capture",
+   "full_name": "Screen Capture",
+   "url": "https://attack.mitre.org/techniques/T1113",
+   "tactics": [
+    "collection"
+   ],
+   "is_subtechnique": false
+  },
+  "T1114": {
+   "name": "Email Collection",
+   "full_name": "Email Collection",
+   "url": "https://attack.mitre.org/techniques/T1114",
+   "tactics": [
+    "collection"
+   ],
+   "is_subtechnique": false
+  },
+  "T1114.001": {
+   "name": "Local Email Collection",
+   "full_name": "Email Collection: Local Email Collection",
+   "url": "https://attack.mitre.org/techniques/T1114/001",
+   "tactics": [
+    "collection"
+   ],
+   "is_subtechnique": true
+  },
+  "T1114.002": {
+   "name": "Remote Email Collection",
+   "full_name": "Email Collection: Remote Email Collection",
+   "url": "https://attack.mitre.org/techniques/T1114/002",
+   "tactics": [
+    "collection"
+   ],
+   "is_subtechnique": true
+  },
+  "T1114.003": {
+   "name": "Email Forwarding Rule",
+   "full_name": "Email Collection: Email Forwarding Rule",
+   "url": "https://attack.mitre.org/techniques/T1114/003",
+   "tactics": [
+    "collection"
+   ],
+   "is_subtechnique": true
+  },
+  "T1115": {
+   "name": "Clipboard Data",
+   "full_name": "Clipboard Data",
+   "url": "https://attack.mitre.org/techniques/T1115",
+   "tactics": [
+    "collection"
+   ],
+   "is_subtechnique": false
+  },
+  "T1119": {
+   "name": "Automated Collection",
+   "full_name": "Automated Collection",
+   "url": "https://attack.mitre.org/techniques/T1119",
+   "tactics": [
+    "collection"
+   ],
+   "is_subtechnique": false
+  },
+  "T1120": {
+   "name": "Peripheral Device Discovery",
+   "full_name": "Peripheral Device Discovery",
+   "url": "https://attack.mitre.org/techniques/T1120",
+   "tactics": [
+    "discovery"
+   ],
+   "is_subtechnique": false
+  },
+  "T1123": {
+   "name": "Audio Capture",
+   "full_name": "Audio Capture",
+   "url": "https://attack.mitre.org/techniques/T1123",
+   "tactics": [
+    "collection"
+   ],
+   "is_subtechnique": false
+  },
+  "T1124": {
+   "name": "System Time Discovery",
+   "full_name": "System Time Discovery",
+   "url": "https://attack.mitre.org/techniques/T1124",
+   "tactics": [
+    "discovery"
+   ],
+   "is_subtechnique": false
+  },
+  "T1125": {
+   "name": "Video Capture",
+   "full_name": "Video Capture",
+   "url": "https://attack.mitre.org/techniques/T1125",
+   "tactics": [
+    "collection"
+   ],
+   "is_subtechnique": false
+  },
+  "T1127": {
+   "name": "Trusted Developer Utilities Proxy Execution",
+   "full_name": "Trusted Developer Utilities Proxy Execution",
+   "url": "https://attack.mitre.org/techniques/T1127",
+   "tactics": [
+    "stealth",
+    "execution"
+   ],
+   "is_subtechnique": false
+  },
+  "T1127.001": {
+   "name": "MSBuild",
+   "full_name": "Trusted Developer Utilities Proxy Execution: MSBuild",
+   "url": "https://attack.mitre.org/techniques/T1127/001",
+   "tactics": [
+    "stealth",
+    "execution"
+   ],
+   "is_subtechnique": true
+  },
+  "T1127.002": {
+   "name": "ClickOnce",
+   "full_name": "Trusted Developer Utilities Proxy Execution: ClickOnce",
+   "url": "https://attack.mitre.org/techniques/T1127/002",
+   "tactics": [
+    "stealth",
+    "execution"
+   ],
+   "is_subtechnique": true
+  },
+  "T1127.003": {
+   "name": "JamPlus",
+   "full_name": "Trusted Developer Utilities Proxy Execution: JamPlus",
+   "url": "https://attack.mitre.org/techniques/T1127/003",
+   "tactics": [
+    "stealth",
+    "execution"
+   ],
+   "is_subtechnique": true
+  },
+  "T1129": {
+   "name": "Shared Modules",
+   "full_name": "Shared Modules",
+   "url": "https://attack.mitre.org/techniques/T1129",
+   "tactics": [
+    "execution"
+   ],
+   "is_subtechnique": false
+  },
+  "T1132": {
+   "name": "Data Encoding",
+   "full_name": "Data Encoding",
+   "url": "https://attack.mitre.org/techniques/T1132",
+   "tactics": [
+    "command-and-control"
+   ],
+   "is_subtechnique": false
+  },
+  "T1132.001": {
+   "name": "Standard Encoding",
+   "full_name": "Data Encoding: Standard Encoding",
+   "url": "https://attack.mitre.org/techniques/T1132/001",
+   "tactics": [
+    "command-and-control"
+   ],
+   "is_subtechnique": true
+  },
+  "T1132.002": {
+   "name": "Non-Standard Encoding",
+   "full_name": "Data Encoding: Non-Standard Encoding",
+   "url": "https://attack.mitre.org/techniques/T1132/002",
+   "tactics": [
+    "command-and-control"
+   ],
+   "is_subtechnique": true
+  },
+  "T1133": {
+   "name": "External Remote Services",
+   "full_name": "External Remote Services",
+   "url": "https://attack.mitre.org/techniques/T1133",
+   "tactics": [
+    "persistence",
+    "initial-access"
+   ],
+   "is_subtechnique": false
+  },
+  "T1134": {
+   "name": "Access Token Manipulation",
+   "full_name": "Access Token Manipulation",
+   "url": "https://attack.mitre.org/techniques/T1134",
+   "tactics": [
+    "stealth",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": false
+  },
+  "T1134.001": {
+   "name": "Token Impersonation/Theft",
+   "full_name": "Access Token Manipulation: Token Impersonation/Theft",
+   "url": "https://attack.mitre.org/techniques/T1134/001",
+   "tactics": [
+    "stealth",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1134.002": {
+   "name": "Create Process with Token",
+   "full_name": "Access Token Manipulation: Create Process with Token",
+   "url": "https://attack.mitre.org/techniques/T1134/002",
+   "tactics": [
+    "stealth",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1134.003": {
+   "name": "Make and Impersonate Token",
+   "full_name": "Access Token Manipulation: Make and Impersonate Token",
+   "url": "https://attack.mitre.org/techniques/T1134/003",
+   "tactics": [
+    "stealth",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1134.004": {
+   "name": "Parent PID Spoofing",
+   "full_name": "Access Token Manipulation: Parent PID Spoofing",
+   "url": "https://attack.mitre.org/techniques/T1134/004",
+   "tactics": [
+    "stealth",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1134.005": {
+   "name": "SID-History Injection",
+   "full_name": "Access Token Manipulation: SID-History Injection",
+   "url": "https://attack.mitre.org/techniques/T1134/005",
+   "tactics": [
+    "stealth",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1135": {
+   "name": "Network Share Discovery",
+   "full_name": "Network Share Discovery",
+   "url": "https://attack.mitre.org/techniques/T1135",
+   "tactics": [
+    "discovery"
+   ],
+   "is_subtechnique": false
+  },
+  "T1136": {
+   "name": "Create Account",
+   "full_name": "Create Account",
+   "url": "https://attack.mitre.org/techniques/T1136",
+   "tactics": [
+    "persistence"
+   ],
+   "is_subtechnique": false
+  },
+  "T1136.001": {
+   "name": "Local Account",
+   "full_name": "Create Account: Local Account",
+   "url": "https://attack.mitre.org/techniques/T1136/001",
+   "tactics": [
+    "persistence"
+   ],
+   "is_subtechnique": true
+  },
+  "T1136.002": {
+   "name": "Domain Account",
+   "full_name": "Create Account: Domain Account",
+   "url": "https://attack.mitre.org/techniques/T1136/002",
+   "tactics": [
+    "persistence"
+   ],
+   "is_subtechnique": true
+  },
+  "T1136.003": {
+   "name": "Cloud Account",
+   "full_name": "Create Account: Cloud Account",
+   "url": "https://attack.mitre.org/techniques/T1136/003",
+   "tactics": [
+    "persistence"
+   ],
+   "is_subtechnique": true
+  },
+  "T1137": {
+   "name": "Office Application Startup",
+   "full_name": "Office Application Startup",
+   "url": "https://attack.mitre.org/techniques/T1137",
+   "tactics": [
+    "persistence"
+   ],
+   "is_subtechnique": false
+  },
+  "T1137.001": {
+   "name": "Office Template Macros",
+   "full_name": "Office Application Startup: Office Template Macros",
+   "url": "https://attack.mitre.org/techniques/T1137/001",
+   "tactics": [
+    "persistence"
+   ],
+   "is_subtechnique": true
+  },
+  "T1137.002": {
+   "name": "Office Test",
+   "full_name": "Office Application Startup: Office Test",
+   "url": "https://attack.mitre.org/techniques/T1137/002",
+   "tactics": [
+    "persistence"
+   ],
+   "is_subtechnique": true
+  },
+  "T1137.003": {
+   "name": "Outlook Forms",
+   "full_name": "Office Application Startup: Outlook Forms",
+   "url": "https://attack.mitre.org/techniques/T1137/003",
+   "tactics": [
+    "persistence"
+   ],
+   "is_subtechnique": true
+  },
+  "T1137.004": {
+   "name": "Outlook Home Page",
+   "full_name": "Office Application Startup: Outlook Home Page",
+   "url": "https://attack.mitre.org/techniques/T1137/004",
+   "tactics": [
+    "persistence"
+   ],
+   "is_subtechnique": true
+  },
+  "T1137.005": {
+   "name": "Outlook Rules",
+   "full_name": "Office Application Startup: Outlook Rules",
+   "url": "https://attack.mitre.org/techniques/T1137/005",
+   "tactics": [
+    "persistence"
+   ],
+   "is_subtechnique": true
+  },
+  "T1137.006": {
+   "name": "Add-ins",
+   "full_name": "Office Application Startup: Add-ins",
+   "url": "https://attack.mitre.org/techniques/T1137/006",
+   "tactics": [
+    "persistence"
+   ],
+   "is_subtechnique": true
+  },
+  "T1140": {
+   "name": "Deobfuscate/Decode Files or Information",
+   "full_name": "Deobfuscate/Decode Files or Information",
+   "url": "https://attack.mitre.org/techniques/T1140",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": false
+  },
+  "T1176": {
+   "name": "Software Extensions",
+   "full_name": "Software Extensions",
+   "url": "https://attack.mitre.org/techniques/T1176",
+   "tactics": [
+    "persistence"
+   ],
+   "is_subtechnique": false
+  },
+  "T1176.001": {
+   "name": "Browser Extensions",
+   "full_name": "Software Extensions: Browser Extensions",
+   "url": "https://attack.mitre.org/techniques/T1176/001",
+   "tactics": [
+    "persistence"
+   ],
+   "is_subtechnique": true
+  },
+  "T1176.002": {
+   "name": "IDE Extensions",
+   "full_name": "Software Extensions: IDE Extensions",
+   "url": "https://attack.mitre.org/techniques/T1176/002",
+   "tactics": [
+    "persistence"
+   ],
+   "is_subtechnique": true
+  },
+  "T1185": {
+   "name": "Browser Session Hijacking",
+   "full_name": "Browser Session Hijacking",
+   "url": "https://attack.mitre.org/techniques/T1185",
+   "tactics": [
+    "collection"
+   ],
+   "is_subtechnique": false
+  },
+  "T1187": {
+   "name": "Forced Authentication",
+   "full_name": "Forced Authentication",
+   "url": "https://attack.mitre.org/techniques/T1187",
+   "tactics": [
+    "credential-access"
+   ],
+   "is_subtechnique": false
+  },
+  "T1189": {
+   "name": "Drive-by Compromise",
+   "full_name": "Drive-by Compromise",
+   "url": "https://attack.mitre.org/techniques/T1189",
+   "tactics": [
+    "initial-access"
+   ],
+   "is_subtechnique": false
+  },
+  "T1190": {
+   "name": "Exploit Public-Facing Application",
+   "full_name": "Exploit Public-Facing Application",
+   "url": "https://attack.mitre.org/techniques/T1190",
+   "tactics": [
+    "initial-access"
+   ],
+   "is_subtechnique": false
+  },
+  "T1195": {
+   "name": "Supply Chain Compromise",
+   "full_name": "Supply Chain Compromise",
+   "url": "https://attack.mitre.org/techniques/T1195",
+   "tactics": [
+    "initial-access"
+   ],
+   "is_subtechnique": false
+  },
+  "T1195.001": {
+   "name": "Compromise Software Dependencies and Development Tools",
+   "full_name": "Supply Chain Compromise: Compromise Software Dependencies and Development Tools",
+   "url": "https://attack.mitre.org/techniques/T1195/001",
+   "tactics": [
+    "initial-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1195.002": {
+   "name": "Compromise Software Supply Chain",
+   "full_name": "Supply Chain Compromise: Compromise Software Supply Chain",
+   "url": "https://attack.mitre.org/techniques/T1195/002",
+   "tactics": [
+    "initial-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1195.003": {
+   "name": "Compromise Hardware Supply Chain",
+   "full_name": "Supply Chain Compromise: Compromise Hardware Supply Chain",
+   "url": "https://attack.mitre.org/techniques/T1195/003",
+   "tactics": [
+    "initial-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1197": {
+   "name": "BITS Jobs",
+   "full_name": "BITS Jobs",
+   "url": "https://attack.mitre.org/techniques/T1197",
+   "tactics": [
+    "stealth",
+    "persistence",
+    "execution"
+   ],
+   "is_subtechnique": false
+  },
+  "T1199": {
+   "name": "Trusted Relationship",
+   "full_name": "Trusted Relationship",
+   "url": "https://attack.mitre.org/techniques/T1199",
+   "tactics": [
+    "initial-access"
+   ],
+   "is_subtechnique": false
+  },
+  "T1200": {
+   "name": "Hardware Additions",
+   "full_name": "Hardware Additions",
+   "url": "https://attack.mitre.org/techniques/T1200",
+   "tactics": [
+    "initial-access"
+   ],
+   "is_subtechnique": false
+  },
+  "T1201": {
+   "name": "Password Policy Discovery",
+   "full_name": "Password Policy Discovery",
+   "url": "https://attack.mitre.org/techniques/T1201",
+   "tactics": [
+    "discovery"
+   ],
+   "is_subtechnique": false
+  },
+  "T1202": {
+   "name": "Indirect Command Execution",
+   "full_name": "Indirect Command Execution",
+   "url": "https://attack.mitre.org/techniques/T1202",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": false
+  },
+  "T1203": {
+   "name": "Exploitation for Client Execution",
+   "full_name": "Exploitation for Client Execution",
+   "url": "https://attack.mitre.org/techniques/T1203",
+   "tactics": [
+    "execution"
+   ],
+   "is_subtechnique": false
+  },
+  "T1204": {
+   "name": "User Execution",
+   "full_name": "User Execution",
+   "url": "https://attack.mitre.org/techniques/T1204",
+   "tactics": [
+    "execution"
+   ],
+   "is_subtechnique": false
+  },
+  "T1204.001": {
+   "name": "Malicious Link",
+   "full_name": "User Execution: Malicious Link",
+   "url": "https://attack.mitre.org/techniques/T1204/001",
+   "tactics": [
+    "execution"
+   ],
+   "is_subtechnique": true
+  },
+  "T1204.002": {
+   "name": "Malicious File",
+   "full_name": "User Execution: Malicious File",
+   "url": "https://attack.mitre.org/techniques/T1204/002",
+   "tactics": [
+    "execution"
+   ],
+   "is_subtechnique": true
+  },
+  "T1204.003": {
+   "name": "Malicious Image",
+   "full_name": "User Execution: Malicious Image",
+   "url": "https://attack.mitre.org/techniques/T1204/003",
+   "tactics": [
+    "execution"
+   ],
+   "is_subtechnique": true
+  },
+  "T1204.004": {
+   "name": "Malicious Copy and Paste",
+   "full_name": "User Execution: Malicious Copy and Paste",
+   "url": "https://attack.mitre.org/techniques/T1204/004",
+   "tactics": [
+    "execution"
+   ],
+   "is_subtechnique": true
+  },
+  "T1204.005": {
+   "name": "Malicious Library",
+   "full_name": "User Execution: Malicious Library",
+   "url": "https://attack.mitre.org/techniques/T1204/005",
+   "tactics": [
+    "execution"
+   ],
+   "is_subtechnique": true
+  },
+  "T1205": {
+   "name": "Traffic Signaling",
+   "full_name": "Traffic Signaling",
+   "url": "https://attack.mitre.org/techniques/T1205",
+   "tactics": [
+    "stealth",
+    "persistence",
+    "command-and-control"
+   ],
+   "is_subtechnique": false
+  },
+  "T1205.001": {
+   "name": "Port Knocking",
+   "full_name": "Traffic Signaling: Port Knocking",
+   "url": "https://attack.mitre.org/techniques/T1205/001",
+   "tactics": [
+    "stealth",
+    "persistence",
+    "command-and-control"
+   ],
+   "is_subtechnique": true
+  },
+  "T1205.002": {
+   "name": "Socket Filters",
+   "full_name": "Traffic Signaling: Socket Filters",
+   "url": "https://attack.mitre.org/techniques/T1205/002",
+   "tactics": [
+    "stealth",
+    "persistence",
+    "command-and-control"
+   ],
+   "is_subtechnique": true
+  },
+  "T1207": {
+   "name": "Rogue Domain Controller",
+   "full_name": "Rogue Domain Controller",
+   "url": "https://attack.mitre.org/techniques/T1207",
+   "tactics": [
+    "defense-impairment"
+   ],
+   "is_subtechnique": false
+  },
+  "T1210": {
+   "name": "Exploitation of Remote Services",
+   "full_name": "Exploitation of Remote Services",
+   "url": "https://attack.mitre.org/techniques/T1210",
+   "tactics": [
+    "lateral-movement"
+   ],
+   "is_subtechnique": false
+  },
+  "T1211": {
+   "name": "Exploitation for Stealth",
+   "full_name": "Exploitation for Stealth",
+   "url": "https://attack.mitre.org/techniques/T1211",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": false
+  },
+  "T1212": {
+   "name": "Exploitation for Credential Access",
+   "full_name": "Exploitation for Credential Access",
+   "url": "https://attack.mitre.org/techniques/T1212",
+   "tactics": [
+    "credential-access"
+   ],
+   "is_subtechnique": false
+  },
+  "T1213": {
+   "name": "Data from Information Repositories",
+   "full_name": "Data from Information Repositories",
+   "url": "https://attack.mitre.org/techniques/T1213",
+   "tactics": [
+    "collection"
+   ],
+   "is_subtechnique": false
+  },
+  "T1213.001": {
+   "name": "Confluence",
+   "full_name": "Data from Information Repositories: Confluence",
+   "url": "https://attack.mitre.org/techniques/T1213/001",
+   "tactics": [
+    "collection"
+   ],
+   "is_subtechnique": true
+  },
+  "T1213.002": {
+   "name": "Sharepoint",
+   "full_name": "Data from Information Repositories: Sharepoint",
+   "url": "https://attack.mitre.org/techniques/T1213/002",
+   "tactics": [
+    "collection"
+   ],
+   "is_subtechnique": true
+  },
+  "T1213.003": {
+   "name": "Code Repositories",
+   "full_name": "Data from Information Repositories: Code Repositories",
+   "url": "https://attack.mitre.org/techniques/T1213/003",
+   "tactics": [
+    "collection"
+   ],
+   "is_subtechnique": true
+  },
+  "T1213.004": {
+   "name": "Customer Relationship Management Software",
+   "full_name": "Data from Information Repositories: Customer Relationship Management Software",
+   "url": "https://attack.mitre.org/techniques/T1213/004",
+   "tactics": [
+    "collection"
+   ],
+   "is_subtechnique": true
+  },
+  "T1213.005": {
+   "name": "Messaging Applications",
+   "full_name": "Data from Information Repositories: Messaging Applications",
+   "url": "https://attack.mitre.org/techniques/T1213/005",
+   "tactics": [
+    "collection"
+   ],
+   "is_subtechnique": true
+  },
+  "T1213.006": {
+   "name": "Databases",
+   "full_name": "Data from Information Repositories: Databases",
+   "url": "https://attack.mitre.org/techniques/T1213/006",
+   "tactics": [
+    "collection"
+   ],
+   "is_subtechnique": true
+  },
+  "T1216": {
+   "name": "System Script Proxy Execution",
+   "full_name": "System Script Proxy Execution",
+   "url": "https://attack.mitre.org/techniques/T1216",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": false
+  },
+  "T1216.001": {
+   "name": "PubPrn",
+   "full_name": "System Script Proxy Execution: PubPrn",
+   "url": "https://attack.mitre.org/techniques/T1216/001",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1216.002": {
+   "name": "SyncAppvPublishingServer",
+   "full_name": "System Script Proxy Execution: SyncAppvPublishingServer",
+   "url": "https://attack.mitre.org/techniques/T1216/002",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1217": {
+   "name": "Browser Information Discovery",
+   "full_name": "Browser Information Discovery",
+   "url": "https://attack.mitre.org/techniques/T1217",
+   "tactics": [
+    "discovery"
+   ],
+   "is_subtechnique": false
+  },
+  "T1218": {
+   "name": "System Binary Proxy Execution",
+   "full_name": "System Binary Proxy Execution",
+   "url": "https://attack.mitre.org/techniques/T1218",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": false
+  },
+  "T1218.001": {
+   "name": "Compiled HTML File",
+   "full_name": "System Binary Proxy Execution: Compiled HTML File",
+   "url": "https://attack.mitre.org/techniques/T1218/001",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1218.002": {
+   "name": "Control Panel",
+   "full_name": "System Binary Proxy Execution: Control Panel",
+   "url": "https://attack.mitre.org/techniques/T1218/002",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1218.003": {
+   "name": "CMSTP",
+   "full_name": "System Binary Proxy Execution: CMSTP",
+   "url": "https://attack.mitre.org/techniques/T1218/003",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1218.004": {
+   "name": "InstallUtil",
+   "full_name": "System Binary Proxy Execution: InstallUtil",
+   "url": "https://attack.mitre.org/techniques/T1218/004",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1218.005": {
+   "name": "Mshta",
+   "full_name": "System Binary Proxy Execution: Mshta",
+   "url": "https://attack.mitre.org/techniques/T1218/005",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1218.007": {
+   "name": "Msiexec",
+   "full_name": "System Binary Proxy Execution: Msiexec",
+   "url": "https://attack.mitre.org/techniques/T1218/007",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1218.008": {
+   "name": "Odbcconf",
+   "full_name": "System Binary Proxy Execution: Odbcconf",
+   "url": "https://attack.mitre.org/techniques/T1218/008",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1218.009": {
+   "name": "Regsvcs/Regasm",
+   "full_name": "System Binary Proxy Execution: Regsvcs/Regasm",
+   "url": "https://attack.mitre.org/techniques/T1218/009",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1218.010": {
+   "name": "Regsvr32",
+   "full_name": "System Binary Proxy Execution: Regsvr32",
+   "url": "https://attack.mitre.org/techniques/T1218/010",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1218.011": {
+   "name": "Rundll32",
+   "full_name": "System Binary Proxy Execution: Rundll32",
+   "url": "https://attack.mitre.org/techniques/T1218/011",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1218.012": {
+   "name": "Verclsid",
+   "full_name": "System Binary Proxy Execution: Verclsid",
+   "url": "https://attack.mitre.org/techniques/T1218/012",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1218.013": {
+   "name": "Mavinject",
+   "full_name": "System Binary Proxy Execution: Mavinject",
+   "url": "https://attack.mitre.org/techniques/T1218/013",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1218.014": {
+   "name": "MMC",
+   "full_name": "System Binary Proxy Execution: MMC",
+   "url": "https://attack.mitre.org/techniques/T1218/014",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1218.015": {
+   "name": "Electron Applications",
+   "full_name": "System Binary Proxy Execution: Electron Applications",
+   "url": "https://attack.mitre.org/techniques/T1218/015",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1219": {
+   "name": "Remote Access Tools",
+   "full_name": "Remote Access Tools",
+   "url": "https://attack.mitre.org/techniques/T1219",
+   "tactics": [
+    "command-and-control"
+   ],
+   "is_subtechnique": false
+  },
+  "T1219.001": {
+   "name": "IDE Tunneling",
+   "full_name": "Remote Access Tools: IDE Tunneling",
+   "url": "https://attack.mitre.org/techniques/T1219/001",
+   "tactics": [
+    "command-and-control"
+   ],
+   "is_subtechnique": true
+  },
+  "T1219.002": {
+   "name": "Remote Desktop Software",
+   "full_name": "Remote Access Tools: Remote Desktop Software",
+   "url": "https://attack.mitre.org/techniques/T1219/002",
+   "tactics": [
+    "command-and-control"
+   ],
+   "is_subtechnique": true
+  },
+  "T1219.003": {
+   "name": "Remote Access Hardware",
+   "full_name": "Remote Access Tools: Remote Access Hardware",
+   "url": "https://attack.mitre.org/techniques/T1219/003",
+   "tactics": [
+    "command-and-control"
+   ],
+   "is_subtechnique": true
+  },
+  "T1220": {
+   "name": "XSL Script Processing",
+   "full_name": "XSL Script Processing",
+   "url": "https://attack.mitre.org/techniques/T1220",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": false
+  },
+  "T1221": {
+   "name": "Template Injection",
+   "full_name": "Template Injection",
+   "url": "https://attack.mitre.org/techniques/T1221",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": false
+  },
+  "T1222": {
+   "name": "File and Directory Permissions Modification",
+   "full_name": "File and Directory Permissions Modification",
+   "url": "https://attack.mitre.org/techniques/T1222",
+   "tactics": [
+    "defense-impairment"
+   ],
+   "is_subtechnique": false
+  },
+  "T1222.001": {
+   "name": "Windows Permissions",
+   "full_name": "File and Directory Permissions Modification: Windows Permissions",
+   "url": "https://attack.mitre.org/techniques/T1222/001",
+   "tactics": [
+    "defense-impairment"
+   ],
+   "is_subtechnique": true
+  },
+  "T1222.002": {
+   "name": "Linux and Mac Permissions",
+   "full_name": "File and Directory Permissions Modification: Linux and Mac Permissions",
+   "url": "https://attack.mitre.org/techniques/T1222/002",
+   "tactics": [
+    "defense-impairment"
+   ],
+   "is_subtechnique": true
+  },
+  "T1480": {
+   "name": "Execution Guardrails",
+   "full_name": "Execution Guardrails",
+   "url": "https://attack.mitre.org/techniques/T1480",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": false
+  },
+  "T1480.001": {
+   "name": "Environmental Keying",
+   "full_name": "Execution Guardrails: Environmental Keying",
+   "url": "https://attack.mitre.org/techniques/T1480/001",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1480.002": {
+   "name": "Mutual Exclusion",
+   "full_name": "Execution Guardrails: Mutual Exclusion",
+   "url": "https://attack.mitre.org/techniques/T1480/002",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1482": {
+   "name": "Domain Trust Discovery",
+   "full_name": "Domain Trust Discovery",
+   "url": "https://attack.mitre.org/techniques/T1482",
+   "tactics": [
+    "discovery"
+   ],
+   "is_subtechnique": false
+  },
+  "T1484": {
+   "name": "Domain or Tenant Policy Modification",
+   "full_name": "Domain or Tenant Policy Modification",
+   "url": "https://attack.mitre.org/techniques/T1484",
+   "tactics": [
+    "defense-impairment",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": false
+  },
+  "T1484.001": {
+   "name": "Group Policy Modification",
+   "full_name": "Domain or Tenant Policy Modification: Group Policy Modification",
+   "url": "https://attack.mitre.org/techniques/T1484/001",
+   "tactics": [
+    "defense-impairment",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1484.002": {
+   "name": "Trust Modification",
+   "full_name": "Domain or Tenant Policy Modification: Trust Modification",
+   "url": "https://attack.mitre.org/techniques/T1484/002",
+   "tactics": [
+    "defense-impairment",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1485": {
+   "name": "Data Destruction",
+   "full_name": "Data Destruction",
+   "url": "https://attack.mitre.org/techniques/T1485",
+   "tactics": [
+    "impact"
+   ],
+   "is_subtechnique": false
+  },
+  "T1485.001": {
+   "name": "Lifecycle-Triggered Deletion",
+   "full_name": "Data Destruction: Lifecycle-Triggered Deletion",
+   "url": "https://attack.mitre.org/techniques/T1485/001",
+   "tactics": [
+    "impact"
+   ],
+   "is_subtechnique": true
+  },
+  "T1486": {
+   "name": "Data Encrypted for Impact",
+   "full_name": "Data Encrypted for Impact",
+   "url": "https://attack.mitre.org/techniques/T1486",
+   "tactics": [
+    "impact"
+   ],
+   "is_subtechnique": false
+  },
+  "T1489": {
+   "name": "Service Stop",
+   "full_name": "Service Stop",
+   "url": "https://attack.mitre.org/techniques/T1489",
+   "tactics": [
+    "impact"
+   ],
+   "is_subtechnique": false
+  },
+  "T1490": {
+   "name": "Inhibit System Recovery",
+   "full_name": "Inhibit System Recovery",
+   "url": "https://attack.mitre.org/techniques/T1490",
+   "tactics": [
+    "impact"
+   ],
+   "is_subtechnique": false
+  },
+  "T1491": {
+   "name": "Defacement",
+   "full_name": "Defacement",
+   "url": "https://attack.mitre.org/techniques/T1491",
+   "tactics": [
+    "impact"
+   ],
+   "is_subtechnique": false
+  },
+  "T1491.001": {
+   "name": "Internal Defacement",
+   "full_name": "Defacement: Internal Defacement",
+   "url": "https://attack.mitre.org/techniques/T1491/001",
+   "tactics": [
+    "impact"
+   ],
+   "is_subtechnique": true
+  },
+  "T1491.002": {
+   "name": "External Defacement",
+   "full_name": "Defacement: External Defacement",
+   "url": "https://attack.mitre.org/techniques/T1491/002",
+   "tactics": [
+    "impact"
+   ],
+   "is_subtechnique": true
+  },
+  "T1495": {
+   "name": "Firmware Corruption",
+   "full_name": "Firmware Corruption",
+   "url": "https://attack.mitre.org/techniques/T1495",
+   "tactics": [
+    "impact"
+   ],
+   "is_subtechnique": false
+  },
+  "T1496": {
+   "name": "Resource Hijacking",
+   "full_name": "Resource Hijacking",
+   "url": "https://attack.mitre.org/techniques/T1496",
+   "tactics": [
+    "impact"
+   ],
+   "is_subtechnique": false
+  },
+  "T1496.001": {
+   "name": "Compute Hijacking",
+   "full_name": "Resource Hijacking: Compute Hijacking",
+   "url": "https://attack.mitre.org/techniques/T1496/001",
+   "tactics": [
+    "impact"
+   ],
+   "is_subtechnique": true
+  },
+  "T1496.002": {
+   "name": "Bandwidth Hijacking",
+   "full_name": "Resource Hijacking: Bandwidth Hijacking",
+   "url": "https://attack.mitre.org/techniques/T1496/002",
+   "tactics": [
+    "impact"
+   ],
+   "is_subtechnique": true
+  },
+  "T1496.003": {
+   "name": "SMS Pumping",
+   "full_name": "Resource Hijacking: SMS Pumping",
+   "url": "https://attack.mitre.org/techniques/T1496/003",
+   "tactics": [
+    "impact"
+   ],
+   "is_subtechnique": true
+  },
+  "T1496.004": {
+   "name": "Cloud Service Hijacking",
+   "full_name": "Resource Hijacking: Cloud Service Hijacking",
+   "url": "https://attack.mitre.org/techniques/T1496/004",
+   "tactics": [
+    "impact"
+   ],
+   "is_subtechnique": true
+  },
+  "T1497": {
+   "name": "Virtualization/Sandbox Evasion",
+   "full_name": "Virtualization/Sandbox Evasion",
+   "url": "https://attack.mitre.org/techniques/T1497",
+   "tactics": [
+    "stealth",
+    "discovery"
+   ],
+   "is_subtechnique": false
+  },
+  "T1497.001": {
+   "name": "System Checks",
+   "full_name": "Virtualization/Sandbox Evasion: System Checks",
+   "url": "https://attack.mitre.org/techniques/T1497/001",
+   "tactics": [
+    "stealth",
+    "discovery"
+   ],
+   "is_subtechnique": true
+  },
+  "T1497.002": {
+   "name": "User Activity Based Checks",
+   "full_name": "Virtualization/Sandbox Evasion: User Activity Based Checks",
+   "url": "https://attack.mitre.org/techniques/T1497/002",
+   "tactics": [
+    "stealth",
+    "discovery"
+   ],
+   "is_subtechnique": true
+  },
+  "T1497.003": {
+   "name": "Time Based Checks",
+   "full_name": "Virtualization/Sandbox Evasion: Time Based Checks",
+   "url": "https://attack.mitre.org/techniques/T1497/003",
+   "tactics": [
+    "stealth",
+    "discovery"
+   ],
+   "is_subtechnique": true
+  },
+  "T1498": {
+   "name": "Network Denial of Service",
+   "full_name": "Network Denial of Service",
+   "url": "https://attack.mitre.org/techniques/T1498",
+   "tactics": [
+    "impact"
+   ],
+   "is_subtechnique": false
+  },
+  "T1498.001": {
+   "name": "Direct Network Flood",
+   "full_name": "Network Denial of Service: Direct Network Flood",
+   "url": "https://attack.mitre.org/techniques/T1498/001",
+   "tactics": [
+    "impact"
+   ],
+   "is_subtechnique": true
+  },
+  "T1498.002": {
+   "name": "Reflection Amplification",
+   "full_name": "Network Denial of Service: Reflection Amplification",
+   "url": "https://attack.mitre.org/techniques/T1498/002",
+   "tactics": [
+    "impact"
+   ],
+   "is_subtechnique": true
+  },
+  "T1499": {
+   "name": "Endpoint Denial of Service",
+   "full_name": "Endpoint Denial of Service",
+   "url": "https://attack.mitre.org/techniques/T1499",
+   "tactics": [
+    "impact"
+   ],
+   "is_subtechnique": false
+  },
+  "T1499.001": {
+   "name": "OS Exhaustion Flood",
+   "full_name": "Endpoint Denial of Service: OS Exhaustion Flood",
+   "url": "https://attack.mitre.org/techniques/T1499/001",
+   "tactics": [
+    "impact"
+   ],
+   "is_subtechnique": true
+  },
+  "T1499.002": {
+   "name": "Service Exhaustion Flood",
+   "full_name": "Endpoint Denial of Service: Service Exhaustion Flood",
+   "url": "https://attack.mitre.org/techniques/T1499/002",
+   "tactics": [
+    "impact"
+   ],
+   "is_subtechnique": true
+  },
+  "T1499.003": {
+   "name": "Application Exhaustion Flood",
+   "full_name": "Endpoint Denial of Service: Application Exhaustion Flood",
+   "url": "https://attack.mitre.org/techniques/T1499/003",
+   "tactics": [
+    "impact"
+   ],
+   "is_subtechnique": true
+  },
+  "T1499.004": {
+   "name": "Application or System Exploitation",
+   "full_name": "Endpoint Denial of Service: Application or System Exploitation",
+   "url": "https://attack.mitre.org/techniques/T1499/004",
+   "tactics": [
+    "impact"
+   ],
+   "is_subtechnique": true
+  },
+  "T1505": {
+   "name": "Server Software Component",
+   "full_name": "Server Software Component",
+   "url": "https://attack.mitre.org/techniques/T1505",
+   "tactics": [
+    "persistence"
+   ],
+   "is_subtechnique": false
+  },
+  "T1505.001": {
+   "name": "SQL Stored Procedures",
+   "full_name": "Server Software Component: SQL Stored Procedures",
+   "url": "https://attack.mitre.org/techniques/T1505/001",
+   "tactics": [
+    "persistence"
+   ],
+   "is_subtechnique": true
+  },
+  "T1505.002": {
+   "name": "Transport Agent",
+   "full_name": "Server Software Component: Transport Agent",
+   "url": "https://attack.mitre.org/techniques/T1505/002",
+   "tactics": [
+    "persistence"
+   ],
+   "is_subtechnique": true
+  },
+  "T1505.003": {
+   "name": "Web Shell",
+   "full_name": "Server Software Component: Web Shell",
+   "url": "https://attack.mitre.org/techniques/T1505/003",
+   "tactics": [
+    "persistence"
+   ],
+   "is_subtechnique": true
+  },
+  "T1505.004": {
+   "name": "IIS Components",
+   "full_name": "Server Software Component: IIS Components",
+   "url": "https://attack.mitre.org/techniques/T1505/004",
+   "tactics": [
+    "persistence"
+   ],
+   "is_subtechnique": true
+  },
+  "T1505.005": {
+   "name": "Terminal Services DLL",
+   "full_name": "Server Software Component: Terminal Services DLL",
+   "url": "https://attack.mitre.org/techniques/T1505/005",
+   "tactics": [
+    "persistence"
+   ],
+   "is_subtechnique": true
+  },
+  "T1505.006": {
+   "name": "vSphere Installation Bundles",
+   "full_name": "Server Software Component: vSphere Installation Bundles",
+   "url": "https://attack.mitre.org/techniques/T1505/006",
+   "tactics": [
+    "persistence"
+   ],
+   "is_subtechnique": true
+  },
+  "T1518": {
+   "name": "Software Discovery",
+   "full_name": "Software Discovery",
+   "url": "https://attack.mitre.org/techniques/T1518",
+   "tactics": [
+    "discovery"
+   ],
+   "is_subtechnique": false
+  },
+  "T1518.001": {
+   "name": "Security Software Discovery",
+   "full_name": "Software Discovery: Security Software Discovery",
+   "url": "https://attack.mitre.org/techniques/T1518/001",
+   "tactics": [
+    "discovery"
+   ],
+   "is_subtechnique": true
+  },
+  "T1518.002": {
+   "name": "Backup Software Discovery",
+   "full_name": "Software Discovery: Backup Software Discovery",
+   "url": "https://attack.mitre.org/techniques/T1518/002",
+   "tactics": [
+    "discovery"
+   ],
+   "is_subtechnique": true
+  },
+  "T1525": {
+   "name": "Implant Internal Image",
+   "full_name": "Implant Internal Image",
+   "url": "https://attack.mitre.org/techniques/T1525",
+   "tactics": [
+    "persistence"
+   ],
+   "is_subtechnique": false
+  },
+  "T1526": {
+   "name": "Cloud Service Discovery",
+   "full_name": "Cloud Service Discovery",
+   "url": "https://attack.mitre.org/techniques/T1526",
+   "tactics": [
+    "discovery"
+   ],
+   "is_subtechnique": false
+  },
+  "T1528": {
+   "name": "Steal Application Access Token",
+   "full_name": "Steal Application Access Token",
+   "url": "https://attack.mitre.org/techniques/T1528",
+   "tactics": [
+    "credential-access"
+   ],
+   "is_subtechnique": false
+  },
+  "T1529": {
+   "name": "System Shutdown/Reboot",
+   "full_name": "System Shutdown/Reboot",
+   "url": "https://attack.mitre.org/techniques/T1529",
+   "tactics": [
+    "impact"
+   ],
+   "is_subtechnique": false
+  },
+  "T1530": {
+   "name": "Data from Cloud Storage",
+   "full_name": "Data from Cloud Storage",
+   "url": "https://attack.mitre.org/techniques/T1530",
+   "tactics": [
+    "collection"
+   ],
+   "is_subtechnique": false
+  },
+  "T1531": {
+   "name": "Account Access Removal",
+   "full_name": "Account Access Removal",
+   "url": "https://attack.mitre.org/techniques/T1531",
+   "tactics": [
+    "impact"
+   ],
+   "is_subtechnique": false
+  },
+  "T1534": {
+   "name": "Internal Spearphishing",
+   "full_name": "Internal Spearphishing",
+   "url": "https://attack.mitre.org/techniques/T1534",
+   "tactics": [
+    "lateral-movement"
+   ],
+   "is_subtechnique": false
+  },
+  "T1535": {
+   "name": "Unused/Unsupported Cloud Regions",
+   "full_name": "Unused/Unsupported Cloud Regions",
+   "url": "https://attack.mitre.org/techniques/T1535",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": false
+  },
+  "T1537": {
+   "name": "Transfer Data to Cloud Account",
+   "full_name": "Transfer Data to Cloud Account",
+   "url": "https://attack.mitre.org/techniques/T1537",
+   "tactics": [
+    "exfiltration"
+   ],
+   "is_subtechnique": false
+  },
+  "T1538": {
+   "name": "Cloud Service Dashboard",
+   "full_name": "Cloud Service Dashboard",
+   "url": "https://attack.mitre.org/techniques/T1538",
+   "tactics": [
+    "discovery"
+   ],
+   "is_subtechnique": false
+  },
+  "T1539": {
+   "name": "Steal Web Session Cookie",
+   "full_name": "Steal Web Session Cookie",
+   "url": "https://attack.mitre.org/techniques/T1539",
+   "tactics": [
+    "credential-access"
+   ],
+   "is_subtechnique": false
+  },
+  "T1542": {
+   "name": "Pre-OS Boot",
+   "full_name": "Pre-OS Boot",
+   "url": "https://attack.mitre.org/techniques/T1542",
+   "tactics": [
+    "stealth",
+    "persistence"
+   ],
+   "is_subtechnique": false
+  },
+  "T1542.001": {
+   "name": "System Firmware",
+   "full_name": "Pre-OS Boot: System Firmware",
+   "url": "https://attack.mitre.org/techniques/T1542/001",
+   "tactics": [
+    "stealth",
+    "persistence"
+   ],
+   "is_subtechnique": true
+  },
+  "T1542.002": {
+   "name": "Component Firmware",
+   "full_name": "Pre-OS Boot: Component Firmware",
+   "url": "https://attack.mitre.org/techniques/T1542/002",
+   "tactics": [
+    "stealth",
+    "persistence"
+   ],
+   "is_subtechnique": true
+  },
+  "T1542.003": {
+   "name": "Bootkit",
+   "full_name": "Pre-OS Boot: Bootkit",
+   "url": "https://attack.mitre.org/techniques/T1542/003",
+   "tactics": [
+    "stealth",
+    "persistence"
+   ],
+   "is_subtechnique": true
+  },
+  "T1542.004": {
+   "name": "ROMMONkit",
+   "full_name": "Pre-OS Boot: ROMMONkit",
+   "url": "https://attack.mitre.org/techniques/T1542/004",
+   "tactics": [
+    "stealth",
+    "persistence"
+   ],
+   "is_subtechnique": true
+  },
+  "T1542.005": {
+   "name": "TFTP Boot",
+   "full_name": "Pre-OS Boot: TFTP Boot",
+   "url": "https://attack.mitre.org/techniques/T1542/005",
+   "tactics": [
+    "stealth",
+    "persistence"
+   ],
+   "is_subtechnique": true
+  },
+  "T1543": {
+   "name": "Create or Modify System Process",
+   "full_name": "Create or Modify System Process",
+   "url": "https://attack.mitre.org/techniques/T1543",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": false
+  },
+  "T1543.001": {
+   "name": "Launch Agent",
+   "full_name": "Create or Modify System Process: Launch Agent",
+   "url": "https://attack.mitre.org/techniques/T1543/001",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1543.002": {
+   "name": "Systemd Service",
+   "full_name": "Create or Modify System Process: Systemd Service",
+   "url": "https://attack.mitre.org/techniques/T1543/002",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1543.003": {
+   "name": "Windows Service",
+   "full_name": "Create or Modify System Process: Windows Service",
+   "url": "https://attack.mitre.org/techniques/T1543/003",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1543.004": {
+   "name": "Launch Daemon",
+   "full_name": "Create or Modify System Process: Launch Daemon",
+   "url": "https://attack.mitre.org/techniques/T1543/004",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1543.005": {
+   "name": "Container Service",
+   "full_name": "Create or Modify System Process: Container Service",
+   "url": "https://attack.mitre.org/techniques/T1543/005",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1546": {
+   "name": "Event Triggered Execution",
+   "full_name": "Event Triggered Execution",
+   "url": "https://attack.mitre.org/techniques/T1546",
+   "tactics": [
+    "privilege-escalation",
+    "persistence"
+   ],
+   "is_subtechnique": false
+  },
+  "T1546.001": {
+   "name": "Change Default File Association",
+   "full_name": "Event Triggered Execution: Change Default File Association",
+   "url": "https://attack.mitre.org/techniques/T1546/001",
+   "tactics": [
+    "privilege-escalation",
+    "persistence"
+   ],
+   "is_subtechnique": true
+  },
+  "T1546.002": {
+   "name": "Screensaver",
+   "full_name": "Event Triggered Execution: Screensaver",
+   "url": "https://attack.mitre.org/techniques/T1546/002",
+   "tactics": [
+    "privilege-escalation",
+    "persistence"
+   ],
+   "is_subtechnique": true
+  },
+  "T1546.003": {
+   "name": "Windows Management Instrumentation Event Subscription",
+   "full_name": "Event Triggered Execution: Windows Management Instrumentation Event Subscription",
+   "url": "https://attack.mitre.org/techniques/T1546/003",
+   "tactics": [
+    "privilege-escalation",
+    "persistence"
+   ],
+   "is_subtechnique": true
+  },
+  "T1546.004": {
+   "name": "Unix Shell Configuration Modification",
+   "full_name": "Event Triggered Execution: Unix Shell Configuration Modification",
+   "url": "https://attack.mitre.org/techniques/T1546/004",
+   "tactics": [
+    "privilege-escalation",
+    "persistence"
+   ],
+   "is_subtechnique": true
+  },
+  "T1546.005": {
+   "name": "Trap",
+   "full_name": "Event Triggered Execution: Trap",
+   "url": "https://attack.mitre.org/techniques/T1546/005",
+   "tactics": [
+    "privilege-escalation",
+    "persistence"
+   ],
+   "is_subtechnique": true
+  },
+  "T1546.006": {
+   "name": "LC_LOAD_DYLIB Addition",
+   "full_name": "Event Triggered Execution: LC_LOAD_DYLIB Addition",
+   "url": "https://attack.mitre.org/techniques/T1546/006",
+   "tactics": [
+    "privilege-escalation",
+    "persistence"
+   ],
+   "is_subtechnique": true
+  },
+  "T1546.007": {
+   "name": "Netsh Helper DLL",
+   "full_name": "Event Triggered Execution: Netsh Helper DLL",
+   "url": "https://attack.mitre.org/techniques/T1546/007",
+   "tactics": [
+    "privilege-escalation",
+    "persistence"
+   ],
+   "is_subtechnique": true
+  },
+  "T1546.008": {
+   "name": "Accessibility Features",
+   "full_name": "Event Triggered Execution: Accessibility Features",
+   "url": "https://attack.mitre.org/techniques/T1546/008",
+   "tactics": [
+    "privilege-escalation",
+    "persistence"
+   ],
+   "is_subtechnique": true
+  },
+  "T1546.009": {
+   "name": "AppCert DLLs",
+   "full_name": "Event Triggered Execution: AppCert DLLs",
+   "url": "https://attack.mitre.org/techniques/T1546/009",
+   "tactics": [
+    "privilege-escalation",
+    "persistence"
+   ],
+   "is_subtechnique": true
+  },
+  "T1546.010": {
+   "name": "AppInit DLLs",
+   "full_name": "Event Triggered Execution: AppInit DLLs",
+   "url": "https://attack.mitre.org/techniques/T1546/010",
+   "tactics": [
+    "privilege-escalation",
+    "persistence"
+   ],
+   "is_subtechnique": true
+  },
+  "T1546.011": {
+   "name": "Application Shimming",
+   "full_name": "Event Triggered Execution: Application Shimming",
+   "url": "https://attack.mitre.org/techniques/T1546/011",
+   "tactics": [
+    "privilege-escalation",
+    "persistence"
+   ],
+   "is_subtechnique": true
+  },
+  "T1546.012": {
+   "name": "Image File Execution Options Injection",
+   "full_name": "Event Triggered Execution: Image File Execution Options Injection",
+   "url": "https://attack.mitre.org/techniques/T1546/012",
+   "tactics": [
+    "privilege-escalation",
+    "persistence"
+   ],
+   "is_subtechnique": true
+  },
+  "T1546.013": {
+   "name": "PowerShell Profile",
+   "full_name": "Event Triggered Execution: PowerShell Profile",
+   "url": "https://attack.mitre.org/techniques/T1546/013",
+   "tactics": [
+    "privilege-escalation",
+    "persistence"
+   ],
+   "is_subtechnique": true
+  },
+  "T1546.014": {
+   "name": "Emond",
+   "full_name": "Event Triggered Execution: Emond",
+   "url": "https://attack.mitre.org/techniques/T1546/014",
+   "tactics": [
+    "privilege-escalation",
+    "persistence"
+   ],
+   "is_subtechnique": true
+  },
+  "T1546.015": {
+   "name": "Component Object Model Hijacking",
+   "full_name": "Event Triggered Execution: Component Object Model Hijacking",
+   "url": "https://attack.mitre.org/techniques/T1546/015",
+   "tactics": [
+    "privilege-escalation",
+    "persistence"
+   ],
+   "is_subtechnique": true
+  },
+  "T1546.016": {
+   "name": "Installer Packages",
+   "full_name": "Event Triggered Execution: Installer Packages",
+   "url": "https://attack.mitre.org/techniques/T1546/016",
+   "tactics": [
+    "privilege-escalation",
+    "persistence"
+   ],
+   "is_subtechnique": true
+  },
+  "T1546.017": {
+   "name": "Udev Rules",
+   "full_name": "Event Triggered Execution: Udev Rules",
+   "url": "https://attack.mitre.org/techniques/T1546/017",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1546.018": {
+   "name": "Python Startup Hooks",
+   "full_name": "Event Triggered Execution: Python Startup Hooks",
+   "url": "https://attack.mitre.org/techniques/T1546/018",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1547": {
+   "name": "Boot or Logon Autostart Execution",
+   "full_name": "Boot or Logon Autostart Execution",
+   "url": "https://attack.mitre.org/techniques/T1547",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": false
+  },
+  "T1547.001": {
+   "name": "Registry Run Keys / Startup Folder",
+   "full_name": "Boot or Logon Autostart Execution: Registry Run Keys / Startup Folder",
+   "url": "https://attack.mitre.org/techniques/T1547/001",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1547.002": {
+   "name": "Authentication Package",
+   "full_name": "Boot or Logon Autostart Execution: Authentication Package",
+   "url": "https://attack.mitre.org/techniques/T1547/002",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1547.003": {
+   "name": "Time Providers",
+   "full_name": "Boot or Logon Autostart Execution: Time Providers",
+   "url": "https://attack.mitre.org/techniques/T1547/003",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1547.004": {
+   "name": "Winlogon Helper DLL",
+   "full_name": "Boot or Logon Autostart Execution: Winlogon Helper DLL",
+   "url": "https://attack.mitre.org/techniques/T1547/004",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1547.005": {
+   "name": "Security Support Provider",
+   "full_name": "Boot or Logon Autostart Execution: Security Support Provider",
+   "url": "https://attack.mitre.org/techniques/T1547/005",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1547.006": {
+   "name": "Kernel Modules and Extensions",
+   "full_name": "Boot or Logon Autostart Execution: Kernel Modules and Extensions",
+   "url": "https://attack.mitre.org/techniques/T1547/006",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1547.007": {
+   "name": "Re-opened Applications",
+   "full_name": "Boot or Logon Autostart Execution: Re-opened Applications",
+   "url": "https://attack.mitre.org/techniques/T1547/007",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1547.008": {
+   "name": "LSASS Driver",
+   "full_name": "Boot or Logon Autostart Execution: LSASS Driver",
+   "url": "https://attack.mitre.org/techniques/T1547/008",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1547.009": {
+   "name": "Shortcut Modification",
+   "full_name": "Boot or Logon Autostart Execution: Shortcut Modification",
+   "url": "https://attack.mitre.org/techniques/T1547/009",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1547.010": {
+   "name": "Port Monitors",
+   "full_name": "Boot or Logon Autostart Execution: Port Monitors",
+   "url": "https://attack.mitre.org/techniques/T1547/010",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1547.012": {
+   "name": "Print Processors",
+   "full_name": "Boot or Logon Autostart Execution: Print Processors",
+   "url": "https://attack.mitre.org/techniques/T1547/012",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1547.013": {
+   "name": "XDG Autostart Entries",
+   "full_name": "Boot or Logon Autostart Execution: XDG Autostart Entries",
+   "url": "https://attack.mitre.org/techniques/T1547/013",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1547.014": {
+   "name": "Active Setup",
+   "full_name": "Boot or Logon Autostart Execution: Active Setup",
+   "url": "https://attack.mitre.org/techniques/T1547/014",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1547.015": {
+   "name": "Login Items",
+   "full_name": "Boot or Logon Autostart Execution: Login Items",
+   "url": "https://attack.mitre.org/techniques/T1547/015",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1548": {
+   "name": "Abuse Elevation Control Mechanism",
+   "full_name": "Abuse Elevation Control Mechanism",
+   "url": "https://attack.mitre.org/techniques/T1548",
+   "tactics": [
+    "privilege-escalation"
+   ],
+   "is_subtechnique": false
+  },
+  "T1548.001": {
+   "name": "Setuid and Setgid",
+   "full_name": "Abuse Elevation Control Mechanism: Setuid and Setgid",
+   "url": "https://attack.mitre.org/techniques/T1548/001",
+   "tactics": [
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1548.002": {
+   "name": "Bypass User Account Control",
+   "full_name": "Abuse Elevation Control Mechanism: Bypass User Account Control",
+   "url": "https://attack.mitre.org/techniques/T1548/002",
+   "tactics": [
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1548.003": {
+   "name": "Sudo and Sudo Caching",
+   "full_name": "Abuse Elevation Control Mechanism: Sudo and Sudo Caching",
+   "url": "https://attack.mitre.org/techniques/T1548/003",
+   "tactics": [
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1548.004": {
+   "name": "Elevated Execution with Prompt",
+   "full_name": "Abuse Elevation Control Mechanism: Elevated Execution with Prompt",
+   "url": "https://attack.mitre.org/techniques/T1548/004",
+   "tactics": [
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1548.005": {
+   "name": "Temporary Elevated Cloud Access",
+   "full_name": "Abuse Elevation Control Mechanism: Temporary Elevated Cloud Access",
+   "url": "https://attack.mitre.org/techniques/T1548/005",
+   "tactics": [
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1548.006": {
+   "name": "TCC Manipulation",
+   "full_name": "Abuse Elevation Control Mechanism: TCC Manipulation",
+   "url": "https://attack.mitre.org/techniques/T1548/006",
+   "tactics": [
+    "privilege-escalation"
+   ],
+   "is_subtechnique": true
+  },
+  "T1550": {
+   "name": "Use Alternate Authentication Material",
+   "full_name": "Use Alternate Authentication Material",
+   "url": "https://attack.mitre.org/techniques/T1550",
+   "tactics": [
+    "lateral-movement"
+   ],
+   "is_subtechnique": false
+  },
+  "T1550.001": {
+   "name": "Application Access Token",
+   "full_name": "Use Alternate Authentication Material: Application Access Token",
+   "url": "https://attack.mitre.org/techniques/T1550/001",
+   "tactics": [
+    "lateral-movement"
+   ],
+   "is_subtechnique": true
+  },
+  "T1550.002": {
+   "name": "Pass the Hash",
+   "full_name": "Use Alternate Authentication Material: Pass the Hash",
+   "url": "https://attack.mitre.org/techniques/T1550/002",
+   "tactics": [
+    "lateral-movement"
+   ],
+   "is_subtechnique": true
+  },
+  "T1550.003": {
+   "name": "Pass the Ticket",
+   "full_name": "Use Alternate Authentication Material: Pass the Ticket",
+   "url": "https://attack.mitre.org/techniques/T1550/003",
+   "tactics": [
+    "lateral-movement"
+   ],
+   "is_subtechnique": true
+  },
+  "T1550.004": {
+   "name": "Web Session Cookie",
+   "full_name": "Use Alternate Authentication Material: Web Session Cookie",
+   "url": "https://attack.mitre.org/techniques/T1550/004",
+   "tactics": [
+    "lateral-movement"
+   ],
+   "is_subtechnique": true
+  },
+  "T1552": {
+   "name": "Unsecured Credentials",
+   "full_name": "Unsecured Credentials",
+   "url": "https://attack.mitre.org/techniques/T1552",
+   "tactics": [
+    "credential-access"
+   ],
+   "is_subtechnique": false
+  },
+  "T1552.001": {
+   "name": "Credentials In Files",
+   "full_name": "Unsecured Credentials: Credentials In Files",
+   "url": "https://attack.mitre.org/techniques/T1552/001",
+   "tactics": [
+    "credential-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1552.002": {
+   "name": "Credentials in Registry",
+   "full_name": "Unsecured Credentials: Credentials in Registry",
+   "url": "https://attack.mitre.org/techniques/T1552/002",
+   "tactics": [
+    "credential-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1552.003": {
+   "name": "Shell History",
+   "full_name": "Unsecured Credentials: Shell History",
+   "url": "https://attack.mitre.org/techniques/T1552/003",
+   "tactics": [
+    "credential-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1552.004": {
+   "name": "Private Keys",
+   "full_name": "Unsecured Credentials: Private Keys",
+   "url": "https://attack.mitre.org/techniques/T1552/004",
+   "tactics": [
+    "credential-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1552.005": {
+   "name": "Cloud Instance Metadata API",
+   "full_name": "Unsecured Credentials: Cloud Instance Metadata API",
+   "url": "https://attack.mitre.org/techniques/T1552/005",
+   "tactics": [
+    "credential-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1552.006": {
+   "name": "Group Policy Preferences",
+   "full_name": "Unsecured Credentials: Group Policy Preferences",
+   "url": "https://attack.mitre.org/techniques/T1552/006",
+   "tactics": [
+    "credential-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1552.007": {
+   "name": "Container API",
+   "full_name": "Unsecured Credentials: Container API",
+   "url": "https://attack.mitre.org/techniques/T1552/007",
+   "tactics": [
+    "credential-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1552.008": {
+   "name": "Chat Messages",
+   "full_name": "Unsecured Credentials: Chat Messages",
+   "url": "https://attack.mitre.org/techniques/T1552/008",
+   "tactics": [
+    "credential-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1553": {
+   "name": "Subvert Trust Controls",
+   "full_name": "Subvert Trust Controls",
+   "url": "https://attack.mitre.org/techniques/T1553",
+   "tactics": [
+    "defense-impairment"
+   ],
+   "is_subtechnique": false
+  },
+  "T1553.001": {
+   "name": "Gatekeeper Bypass",
+   "full_name": "Subvert Trust Controls: Gatekeeper Bypass",
+   "url": "https://attack.mitre.org/techniques/T1553/001",
+   "tactics": [
+    "defense-impairment"
+   ],
+   "is_subtechnique": true
+  },
+  "T1553.002": {
+   "name": "Code Signing",
+   "full_name": "Subvert Trust Controls: Code Signing",
+   "url": "https://attack.mitre.org/techniques/T1553/002",
+   "tactics": [
+    "defense-impairment"
+   ],
+   "is_subtechnique": true
+  },
+  "T1553.003": {
+   "name": "SIP and Trust Provider Hijacking",
+   "full_name": "Subvert Trust Controls: SIP and Trust Provider Hijacking",
+   "url": "https://attack.mitre.org/techniques/T1553/003",
+   "tactics": [
+    "defense-impairment"
+   ],
+   "is_subtechnique": true
+  },
+  "T1553.004": {
+   "name": "Install Root Certificate",
+   "full_name": "Subvert Trust Controls: Install Root Certificate",
+   "url": "https://attack.mitre.org/techniques/T1553/004",
+   "tactics": [
+    "defense-impairment"
+   ],
+   "is_subtechnique": true
+  },
+  "T1553.005": {
+   "name": "Mark-of-the-Web Bypass",
+   "full_name": "Subvert Trust Controls: Mark-of-the-Web Bypass",
+   "url": "https://attack.mitre.org/techniques/T1553/005",
+   "tactics": [
+    "defense-impairment"
+   ],
+   "is_subtechnique": true
+  },
+  "T1553.006": {
+   "name": "Code Signing Policy Modification",
+   "full_name": "Subvert Trust Controls: Code Signing Policy Modification",
+   "url": "https://attack.mitre.org/techniques/T1553/006",
+   "tactics": [
+    "defense-impairment"
+   ],
+   "is_subtechnique": true
+  },
+  "T1554": {
+   "name": "Compromise Host Software Binary",
+   "full_name": "Compromise Host Software Binary",
+   "url": "https://attack.mitre.org/techniques/T1554",
+   "tactics": [
+    "persistence"
+   ],
+   "is_subtechnique": false
+  },
+  "T1555": {
+   "name": "Credentials from Password Stores",
+   "full_name": "Credentials from Password Stores",
+   "url": "https://attack.mitre.org/techniques/T1555",
+   "tactics": [
+    "credential-access"
+   ],
+   "is_subtechnique": false
+  },
+  "T1555.001": {
+   "name": "Keychain",
+   "full_name": "Credentials from Password Stores: Keychain",
+   "url": "https://attack.mitre.org/techniques/T1555/001",
+   "tactics": [
+    "credential-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1555.002": {
+   "name": "Securityd Memory",
+   "full_name": "Credentials from Password Stores: Securityd Memory",
+   "url": "https://attack.mitre.org/techniques/T1555/002",
+   "tactics": [
+    "credential-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1555.003": {
+   "name": "Credentials from Web Browsers",
+   "full_name": "Credentials from Password Stores: Credentials from Web Browsers",
+   "url": "https://attack.mitre.org/techniques/T1555/003",
+   "tactics": [
+    "credential-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1555.004": {
+   "name": "Windows Credential Manager",
+   "full_name": "Credentials from Password Stores: Windows Credential Manager",
+   "url": "https://attack.mitre.org/techniques/T1555/004",
+   "tactics": [
+    "credential-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1555.005": {
+   "name": "Password Managers",
+   "full_name": "Credentials from Password Stores: Password Managers",
+   "url": "https://attack.mitre.org/techniques/T1555/005",
+   "tactics": [
+    "credential-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1555.006": {
+   "name": "Cloud Secrets Management Stores",
+   "full_name": "Credentials from Password Stores: Cloud Secrets Management Stores",
+   "url": "https://attack.mitre.org/techniques/T1555/006",
+   "tactics": [
+    "credential-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1556": {
+   "name": "Modify Authentication Process",
+   "full_name": "Modify Authentication Process",
+   "url": "https://attack.mitre.org/techniques/T1556",
+   "tactics": [
+    "defense-impairment",
+    "persistence",
+    "credential-access"
+   ],
+   "is_subtechnique": false
+  },
+  "T1556.001": {
+   "name": "Domain Controller Authentication",
+   "full_name": "Modify Authentication Process: Domain Controller Authentication",
+   "url": "https://attack.mitre.org/techniques/T1556/001",
+   "tactics": [
+    "defense-impairment",
+    "persistence",
+    "credential-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1556.002": {
+   "name": "Password Filter DLL",
+   "full_name": "Modify Authentication Process: Password Filter DLL",
+   "url": "https://attack.mitre.org/techniques/T1556/002",
+   "tactics": [
+    "defense-impairment",
+    "persistence",
+    "credential-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1556.003": {
+   "name": "Pluggable Authentication Modules",
+   "full_name": "Modify Authentication Process: Pluggable Authentication Modules",
+   "url": "https://attack.mitre.org/techniques/T1556/003",
+   "tactics": [
+    "defense-impairment",
+    "persistence",
+    "credential-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1556.004": {
+   "name": "Network Device Authentication",
+   "full_name": "Modify Authentication Process: Network Device Authentication",
+   "url": "https://attack.mitre.org/techniques/T1556/004",
+   "tactics": [
+    "defense-impairment",
+    "persistence",
+    "credential-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1556.005": {
+   "name": "Reversible Encryption",
+   "full_name": "Modify Authentication Process: Reversible Encryption",
+   "url": "https://attack.mitre.org/techniques/T1556/005",
+   "tactics": [
+    "defense-impairment",
+    "persistence",
+    "credential-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1556.006": {
+   "name": "Multi-Factor Authentication",
+   "full_name": "Modify Authentication Process: Multi-Factor Authentication",
+   "url": "https://attack.mitre.org/techniques/T1556/006",
+   "tactics": [
+    "defense-impairment",
+    "persistence",
+    "credential-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1556.007": {
+   "name": "Hybrid Identity",
+   "full_name": "Modify Authentication Process: Hybrid Identity",
+   "url": "https://attack.mitre.org/techniques/T1556/007",
+   "tactics": [
+    "defense-impairment",
+    "persistence",
+    "credential-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1556.008": {
+   "name": "Network Provider DLL",
+   "full_name": "Modify Authentication Process: Network Provider DLL",
+   "url": "https://attack.mitre.org/techniques/T1556/008",
+   "tactics": [
+    "defense-impairment",
+    "persistence",
+    "credential-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1556.009": {
+   "name": "Conditional Access Policies",
+   "full_name": "Modify Authentication Process: Conditional Access Policies",
+   "url": "https://attack.mitre.org/techniques/T1556/009",
+   "tactics": [
+    "defense-impairment",
+    "persistence",
+    "credential-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1557": {
+   "name": "Adversary-in-the-Middle",
+   "full_name": "Adversary-in-the-Middle",
+   "url": "https://attack.mitre.org/techniques/T1557",
+   "tactics": [
+    "credential-access",
+    "collection"
+   ],
+   "is_subtechnique": false
+  },
+  "T1557.001": {
+   "name": "Name Resolution Poisoning and SMB Relay",
+   "full_name": "Adversary-in-the-Middle: Name Resolution Poisoning and SMB Relay",
+   "url": "https://attack.mitre.org/techniques/T1557/001",
+   "tactics": [
+    "credential-access",
+    "collection"
+   ],
+   "is_subtechnique": true
+  },
+  "T1557.002": {
+   "name": "ARP Cache Poisoning",
+   "full_name": "Adversary-in-the-Middle: ARP Cache Poisoning",
+   "url": "https://attack.mitre.org/techniques/T1557/002",
+   "tactics": [
+    "credential-access",
+    "collection"
+   ],
+   "is_subtechnique": true
+  },
+  "T1557.003": {
+   "name": "DHCP Spoofing",
+   "full_name": "Adversary-in-the-Middle: DHCP Spoofing",
+   "url": "https://attack.mitre.org/techniques/T1557/003",
+   "tactics": [
+    "credential-access",
+    "collection"
+   ],
+   "is_subtechnique": true
+  },
+  "T1557.004": {
+   "name": "Evil Twin",
+   "full_name": "Adversary-in-the-Middle: Evil Twin",
+   "url": "https://attack.mitre.org/techniques/T1557/004",
+   "tactics": [
+    "credential-access",
+    "collection"
+   ],
+   "is_subtechnique": true
+  },
+  "T1558": {
+   "name": "Steal or Forge Kerberos Tickets",
+   "full_name": "Steal or Forge Kerberos Tickets",
+   "url": "https://attack.mitre.org/techniques/T1558",
+   "tactics": [
+    "credential-access"
+   ],
+   "is_subtechnique": false
+  },
+  "T1558.001": {
+   "name": "Golden Ticket",
+   "full_name": "Steal or Forge Kerberos Tickets: Golden Ticket",
+   "url": "https://attack.mitre.org/techniques/T1558/001",
+   "tactics": [
+    "credential-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1558.002": {
+   "name": "Silver Ticket",
+   "full_name": "Steal or Forge Kerberos Tickets: Silver Ticket",
+   "url": "https://attack.mitre.org/techniques/T1558/002",
+   "tactics": [
+    "credential-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1558.003": {
+   "name": "Kerberoasting",
+   "full_name": "Steal or Forge Kerberos Tickets: Kerberoasting",
+   "url": "https://attack.mitre.org/techniques/T1558/003",
+   "tactics": [
+    "credential-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1558.004": {
+   "name": "AS-REP Roasting",
+   "full_name": "Steal or Forge Kerberos Tickets: AS-REP Roasting",
+   "url": "https://attack.mitre.org/techniques/T1558/004",
+   "tactics": [
+    "credential-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1558.005": {
+   "name": "Ccache Files",
+   "full_name": "Steal or Forge Kerberos Tickets: Ccache Files",
+   "url": "https://attack.mitre.org/techniques/T1558/005",
+   "tactics": [
+    "credential-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1559": {
+   "name": "Inter-Process Communication",
+   "full_name": "Inter-Process Communication",
+   "url": "https://attack.mitre.org/techniques/T1559",
+   "tactics": [
+    "execution"
+   ],
+   "is_subtechnique": false
+  },
+  "T1559.001": {
+   "name": "Component Object Model",
+   "full_name": "Inter-Process Communication: Component Object Model",
+   "url": "https://attack.mitre.org/techniques/T1559/001",
+   "tactics": [
+    "execution"
+   ],
+   "is_subtechnique": true
+  },
+  "T1559.002": {
+   "name": "Dynamic Data Exchange",
+   "full_name": "Inter-Process Communication: Dynamic Data Exchange",
+   "url": "https://attack.mitre.org/techniques/T1559/002",
+   "tactics": [
+    "execution"
+   ],
+   "is_subtechnique": true
+  },
+  "T1559.003": {
+   "name": "XPC Services",
+   "full_name": "Inter-Process Communication: XPC Services",
+   "url": "https://attack.mitre.org/techniques/T1559/003",
+   "tactics": [
+    "execution"
+   ],
+   "is_subtechnique": true
+  },
+  "T1560": {
+   "name": "Archive Collected Data",
+   "full_name": "Archive Collected Data",
+   "url": "https://attack.mitre.org/techniques/T1560",
+   "tactics": [
+    "collection"
+   ],
+   "is_subtechnique": false
+  },
+  "T1560.001": {
+   "name": "Archive via Utility",
+   "full_name": "Archive Collected Data: Archive via Utility",
+   "url": "https://attack.mitre.org/techniques/T1560/001",
+   "tactics": [
+    "collection"
+   ],
+   "is_subtechnique": true
+  },
+  "T1560.002": {
+   "name": "Archive via Library",
+   "full_name": "Archive Collected Data: Archive via Library",
+   "url": "https://attack.mitre.org/techniques/T1560/002",
+   "tactics": [
+    "collection"
+   ],
+   "is_subtechnique": true
+  },
+  "T1560.003": {
+   "name": "Archive via Custom Method",
+   "full_name": "Archive Collected Data: Archive via Custom Method",
+   "url": "https://attack.mitre.org/techniques/T1560/003",
+   "tactics": [
+    "collection"
+   ],
+   "is_subtechnique": true
+  },
+  "T1561": {
+   "name": "Disk Wipe",
+   "full_name": "Disk Wipe",
+   "url": "https://attack.mitre.org/techniques/T1561",
+   "tactics": [
+    "impact"
+   ],
+   "is_subtechnique": false
+  },
+  "T1561.001": {
+   "name": "Disk Content Wipe",
+   "full_name": "Disk Wipe: Disk Content Wipe",
+   "url": "https://attack.mitre.org/techniques/T1561/001",
+   "tactics": [
+    "impact"
+   ],
+   "is_subtechnique": true
+  },
+  "T1561.002": {
+   "name": "Disk Structure Wipe",
+   "full_name": "Disk Wipe: Disk Structure Wipe",
+   "url": "https://attack.mitre.org/techniques/T1561/002",
+   "tactics": [
+    "impact"
+   ],
+   "is_subtechnique": true
+  },
+  "T1563": {
+   "name": "Remote Service Session Hijacking",
+   "full_name": "Remote Service Session Hijacking",
+   "url": "https://attack.mitre.org/techniques/T1563",
+   "tactics": [
+    "lateral-movement"
+   ],
+   "is_subtechnique": false
+  },
+  "T1563.001": {
+   "name": "SSH Hijacking",
+   "full_name": "Remote Service Session Hijacking: SSH Hijacking",
+   "url": "https://attack.mitre.org/techniques/T1563/001",
+   "tactics": [
+    "lateral-movement"
+   ],
+   "is_subtechnique": true
+  },
+  "T1563.002": {
+   "name": "RDP Hijacking",
+   "full_name": "Remote Service Session Hijacking: RDP Hijacking",
+   "url": "https://attack.mitre.org/techniques/T1563/002",
+   "tactics": [
+    "lateral-movement"
+   ],
+   "is_subtechnique": true
+  },
+  "T1564": {
+   "name": "Hide Artifacts",
+   "full_name": "Hide Artifacts",
+   "url": "https://attack.mitre.org/techniques/T1564",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": false
+  },
+  "T1564.001": {
+   "name": "Hidden Files and Directories",
+   "full_name": "Hide Artifacts: Hidden Files and Directories",
+   "url": "https://attack.mitre.org/techniques/T1564/001",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1564.002": {
+   "name": "Hidden Users",
+   "full_name": "Hide Artifacts: Hidden Users",
+   "url": "https://attack.mitre.org/techniques/T1564/002",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1564.003": {
+   "name": "Hidden Window",
+   "full_name": "Hide Artifacts: Hidden Window",
+   "url": "https://attack.mitre.org/techniques/T1564/003",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1564.004": {
+   "name": "NTFS File Attributes",
+   "full_name": "Hide Artifacts: NTFS File Attributes",
+   "url": "https://attack.mitre.org/techniques/T1564/004",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1564.005": {
+   "name": "Hidden File System",
+   "full_name": "Hide Artifacts: Hidden File System",
+   "url": "https://attack.mitre.org/techniques/T1564/005",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1564.006": {
+   "name": "Run Virtual Instance",
+   "full_name": "Hide Artifacts: Run Virtual Instance",
+   "url": "https://attack.mitre.org/techniques/T1564/006",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1564.007": {
+   "name": "VBA Stomping",
+   "full_name": "Hide Artifacts: VBA Stomping",
+   "url": "https://attack.mitre.org/techniques/T1564/007",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1564.008": {
+   "name": "Email Hiding Rules",
+   "full_name": "Hide Artifacts: Email Hiding Rules",
+   "url": "https://attack.mitre.org/techniques/T1564/008",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1564.009": {
+   "name": "Resource Forking",
+   "full_name": "Hide Artifacts: Resource Forking",
+   "url": "https://attack.mitre.org/techniques/T1564/009",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1564.010": {
+   "name": "Process Argument Spoofing",
+   "full_name": "Hide Artifacts: Process Argument Spoofing",
+   "url": "https://attack.mitre.org/techniques/T1564/010",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1564.011": {
+   "name": "Ignore Process Interrupts",
+   "full_name": "Hide Artifacts: Ignore Process Interrupts",
+   "url": "https://attack.mitre.org/techniques/T1564/011",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1564.012": {
+   "name": "File/Path Exclusions",
+   "full_name": "Hide Artifacts: File/Path Exclusions",
+   "url": "https://attack.mitre.org/techniques/T1564/012",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1564.013": {
+   "name": "Bind Mounts",
+   "full_name": "Hide Artifacts: Bind Mounts",
+   "url": "https://attack.mitre.org/techniques/T1564/013",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1564.014": {
+   "name": "Extended Attributes",
+   "full_name": "Hide Artifacts: Extended Attributes",
+   "url": "https://attack.mitre.org/techniques/T1564/014",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1565": {
+   "name": "Data Manipulation",
+   "full_name": "Data Manipulation",
+   "url": "https://attack.mitre.org/techniques/T1565",
+   "tactics": [
+    "impact"
+   ],
+   "is_subtechnique": false
+  },
+  "T1565.001": {
+   "name": "Stored Data Manipulation",
+   "full_name": "Data Manipulation: Stored Data Manipulation",
+   "url": "https://attack.mitre.org/techniques/T1565/001",
+   "tactics": [
+    "impact"
+   ],
+   "is_subtechnique": true
+  },
+  "T1565.002": {
+   "name": "Transmitted Data Manipulation",
+   "full_name": "Data Manipulation: Transmitted Data Manipulation",
+   "url": "https://attack.mitre.org/techniques/T1565/002",
+   "tactics": [
+    "impact"
+   ],
+   "is_subtechnique": true
+  },
+  "T1565.003": {
+   "name": "Runtime Data Manipulation",
+   "full_name": "Data Manipulation: Runtime Data Manipulation",
+   "url": "https://attack.mitre.org/techniques/T1565/003",
+   "tactics": [
+    "impact"
+   ],
+   "is_subtechnique": true
+  },
+  "T1566": {
+   "name": "Phishing",
+   "full_name": "Phishing",
+   "url": "https://attack.mitre.org/techniques/T1566",
+   "tactics": [
+    "initial-access"
+   ],
+   "is_subtechnique": false
+  },
+  "T1566.001": {
+   "name": "Spearphishing Attachment",
+   "full_name": "Phishing: Spearphishing Attachment",
+   "url": "https://attack.mitre.org/techniques/T1566/001",
+   "tactics": [
+    "initial-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1566.002": {
+   "name": "Spearphishing Link",
+   "full_name": "Phishing: Spearphishing Link",
+   "url": "https://attack.mitre.org/techniques/T1566/002",
+   "tactics": [
+    "initial-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1566.003": {
+   "name": "Spearphishing via Service",
+   "full_name": "Phishing: Spearphishing via Service",
+   "url": "https://attack.mitre.org/techniques/T1566/003",
+   "tactics": [
+    "initial-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1566.004": {
+   "name": "Spearphishing Voice",
+   "full_name": "Phishing: Spearphishing Voice",
+   "url": "https://attack.mitre.org/techniques/T1566/004",
+   "tactics": [
+    "initial-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1567": {
+   "name": "Exfiltration Over Web Service",
+   "full_name": "Exfiltration Over Web Service",
+   "url": "https://attack.mitre.org/techniques/T1567",
+   "tactics": [
+    "exfiltration"
+   ],
+   "is_subtechnique": false
+  },
+  "T1567.001": {
+   "name": "Exfiltration to Code Repository",
+   "full_name": "Exfiltration Over Web Service: Exfiltration to Code Repository",
+   "url": "https://attack.mitre.org/techniques/T1567/001",
+   "tactics": [
+    "exfiltration"
+   ],
+   "is_subtechnique": true
+  },
+  "T1567.002": {
+   "name": "Exfiltration to Cloud Storage",
+   "full_name": "Exfiltration Over Web Service: Exfiltration to Cloud Storage",
+   "url": "https://attack.mitre.org/techniques/T1567/002",
+   "tactics": [
+    "exfiltration"
+   ],
+   "is_subtechnique": true
+  },
+  "T1567.003": {
+   "name": "Exfiltration to Text Storage Sites",
+   "full_name": "Exfiltration Over Web Service: Exfiltration to Text Storage Sites",
+   "url": "https://attack.mitre.org/techniques/T1567/003",
+   "tactics": [
+    "exfiltration"
+   ],
+   "is_subtechnique": true
+  },
+  "T1567.004": {
+   "name": "Exfiltration Over Webhook",
+   "full_name": "Exfiltration Over Web Service: Exfiltration Over Webhook",
+   "url": "https://attack.mitre.org/techniques/T1567/004",
+   "tactics": [
+    "exfiltration"
+   ],
+   "is_subtechnique": true
+  },
+  "T1568": {
+   "name": "Dynamic Resolution",
+   "full_name": "Dynamic Resolution",
+   "url": "https://attack.mitre.org/techniques/T1568",
+   "tactics": [
+    "command-and-control"
+   ],
+   "is_subtechnique": false
+  },
+  "T1568.001": {
+   "name": "Fast Flux DNS",
+   "full_name": "Dynamic Resolution: Fast Flux DNS",
+   "url": "https://attack.mitre.org/techniques/T1568/001",
+   "tactics": [
+    "command-and-control"
+   ],
+   "is_subtechnique": true
+  },
+  "T1568.002": {
+   "name": "Domain Generation Algorithms",
+   "full_name": "Dynamic Resolution: Domain Generation Algorithms",
+   "url": "https://attack.mitre.org/techniques/T1568/002",
+   "tactics": [
+    "command-and-control"
+   ],
+   "is_subtechnique": true
+  },
+  "T1568.003": {
+   "name": "DNS Calculation",
+   "full_name": "Dynamic Resolution: DNS Calculation",
+   "url": "https://attack.mitre.org/techniques/T1568/003",
+   "tactics": [
+    "command-and-control"
+   ],
+   "is_subtechnique": true
+  },
+  "T1569": {
+   "name": "System Services",
+   "full_name": "System Services",
+   "url": "https://attack.mitre.org/techniques/T1569",
+   "tactics": [
+    "execution"
+   ],
+   "is_subtechnique": false
+  },
+  "T1569.001": {
+   "name": "Launchctl",
+   "full_name": "System Services: Launchctl",
+   "url": "https://attack.mitre.org/techniques/T1569/001",
+   "tactics": [
+    "execution"
+   ],
+   "is_subtechnique": true
+  },
+  "T1569.002": {
+   "name": "Service Execution",
+   "full_name": "System Services: Service Execution",
+   "url": "https://attack.mitre.org/techniques/T1569/002",
+   "tactics": [
+    "execution"
+   ],
+   "is_subtechnique": true
+  },
+  "T1569.003": {
+   "name": "Systemctl",
+   "full_name": "System Services: Systemctl",
+   "url": "https://attack.mitre.org/techniques/T1569/003",
+   "tactics": [
+    "execution"
+   ],
+   "is_subtechnique": true
+  },
+  "T1570": {
+   "name": "Lateral Tool Transfer",
+   "full_name": "Lateral Tool Transfer",
+   "url": "https://attack.mitre.org/techniques/T1570",
+   "tactics": [
+    "lateral-movement"
+   ],
+   "is_subtechnique": false
+  },
+  "T1571": {
+   "name": "Non-Standard Port",
+   "full_name": "Non-Standard Port",
+   "url": "https://attack.mitre.org/techniques/T1571",
+   "tactics": [
+    "command-and-control"
+   ],
+   "is_subtechnique": false
+  },
+  "T1572": {
+   "name": "Protocol Tunneling",
+   "full_name": "Protocol Tunneling",
+   "url": "https://attack.mitre.org/techniques/T1572",
+   "tactics": [
+    "command-and-control"
+   ],
+   "is_subtechnique": false
+  },
+  "T1573": {
+   "name": "Encrypted Channel",
+   "full_name": "Encrypted Channel",
+   "url": "https://attack.mitre.org/techniques/T1573",
+   "tactics": [
+    "command-and-control"
+   ],
+   "is_subtechnique": false
+  },
+  "T1573.001": {
+   "name": "Symmetric Cryptography",
+   "full_name": "Encrypted Channel: Symmetric Cryptography",
+   "url": "https://attack.mitre.org/techniques/T1573/001",
+   "tactics": [
+    "command-and-control"
+   ],
+   "is_subtechnique": true
+  },
+  "T1573.002": {
+   "name": "Asymmetric Cryptography",
+   "full_name": "Encrypted Channel: Asymmetric Cryptography",
+   "url": "https://attack.mitre.org/techniques/T1573/002",
+   "tactics": [
+    "command-and-control"
+   ],
+   "is_subtechnique": true
+  },
+  "T1574": {
+   "name": "Hijack Execution Flow",
+   "full_name": "Hijack Execution Flow",
+   "url": "https://attack.mitre.org/techniques/T1574",
+   "tactics": [
+    "stealth",
+    "execution"
+   ],
+   "is_subtechnique": false
+  },
+  "T1574.001": {
+   "name": "DLL",
+   "full_name": "Hijack Execution Flow: DLL",
+   "url": "https://attack.mitre.org/techniques/T1574/001",
+   "tactics": [
+    "stealth",
+    "execution"
+   ],
+   "is_subtechnique": true
+  },
+  "T1574.004": {
+   "name": "Dylib Hijacking",
+   "full_name": "Hijack Execution Flow: Dylib Hijacking",
+   "url": "https://attack.mitre.org/techniques/T1574/004",
+   "tactics": [
+    "stealth",
+    "execution"
+   ],
+   "is_subtechnique": true
+  },
+  "T1574.005": {
+   "name": "Executable Installer File Permissions Weakness",
+   "full_name": "Hijack Execution Flow: Executable Installer File Permissions Weakness",
+   "url": "https://attack.mitre.org/techniques/T1574/005",
+   "tactics": [
+    "stealth",
+    "execution"
+   ],
+   "is_subtechnique": true
+  },
+  "T1574.006": {
+   "name": "Dynamic Linker Hijacking",
+   "full_name": "Hijack Execution Flow: Dynamic Linker Hijacking",
+   "url": "https://attack.mitre.org/techniques/T1574/006",
+   "tactics": [
+    "stealth",
+    "execution"
+   ],
+   "is_subtechnique": true
+  },
+  "T1574.007": {
+   "name": "Path Interception by PATH Environment Variable",
+   "full_name": "Hijack Execution Flow: Path Interception by PATH Environment Variable",
+   "url": "https://attack.mitre.org/techniques/T1574/007",
+   "tactics": [
+    "stealth",
+    "execution"
+   ],
+   "is_subtechnique": true
+  },
+  "T1574.008": {
+   "name": "Path Interception by Search Order Hijacking",
+   "full_name": "Hijack Execution Flow: Path Interception by Search Order Hijacking",
+   "url": "https://attack.mitre.org/techniques/T1574/008",
+   "tactics": [
+    "stealth",
+    "execution"
+   ],
+   "is_subtechnique": true
+  },
+  "T1574.009": {
+   "name": "Path Interception by Unquoted Path",
+   "full_name": "Hijack Execution Flow: Path Interception by Unquoted Path",
+   "url": "https://attack.mitre.org/techniques/T1574/009",
+   "tactics": [
+    "stealth",
+    "execution"
+   ],
+   "is_subtechnique": true
+  },
+  "T1574.010": {
+   "name": "Services File Permissions Weakness",
+   "full_name": "Hijack Execution Flow: Services File Permissions Weakness",
+   "url": "https://attack.mitre.org/techniques/T1574/010",
+   "tactics": [
+    "stealth",
+    "execution"
+   ],
+   "is_subtechnique": true
+  },
+  "T1574.011": {
+   "name": "Services Registry Permissions Weakness",
+   "full_name": "Hijack Execution Flow: Services Registry Permissions Weakness",
+   "url": "https://attack.mitre.org/techniques/T1574/011",
+   "tactics": [
+    "stealth",
+    "execution"
+   ],
+   "is_subtechnique": true
+  },
+  "T1574.012": {
+   "name": "COR_PROFILER",
+   "full_name": "Hijack Execution Flow: COR_PROFILER",
+   "url": "https://attack.mitre.org/techniques/T1574/012",
+   "tactics": [
+    "stealth",
+    "execution"
+   ],
+   "is_subtechnique": true
+  },
+  "T1574.013": {
+   "name": "KernelCallbackTable",
+   "full_name": "Hijack Execution Flow: KernelCallbackTable",
+   "url": "https://attack.mitre.org/techniques/T1574/013",
+   "tactics": [
+    "stealth",
+    "execution"
+   ],
+   "is_subtechnique": true
+  },
+  "T1574.014": {
+   "name": "AppDomainManager",
+   "full_name": "Hijack Execution Flow: AppDomainManager",
+   "url": "https://attack.mitre.org/techniques/T1574/014",
+   "tactics": [
+    "stealth",
+    "execution"
+   ],
+   "is_subtechnique": true
+  },
+  "T1578": {
+   "name": "Modify Cloud Compute Infrastructure",
+   "full_name": "Modify Cloud Compute Infrastructure",
+   "url": "https://attack.mitre.org/techniques/T1578",
+   "tactics": [
+    "defense-impairment"
+   ],
+   "is_subtechnique": false
+  },
+  "T1578.001": {
+   "name": "Create Snapshot",
+   "full_name": "Modify Cloud Compute Infrastructure: Create Snapshot",
+   "url": "https://attack.mitre.org/techniques/T1578/001",
+   "tactics": [
+    "defense-impairment"
+   ],
+   "is_subtechnique": true
+  },
+  "T1578.002": {
+   "name": "Create Cloud Instance",
+   "full_name": "Modify Cloud Compute Infrastructure: Create Cloud Instance",
+   "url": "https://attack.mitre.org/techniques/T1578/002",
+   "tactics": [
+    "defense-impairment"
+   ],
+   "is_subtechnique": true
+  },
+  "T1578.003": {
+   "name": "Delete Cloud Instance",
+   "full_name": "Modify Cloud Compute Infrastructure: Delete Cloud Instance",
+   "url": "https://attack.mitre.org/techniques/T1578/003",
+   "tactics": [
+    "defense-impairment"
+   ],
+   "is_subtechnique": true
+  },
+  "T1578.004": {
+   "name": "Revert Cloud Instance",
+   "full_name": "Modify Cloud Compute Infrastructure: Revert Cloud Instance",
+   "url": "https://attack.mitre.org/techniques/T1578/004",
+   "tactics": [
+    "defense-impairment"
+   ],
+   "is_subtechnique": true
+  },
+  "T1578.005": {
+   "name": "Modify Cloud Compute Configurations",
+   "full_name": "Modify Cloud Compute Infrastructure: Modify Cloud Compute Configurations",
+   "url": "https://attack.mitre.org/techniques/T1578/005",
+   "tactics": [
+    "defense-impairment"
+   ],
+   "is_subtechnique": true
+  },
+  "T1580": {
+   "name": "Cloud Infrastructure Discovery",
+   "full_name": "Cloud Infrastructure Discovery",
+   "url": "https://attack.mitre.org/techniques/T1580",
+   "tactics": [
+    "discovery"
+   ],
+   "is_subtechnique": false
+  },
+  "T1583": {
+   "name": "Acquire Infrastructure",
+   "full_name": "Acquire Infrastructure",
+   "url": "https://attack.mitre.org/techniques/T1583",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": false
+  },
+  "T1583.001": {
+   "name": "Domains",
+   "full_name": "Acquire Infrastructure: Domains",
+   "url": "https://attack.mitre.org/techniques/T1583/001",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": true
+  },
+  "T1583.002": {
+   "name": "DNS Server",
+   "full_name": "Acquire Infrastructure: DNS Server",
+   "url": "https://attack.mitre.org/techniques/T1583/002",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": true
+  },
+  "T1583.003": {
+   "name": "Virtual Private Server",
+   "full_name": "Acquire Infrastructure: Virtual Private Server",
+   "url": "https://attack.mitre.org/techniques/T1583/003",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": true
+  },
+  "T1583.004": {
+   "name": "Server",
+   "full_name": "Acquire Infrastructure: Server",
+   "url": "https://attack.mitre.org/techniques/T1583/004",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": true
+  },
+  "T1583.005": {
+   "name": "Botnet",
+   "full_name": "Acquire Infrastructure: Botnet",
+   "url": "https://attack.mitre.org/techniques/T1583/005",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": true
+  },
+  "T1583.006": {
+   "name": "Web Services",
+   "full_name": "Acquire Infrastructure: Web Services",
+   "url": "https://attack.mitre.org/techniques/T1583/006",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": true
+  },
+  "T1583.007": {
+   "name": "Serverless",
+   "full_name": "Acquire Infrastructure: Serverless",
+   "url": "https://attack.mitre.org/techniques/T1583/007",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": true
+  },
+  "T1583.008": {
+   "name": "Malvertising",
+   "full_name": "Acquire Infrastructure: Malvertising",
+   "url": "https://attack.mitre.org/techniques/T1583/008",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": true
+  },
+  "T1584": {
+   "name": "Compromise Infrastructure",
+   "full_name": "Compromise Infrastructure",
+   "url": "https://attack.mitre.org/techniques/T1584",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": false
+  },
+  "T1584.001": {
+   "name": "Domains",
+   "full_name": "Compromise Infrastructure: Domains",
+   "url": "https://attack.mitre.org/techniques/T1584/001",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": true
+  },
+  "T1584.002": {
+   "name": "DNS Server",
+   "full_name": "Compromise Infrastructure: DNS Server",
+   "url": "https://attack.mitre.org/techniques/T1584/002",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": true
+  },
+  "T1584.003": {
+   "name": "Virtual Private Server",
+   "full_name": "Compromise Infrastructure: Virtual Private Server",
+   "url": "https://attack.mitre.org/techniques/T1584/003",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": true
+  },
+  "T1584.004": {
+   "name": "Server",
+   "full_name": "Compromise Infrastructure: Server",
+   "url": "https://attack.mitre.org/techniques/T1584/004",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": true
+  },
+  "T1584.005": {
+   "name": "Botnet",
+   "full_name": "Compromise Infrastructure: Botnet",
+   "url": "https://attack.mitre.org/techniques/T1584/005",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": true
+  },
+  "T1584.006": {
+   "name": "Web Services",
+   "full_name": "Compromise Infrastructure: Web Services",
+   "url": "https://attack.mitre.org/techniques/T1584/006",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": true
+  },
+  "T1584.007": {
+   "name": "Serverless",
+   "full_name": "Compromise Infrastructure: Serverless",
+   "url": "https://attack.mitre.org/techniques/T1584/007",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": true
+  },
+  "T1584.008": {
+   "name": "Network Devices",
+   "full_name": "Compromise Infrastructure: Network Devices",
+   "url": "https://attack.mitre.org/techniques/T1584/008",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": true
+  },
+  "T1585": {
+   "name": "Establish Accounts",
+   "full_name": "Establish Accounts",
+   "url": "https://attack.mitre.org/techniques/T1585",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": false
+  },
+  "T1585.001": {
+   "name": "Social Media Accounts",
+   "full_name": "Establish Accounts: Social Media Accounts",
+   "url": "https://attack.mitre.org/techniques/T1585/001",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": true
+  },
+  "T1585.002": {
+   "name": "Email Accounts",
+   "full_name": "Establish Accounts: Email Accounts",
+   "url": "https://attack.mitre.org/techniques/T1585/002",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": true
+  },
+  "T1585.003": {
+   "name": "Cloud Accounts",
+   "full_name": "Establish Accounts: Cloud Accounts",
+   "url": "https://attack.mitre.org/techniques/T1585/003",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": true
+  },
+  "T1586": {
+   "name": "Compromise Accounts",
+   "full_name": "Compromise Accounts",
+   "url": "https://attack.mitre.org/techniques/T1586",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": false
+  },
+  "T1586.001": {
+   "name": "Social Media Accounts",
+   "full_name": "Compromise Accounts: Social Media Accounts",
+   "url": "https://attack.mitre.org/techniques/T1586/001",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": true
+  },
+  "T1586.002": {
+   "name": "Email Accounts",
+   "full_name": "Compromise Accounts: Email Accounts",
+   "url": "https://attack.mitre.org/techniques/T1586/002",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": true
+  },
+  "T1586.003": {
+   "name": "Cloud Accounts",
+   "full_name": "Compromise Accounts: Cloud Accounts",
+   "url": "https://attack.mitre.org/techniques/T1586/003",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": true
+  },
+  "T1587": {
+   "name": "Develop Capabilities",
+   "full_name": "Develop Capabilities",
+   "url": "https://attack.mitre.org/techniques/T1587",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": false
+  },
+  "T1587.001": {
+   "name": "Malware",
+   "full_name": "Develop Capabilities: Malware",
+   "url": "https://attack.mitre.org/techniques/T1587/001",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": true
+  },
+  "T1587.002": {
+   "name": "Code Signing Certificates",
+   "full_name": "Develop Capabilities: Code Signing Certificates",
+   "url": "https://attack.mitre.org/techniques/T1587/002",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": true
+  },
+  "T1587.003": {
+   "name": "Digital Certificates",
+   "full_name": "Develop Capabilities: Digital Certificates",
+   "url": "https://attack.mitre.org/techniques/T1587/003",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": true
+  },
+  "T1587.004": {
+   "name": "Exploits",
+   "full_name": "Develop Capabilities: Exploits",
+   "url": "https://attack.mitre.org/techniques/T1587/004",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": true
+  },
+  "T1588": {
+   "name": "Obtain Capabilities",
+   "full_name": "Obtain Capabilities",
+   "url": "https://attack.mitre.org/techniques/T1588",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": false
+  },
+  "T1588.001": {
+   "name": "Malware",
+   "full_name": "Obtain Capabilities: Malware",
+   "url": "https://attack.mitre.org/techniques/T1588/001",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": true
+  },
+  "T1588.002": {
+   "name": "Tool",
+   "full_name": "Obtain Capabilities: Tool",
+   "url": "https://attack.mitre.org/techniques/T1588/002",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": true
+  },
+  "T1588.003": {
+   "name": "Code Signing Certificates",
+   "full_name": "Obtain Capabilities: Code Signing Certificates",
+   "url": "https://attack.mitre.org/techniques/T1588/003",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": true
+  },
+  "T1588.004": {
+   "name": "Digital Certificates",
+   "full_name": "Obtain Capabilities: Digital Certificates",
+   "url": "https://attack.mitre.org/techniques/T1588/004",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": true
+  },
+  "T1588.005": {
+   "name": "Exploits",
+   "full_name": "Obtain Capabilities: Exploits",
+   "url": "https://attack.mitre.org/techniques/T1588/005",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": true
+  },
+  "T1588.006": {
+   "name": "Vulnerabilities",
+   "full_name": "Obtain Capabilities: Vulnerabilities",
+   "url": "https://attack.mitre.org/techniques/T1588/006",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": true
+  },
+  "T1588.007": {
+   "name": "Artificial Intelligence",
+   "full_name": "Obtain Capabilities: Artificial Intelligence",
+   "url": "https://attack.mitre.org/techniques/T1588/007",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": true
+  },
+  "T1589": {
+   "name": "Gather Victim Identity Information",
+   "full_name": "Gather Victim Identity Information",
+   "url": "https://attack.mitre.org/techniques/T1589",
+   "tactics": [
+    "reconnaissance"
+   ],
+   "is_subtechnique": false
+  },
+  "T1589.001": {
+   "name": "Credentials",
+   "full_name": "Gather Victim Identity Information: Credentials",
+   "url": "https://attack.mitre.org/techniques/T1589/001",
+   "tactics": [
+    "reconnaissance"
+   ],
+   "is_subtechnique": true
+  },
+  "T1589.002": {
+   "name": "Email Addresses",
+   "full_name": "Gather Victim Identity Information: Email Addresses",
+   "url": "https://attack.mitre.org/techniques/T1589/002",
+   "tactics": [
+    "reconnaissance"
+   ],
+   "is_subtechnique": true
+  },
+  "T1589.003": {
+   "name": "Employee Names",
+   "full_name": "Gather Victim Identity Information: Employee Names",
+   "url": "https://attack.mitre.org/techniques/T1589/003",
+   "tactics": [
+    "reconnaissance"
+   ],
+   "is_subtechnique": true
+  },
+  "T1590": {
+   "name": "Gather Victim Network Information",
+   "full_name": "Gather Victim Network Information",
+   "url": "https://attack.mitre.org/techniques/T1590",
+   "tactics": [
+    "reconnaissance"
+   ],
+   "is_subtechnique": false
+  },
+  "T1590.001": {
+   "name": "Domain Properties",
+   "full_name": "Gather Victim Network Information: Domain Properties",
+   "url": "https://attack.mitre.org/techniques/T1590/001",
+   "tactics": [
+    "reconnaissance"
+   ],
+   "is_subtechnique": true
+  },
+  "T1590.002": {
+   "name": "DNS",
+   "full_name": "Gather Victim Network Information: DNS",
+   "url": "https://attack.mitre.org/techniques/T1590/002",
+   "tactics": [
+    "reconnaissance"
+   ],
+   "is_subtechnique": true
+  },
+  "T1590.003": {
+   "name": "Network Trust Dependencies",
+   "full_name": "Gather Victim Network Information: Network Trust Dependencies",
+   "url": "https://attack.mitre.org/techniques/T1590/003",
+   "tactics": [
+    "reconnaissance"
+   ],
+   "is_subtechnique": true
+  },
+  "T1590.004": {
+   "name": "Network Topology",
+   "full_name": "Gather Victim Network Information: Network Topology",
+   "url": "https://attack.mitre.org/techniques/T1590/004",
+   "tactics": [
+    "reconnaissance"
+   ],
+   "is_subtechnique": true
+  },
+  "T1590.005": {
+   "name": "IP Addresses",
+   "full_name": "Gather Victim Network Information: IP Addresses",
+   "url": "https://attack.mitre.org/techniques/T1590/005",
+   "tactics": [
+    "reconnaissance"
+   ],
+   "is_subtechnique": true
+  },
+  "T1590.006": {
+   "name": "Network Security Appliances",
+   "full_name": "Gather Victim Network Information: Network Security Appliances",
+   "url": "https://attack.mitre.org/techniques/T1590/006",
+   "tactics": [
+    "reconnaissance"
+   ],
+   "is_subtechnique": true
+  },
+  "T1591": {
+   "name": "Gather Victim Org Information",
+   "full_name": "Gather Victim Org Information",
+   "url": "https://attack.mitre.org/techniques/T1591",
+   "tactics": [
+    "reconnaissance"
+   ],
+   "is_subtechnique": false
+  },
+  "T1591.001": {
+   "name": "Determine Physical Locations",
+   "full_name": "Gather Victim Org Information: Determine Physical Locations",
+   "url": "https://attack.mitre.org/techniques/T1591/001",
+   "tactics": [
+    "reconnaissance"
+   ],
+   "is_subtechnique": true
+  },
+  "T1591.002": {
+   "name": "Business Relationships",
+   "full_name": "Gather Victim Org Information: Business Relationships",
+   "url": "https://attack.mitre.org/techniques/T1591/002",
+   "tactics": [
+    "reconnaissance"
+   ],
+   "is_subtechnique": true
+  },
+  "T1591.003": {
+   "name": "Identify Business Tempo",
+   "full_name": "Gather Victim Org Information: Identify Business Tempo",
+   "url": "https://attack.mitre.org/techniques/T1591/003",
+   "tactics": [
+    "reconnaissance"
+   ],
+   "is_subtechnique": true
+  },
+  "T1591.004": {
+   "name": "Identify Roles",
+   "full_name": "Gather Victim Org Information: Identify Roles",
+   "url": "https://attack.mitre.org/techniques/T1591/004",
+   "tactics": [
+    "reconnaissance"
+   ],
+   "is_subtechnique": true
+  },
+  "T1592": {
+   "name": "Gather Victim Host Information",
+   "full_name": "Gather Victim Host Information",
+   "url": "https://attack.mitre.org/techniques/T1592",
+   "tactics": [
+    "reconnaissance"
+   ],
+   "is_subtechnique": false
+  },
+  "T1592.001": {
+   "name": "Hardware",
+   "full_name": "Gather Victim Host Information: Hardware",
+   "url": "https://attack.mitre.org/techniques/T1592/001",
+   "tactics": [
+    "reconnaissance"
+   ],
+   "is_subtechnique": true
+  },
+  "T1592.002": {
+   "name": "Software",
+   "full_name": "Gather Victim Host Information: Software",
+   "url": "https://attack.mitre.org/techniques/T1592/002",
+   "tactics": [
+    "reconnaissance"
+   ],
+   "is_subtechnique": true
+  },
+  "T1592.003": {
+   "name": "Firmware",
+   "full_name": "Gather Victim Host Information: Firmware",
+   "url": "https://attack.mitre.org/techniques/T1592/003",
+   "tactics": [
+    "reconnaissance"
+   ],
+   "is_subtechnique": true
+  },
+  "T1592.004": {
+   "name": "Client Configurations",
+   "full_name": "Gather Victim Host Information: Client Configurations",
+   "url": "https://attack.mitre.org/techniques/T1592/004",
+   "tactics": [
+    "reconnaissance"
+   ],
+   "is_subtechnique": true
+  },
+  "T1593": {
+   "name": "Search Open Websites/Domains",
+   "full_name": "Search Open Websites/Domains",
+   "url": "https://attack.mitre.org/techniques/T1593",
+   "tactics": [
+    "reconnaissance"
+   ],
+   "is_subtechnique": false
+  },
+  "T1593.001": {
+   "name": "Social Media",
+   "full_name": "Search Open Websites/Domains: Social Media",
+   "url": "https://attack.mitre.org/techniques/T1593/001",
+   "tactics": [
+    "reconnaissance"
+   ],
+   "is_subtechnique": true
+  },
+  "T1593.002": {
+   "name": "Search Engines",
+   "full_name": "Search Open Websites/Domains: Search Engines",
+   "url": "https://attack.mitre.org/techniques/T1593/002",
+   "tactics": [
+    "reconnaissance"
+   ],
+   "is_subtechnique": true
+  },
+  "T1593.003": {
+   "name": "Code Repositories",
+   "full_name": "Search Open Websites/Domains: Code Repositories",
+   "url": "https://attack.mitre.org/techniques/T1593/003",
+   "tactics": [
+    "reconnaissance"
+   ],
+   "is_subtechnique": true
+  },
+  "T1594": {
+   "name": "Search Victim-Owned Websites",
+   "full_name": "Search Victim-Owned Websites",
+   "url": "https://attack.mitre.org/techniques/T1594",
+   "tactics": [
+    "reconnaissance"
+   ],
+   "is_subtechnique": false
+  },
+  "T1595": {
+   "name": "Active Scanning",
+   "full_name": "Active Scanning",
+   "url": "https://attack.mitre.org/techniques/T1595",
+   "tactics": [
+    "reconnaissance"
+   ],
+   "is_subtechnique": false
+  },
+  "T1595.001": {
+   "name": "Scanning IP Blocks",
+   "full_name": "Active Scanning: Scanning IP Blocks",
+   "url": "https://attack.mitre.org/techniques/T1595/001",
+   "tactics": [
+    "reconnaissance"
+   ],
+   "is_subtechnique": true
+  },
+  "T1595.002": {
+   "name": "Vulnerability Scanning",
+   "full_name": "Active Scanning: Vulnerability Scanning",
+   "url": "https://attack.mitre.org/techniques/T1595/002",
+   "tactics": [
+    "reconnaissance"
+   ],
+   "is_subtechnique": true
+  },
+  "T1595.003": {
+   "name": "Wordlist Scanning",
+   "full_name": "Active Scanning: Wordlist Scanning",
+   "url": "https://attack.mitre.org/techniques/T1595/003",
+   "tactics": [
+    "reconnaissance"
+   ],
+   "is_subtechnique": true
+  },
+  "T1596": {
+   "name": "Search Open Technical Databases",
+   "full_name": "Search Open Technical Databases",
+   "url": "https://attack.mitre.org/techniques/T1596",
+   "tactics": [
+    "reconnaissance"
+   ],
+   "is_subtechnique": false
+  },
+  "T1596.001": {
+   "name": "DNS/Passive DNS",
+   "full_name": "Search Open Technical Databases: DNS/Passive DNS",
+   "url": "https://attack.mitre.org/techniques/T1596/001",
+   "tactics": [
+    "reconnaissance"
+   ],
+   "is_subtechnique": true
+  },
+  "T1596.002": {
+   "name": "WHOIS",
+   "full_name": "Search Open Technical Databases: WHOIS",
+   "url": "https://attack.mitre.org/techniques/T1596/002",
+   "tactics": [
+    "reconnaissance"
+   ],
+   "is_subtechnique": true
+  },
+  "T1596.003": {
+   "name": "Digital Certificates",
+   "full_name": "Search Open Technical Databases: Digital Certificates",
+   "url": "https://attack.mitre.org/techniques/T1596/003",
+   "tactics": [
+    "reconnaissance"
+   ],
+   "is_subtechnique": true
+  },
+  "T1596.004": {
+   "name": "CDNs",
+   "full_name": "Search Open Technical Databases: CDNs",
+   "url": "https://attack.mitre.org/techniques/T1596/004",
+   "tactics": [
+    "reconnaissance"
+   ],
+   "is_subtechnique": true
+  },
+  "T1596.005": {
+   "name": "Scan Databases",
+   "full_name": "Search Open Technical Databases: Scan Databases",
+   "url": "https://attack.mitre.org/techniques/T1596/005",
+   "tactics": [
+    "reconnaissance"
+   ],
+   "is_subtechnique": true
+  },
+  "T1597": {
+   "name": "Search Closed Sources",
+   "full_name": "Search Closed Sources",
+   "url": "https://attack.mitre.org/techniques/T1597",
+   "tactics": [
+    "reconnaissance"
+   ],
+   "is_subtechnique": false
+  },
+  "T1597.001": {
+   "name": "Threat Intel Vendors",
+   "full_name": "Search Closed Sources: Threat Intel Vendors",
+   "url": "https://attack.mitre.org/techniques/T1597/001",
+   "tactics": [
+    "reconnaissance"
+   ],
+   "is_subtechnique": true
+  },
+  "T1597.002": {
+   "name": "Purchase Technical Data",
+   "full_name": "Search Closed Sources: Purchase Technical Data",
+   "url": "https://attack.mitre.org/techniques/T1597/002",
+   "tactics": [
+    "reconnaissance"
+   ],
+   "is_subtechnique": true
+  },
+  "T1598": {
+   "name": "Phishing for Information",
+   "full_name": "Phishing for Information",
+   "url": "https://attack.mitre.org/techniques/T1598",
+   "tactics": [
+    "reconnaissance"
+   ],
+   "is_subtechnique": false
+  },
+  "T1598.001": {
+   "name": "Spearphishing Service",
+   "full_name": "Phishing for Information: Spearphishing Service",
+   "url": "https://attack.mitre.org/techniques/T1598/001",
+   "tactics": [
+    "reconnaissance"
+   ],
+   "is_subtechnique": true
+  },
+  "T1598.002": {
+   "name": "Spearphishing Attachment",
+   "full_name": "Phishing for Information: Spearphishing Attachment",
+   "url": "https://attack.mitre.org/techniques/T1598/002",
+   "tactics": [
+    "reconnaissance"
+   ],
+   "is_subtechnique": true
+  },
+  "T1598.003": {
+   "name": "Spearphishing Link",
+   "full_name": "Phishing for Information: Spearphishing Link",
+   "url": "https://attack.mitre.org/techniques/T1598/003",
+   "tactics": [
+    "reconnaissance"
+   ],
+   "is_subtechnique": true
+  },
+  "T1598.004": {
+   "name": "Spearphishing Voice",
+   "full_name": "Phishing for Information: Spearphishing Voice",
+   "url": "https://attack.mitre.org/techniques/T1598/004",
+   "tactics": [
+    "reconnaissance"
+   ],
+   "is_subtechnique": true
+  },
+  "T1599": {
+   "name": "Network Boundary Bridging",
+   "full_name": "Network Boundary Bridging",
+   "url": "https://attack.mitre.org/techniques/T1599",
+   "tactics": [
+    "defense-impairment"
+   ],
+   "is_subtechnique": false
+  },
+  "T1599.001": {
+   "name": "Network Address Translation Traversal",
+   "full_name": "Network Boundary Bridging: Network Address Translation Traversal",
+   "url": "https://attack.mitre.org/techniques/T1599/001",
+   "tactics": [
+    "defense-impairment"
+   ],
+   "is_subtechnique": true
+  },
+  "T1600": {
+   "name": "Weaken Encryption",
+   "full_name": "Weaken Encryption",
+   "url": "https://attack.mitre.org/techniques/T1600",
+   "tactics": [
+    "defense-impairment"
+   ],
+   "is_subtechnique": false
+  },
+  "T1600.001": {
+   "name": "Reduce Key Space",
+   "full_name": "Weaken Encryption: Reduce Key Space",
+   "url": "https://attack.mitre.org/techniques/T1600/001",
+   "tactics": [
+    "defense-impairment"
+   ],
+   "is_subtechnique": true
+  },
+  "T1600.002": {
+   "name": "Disable Crypto Hardware",
+   "full_name": "Weaken Encryption: Disable Crypto Hardware",
+   "url": "https://attack.mitre.org/techniques/T1600/002",
+   "tactics": [
+    "defense-impairment"
+   ],
+   "is_subtechnique": true
+  },
+  "T1601": {
+   "name": "Modify System Image",
+   "full_name": "Modify System Image",
+   "url": "https://attack.mitre.org/techniques/T1601",
+   "tactics": [
+    "defense-impairment"
+   ],
+   "is_subtechnique": false
+  },
+  "T1601.001": {
+   "name": "Patch System Image",
+   "full_name": "Modify System Image: Patch System Image",
+   "url": "https://attack.mitre.org/techniques/T1601/001",
+   "tactics": [
+    "defense-impairment"
+   ],
+   "is_subtechnique": true
+  },
+  "T1601.002": {
+   "name": "Downgrade System Image",
+   "full_name": "Modify System Image: Downgrade System Image",
+   "url": "https://attack.mitre.org/techniques/T1601/002",
+   "tactics": [
+    "defense-impairment"
+   ],
+   "is_subtechnique": true
+  },
+  "T1602": {
+   "name": "Data from Configuration Repository",
+   "full_name": "Data from Configuration Repository",
+   "url": "https://attack.mitre.org/techniques/T1602",
+   "tactics": [
+    "collection"
+   ],
+   "is_subtechnique": false
+  },
+  "T1602.001": {
+   "name": "SNMP (MIB Dump)",
+   "full_name": "Data from Configuration Repository: SNMP (MIB Dump)",
+   "url": "https://attack.mitre.org/techniques/T1602/001",
+   "tactics": [
+    "collection"
+   ],
+   "is_subtechnique": true
+  },
+  "T1602.002": {
+   "name": "Network Device Configuration Dump",
+   "full_name": "Data from Configuration Repository: Network Device Configuration Dump",
+   "url": "https://attack.mitre.org/techniques/T1602/002",
+   "tactics": [
+    "collection"
+   ],
+   "is_subtechnique": true
+  },
+  "T1606": {
+   "name": "Forge Web Credentials",
+   "full_name": "Forge Web Credentials",
+   "url": "https://attack.mitre.org/techniques/T1606",
+   "tactics": [
+    "credential-access"
+   ],
+   "is_subtechnique": false
+  },
+  "T1606.001": {
+   "name": "Web Cookies",
+   "full_name": "Forge Web Credentials: Web Cookies",
+   "url": "https://attack.mitre.org/techniques/T1606/001",
+   "tactics": [
+    "credential-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1606.002": {
+   "name": "SAML Tokens",
+   "full_name": "Forge Web Credentials: SAML Tokens",
+   "url": "https://attack.mitre.org/techniques/T1606/002",
+   "tactics": [
+    "credential-access"
+   ],
+   "is_subtechnique": true
+  },
+  "T1608": {
+   "name": "Stage Capabilities",
+   "full_name": "Stage Capabilities",
+   "url": "https://attack.mitre.org/techniques/T1608",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": false
+  },
+  "T1608.001": {
+   "name": "Upload Malware",
+   "full_name": "Stage Capabilities: Upload Malware",
+   "url": "https://attack.mitre.org/techniques/T1608/001",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": true
+  },
+  "T1608.002": {
+   "name": "Upload Tool",
+   "full_name": "Stage Capabilities: Upload Tool",
+   "url": "https://attack.mitre.org/techniques/T1608/002",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": true
+  },
+  "T1608.003": {
+   "name": "Install Digital Certificate",
+   "full_name": "Stage Capabilities: Install Digital Certificate",
+   "url": "https://attack.mitre.org/techniques/T1608/003",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": true
+  },
+  "T1608.004": {
+   "name": "Drive-by Target",
+   "full_name": "Stage Capabilities: Drive-by Target",
+   "url": "https://attack.mitre.org/techniques/T1608/004",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": true
+  },
+  "T1608.005": {
+   "name": "Link Target",
+   "full_name": "Stage Capabilities: Link Target",
+   "url": "https://attack.mitre.org/techniques/T1608/005",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": true
+  },
+  "T1608.006": {
+   "name": "SEO Poisoning",
+   "full_name": "Stage Capabilities: SEO Poisoning",
+   "url": "https://attack.mitre.org/techniques/T1608/006",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": true
+  },
+  "T1608.007": {
+   "name": "AI Result Poisoning",
+   "full_name": "Stage Capabilities: AI Result Poisoning",
+   "url": "https://attack.mitre.org/techniques/T1608/007",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": true
+  },
+  "T1609": {
+   "name": "Container Administration Command",
+   "full_name": "Container Administration Command",
+   "url": "https://attack.mitre.org/techniques/T1609",
+   "tactics": [
+    "execution"
+   ],
+   "is_subtechnique": false
+  },
+  "T1610": {
+   "name": "Deploy Container",
+   "full_name": "Deploy Container",
+   "url": "https://attack.mitre.org/techniques/T1610",
+   "tactics": [
+    "execution"
+   ],
+   "is_subtechnique": false
+  },
+  "T1611": {
+   "name": "Escape to Host",
+   "full_name": "Escape to Host",
+   "url": "https://attack.mitre.org/techniques/T1611",
+   "tactics": [
+    "privilege-escalation"
+   ],
+   "is_subtechnique": false
+  },
+  "T1612": {
+   "name": "Build Image on Host",
+   "full_name": "Build Image on Host",
+   "url": "https://attack.mitre.org/techniques/T1612",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": false
+  },
+  "T1613": {
+   "name": "Container and Resource Discovery",
+   "full_name": "Container and Resource Discovery",
+   "url": "https://attack.mitre.org/techniques/T1613",
+   "tactics": [
+    "discovery"
+   ],
+   "is_subtechnique": false
+  },
+  "T1614": {
+   "name": "System Location Discovery",
+   "full_name": "System Location Discovery",
+   "url": "https://attack.mitre.org/techniques/T1614",
+   "tactics": [
+    "discovery"
+   ],
+   "is_subtechnique": false
+  },
+  "T1614.001": {
+   "name": "System Language Discovery",
+   "full_name": "System Location Discovery: System Language Discovery",
+   "url": "https://attack.mitre.org/techniques/T1614/001",
+   "tactics": [
+    "discovery"
+   ],
+   "is_subtechnique": true
+  },
+  "T1615": {
+   "name": "Group Policy Discovery",
+   "full_name": "Group Policy Discovery",
+   "url": "https://attack.mitre.org/techniques/T1615",
+   "tactics": [
+    "discovery"
+   ],
+   "is_subtechnique": false
+  },
+  "T1619": {
+   "name": "Cloud Storage Object Discovery",
+   "full_name": "Cloud Storage Object Discovery",
+   "url": "https://attack.mitre.org/techniques/T1619",
+   "tactics": [
+    "discovery"
+   ],
+   "is_subtechnique": false
+  },
+  "T1620": {
+   "name": "Reflective Code Loading",
+   "full_name": "Reflective Code Loading",
+   "url": "https://attack.mitre.org/techniques/T1620",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": false
+  },
+  "T1621": {
+   "name": "Multi-Factor Authentication Request Generation",
+   "full_name": "Multi-Factor Authentication Request Generation",
+   "url": "https://attack.mitre.org/techniques/T1621",
+   "tactics": [
+    "credential-access"
+   ],
+   "is_subtechnique": false
+  },
+  "T1622": {
+   "name": "Debugger Evasion",
+   "full_name": "Debugger Evasion",
+   "url": "https://attack.mitre.org/techniques/T1622",
+   "tactics": [
+    "stealth",
+    "discovery"
+   ],
+   "is_subtechnique": false
+  },
+  "T1647": {
+   "name": "Plist File Modification",
+   "full_name": "Plist File Modification",
+   "url": "https://attack.mitre.org/techniques/T1647",
+   "tactics": [
+    "defense-impairment"
+   ],
+   "is_subtechnique": false
+  },
+  "T1648": {
+   "name": "Serverless Execution",
+   "full_name": "Serverless Execution",
+   "url": "https://attack.mitre.org/techniques/T1648",
+   "tactics": [
+    "execution"
+   ],
+   "is_subtechnique": false
+  },
+  "T1649": {
+   "name": "Steal or Forge Authentication Certificates",
+   "full_name": "Steal or Forge Authentication Certificates",
+   "url": "https://attack.mitre.org/techniques/T1649",
+   "tactics": [
+    "credential-access"
+   ],
+   "is_subtechnique": false
+  },
+  "T1650": {
+   "name": "Acquire Access",
+   "full_name": "Acquire Access",
+   "url": "https://attack.mitre.org/techniques/T1650",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": false
+  },
+  "T1651": {
+   "name": "Cloud Administration Command",
+   "full_name": "Cloud Administration Command",
+   "url": "https://attack.mitre.org/techniques/T1651",
+   "tactics": [
+    "execution"
+   ],
+   "is_subtechnique": false
+  },
+  "T1652": {
+   "name": "Device Driver Discovery",
+   "full_name": "Device Driver Discovery",
+   "url": "https://attack.mitre.org/techniques/T1652",
+   "tactics": [
+    "discovery"
+   ],
+   "is_subtechnique": false
+  },
+  "T1653": {
+   "name": "Power Settings",
+   "full_name": "Power Settings",
+   "url": "https://attack.mitre.org/techniques/T1653",
+   "tactics": [
+    "persistence"
+   ],
+   "is_subtechnique": false
+  },
+  "T1654": {
+   "name": "Log Enumeration",
+   "full_name": "Log Enumeration",
+   "url": "https://attack.mitre.org/techniques/T1654",
+   "tactics": [
+    "discovery"
+   ],
+   "is_subtechnique": false
+  },
+  "T1657": {
+   "name": "Financial Theft",
+   "full_name": "Financial Theft",
+   "url": "https://attack.mitre.org/techniques/T1657",
+   "tactics": [
+    "impact"
+   ],
+   "is_subtechnique": false
+  },
+  "T1659": {
+   "name": "Content Injection",
+   "full_name": "Content Injection",
+   "url": "https://attack.mitre.org/techniques/T1659",
+   "tactics": [
+    "initial-access",
+    "command-and-control"
+   ],
+   "is_subtechnique": false
+  },
+  "T1665": {
+   "name": "Hide Infrastructure",
+   "full_name": "Hide Infrastructure",
+   "url": "https://attack.mitre.org/techniques/T1665",
+   "tactics": [
+    "command-and-control"
+   ],
+   "is_subtechnique": false
+  },
+  "T1666": {
+   "name": "Modify Cloud Resource Hierarchy",
+   "full_name": "Modify Cloud Resource Hierarchy",
+   "url": "https://attack.mitre.org/techniques/T1666",
+   "tactics": [
+    "defense-impairment"
+   ],
+   "is_subtechnique": false
+  },
+  "T1667": {
+   "name": "Email Bombing",
+   "full_name": "Email Bombing",
+   "url": "https://attack.mitre.org/techniques/T1667",
+   "tactics": [
+    "impact"
+   ],
+   "is_subtechnique": false
+  },
+  "T1668": {
+   "name": "Exclusive Control",
+   "full_name": "Exclusive Control",
+   "url": "https://attack.mitre.org/techniques/T1668",
+   "tactics": [
+    "persistence"
+   ],
+   "is_subtechnique": false
+  },
+  "T1669": {
+   "name": "Wi-Fi Networks",
+   "full_name": "Wi-Fi Networks",
+   "url": "https://attack.mitre.org/techniques/T1669",
+   "tactics": [
+    "initial-access"
+   ],
+   "is_subtechnique": false
+  },
+  "T1671": {
+   "name": "Cloud Application Integration",
+   "full_name": "Cloud Application Integration",
+   "url": "https://attack.mitre.org/techniques/T1671",
+   "tactics": [
+    "persistence"
+   ],
+   "is_subtechnique": false
+  },
+  "T1673": {
+   "name": "Virtual Machine Discovery",
+   "full_name": "Virtual Machine Discovery",
+   "url": "https://attack.mitre.org/techniques/T1673",
+   "tactics": [
+    "discovery"
+   ],
+   "is_subtechnique": false
+  },
+  "T1674": {
+   "name": "Input Injection",
+   "full_name": "Input Injection",
+   "url": "https://attack.mitre.org/techniques/T1674",
+   "tactics": [
+    "execution"
+   ],
+   "is_subtechnique": false
+  },
+  "T1675": {
+   "name": "ESXi Administration Command",
+   "full_name": "ESXi Administration Command",
+   "url": "https://attack.mitre.org/techniques/T1675",
+   "tactics": [
+    "execution"
+   ],
+   "is_subtechnique": false
+  },
+  "T1677": {
+   "name": "Poisoned Pipeline Execution",
+   "full_name": "Poisoned Pipeline Execution",
+   "url": "https://attack.mitre.org/techniques/T1677",
+   "tactics": [
+    "execution"
+   ],
+   "is_subtechnique": false
+  },
+  "T1678": {
+   "name": "Delay Execution",
+   "full_name": "Delay Execution",
+   "url": "https://attack.mitre.org/techniques/T1678",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": false
+  },
+  "T1679": {
+   "name": "Selective Exclusion",
+   "full_name": "Selective Exclusion",
+   "url": "https://attack.mitre.org/techniques/T1679",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": false
+  },
+  "T1680": {
+   "name": "Local Storage Discovery",
+   "full_name": "Local Storage Discovery",
+   "url": "https://attack.mitre.org/techniques/T1680",
+   "tactics": [
+    "discovery"
+   ],
+   "is_subtechnique": false
+  },
+  "T1681": {
+   "name": "Search Threat Vendor Data",
+   "full_name": "Search Threat Vendor Data",
+   "url": "https://attack.mitre.org/techniques/T1681",
+   "tactics": [
+    "reconnaissance"
+   ],
+   "is_subtechnique": false
+  },
+  "T1682": {
+   "name": "Query Public AI Services",
+   "full_name": "Query Public AI Services",
+   "url": "https://attack.mitre.org/techniques/T1682",
+   "tactics": [
+    "reconnaissance"
+   ],
+   "is_subtechnique": false
+  },
+  "T1683": {
+   "name": "Generate Content",
+   "full_name": "Generate Content",
+   "url": "https://attack.mitre.org/techniques/T1683",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": false
+  },
+  "T1683.001": {
+   "name": "Written Content",
+   "full_name": "Generate Content: Written Content",
+   "url": "https://attack.mitre.org/techniques/T1683/001",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": true
+  },
+  "T1683.002": {
+   "name": "Audio-Visual Content",
+   "full_name": "Generate Content: Audio-Visual Content",
+   "url": "https://attack.mitre.org/techniques/T1683/002",
+   "tactics": [
+    "resource-development"
+   ],
+   "is_subtechnique": true
+  },
+  "T1684": {
+   "name": "Social Engineering",
+   "full_name": "Social Engineering",
+   "url": "https://attack.mitre.org/techniques/T1684",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": false
+  },
+  "T1684.001": {
+   "name": "Impersonation",
+   "full_name": "Social Engineering: Impersonation",
+   "url": "https://attack.mitre.org/techniques/T1684/001",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1684.002": {
+   "name": "Email Spoofing",
+   "full_name": "Social Engineering: Email Spoofing",
+   "url": "https://attack.mitre.org/techniques/T1684/002",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1685": {
+   "name": "Disable or Modify Tools",
+   "full_name": "Disable or Modify Tools",
+   "url": "https://attack.mitre.org/techniques/T1685",
+   "tactics": [
+    "defense-impairment"
+   ],
+   "is_subtechnique": false
+  },
+  "T1685.001": {
+   "name": "Disable or Modify Windows Event Log",
+   "full_name": "Disable or Modify Tools: Disable or Modify Windows Event Log",
+   "url": "https://attack.mitre.org/techniques/T1685/001",
+   "tactics": [
+    "defense-impairment"
+   ],
+   "is_subtechnique": true
+  },
+  "T1685.002": {
+   "name": "Disable or Modify Cloud Log",
+   "full_name": "Disable or Modify Tools: Disable or Modify Cloud Log",
+   "url": "https://attack.mitre.org/techniques/T1685/002",
+   "tactics": [
+    "defense-impairment"
+   ],
+   "is_subtechnique": true
+  },
+  "T1685.003": {
+   "name": "Modify or Spoof Tool UI",
+   "full_name": "Disable or Modify Tools: Modify or Spoof Tool UI",
+   "url": "https://attack.mitre.org/techniques/T1685/003",
+   "tactics": [
+    "defense-impairment"
+   ],
+   "is_subtechnique": true
+  },
+  "T1685.004": {
+   "name": "Disable or Modify Linux Audit System Log",
+   "full_name": "Disable or Modify Tools: Disable or Modify Linux Audit System Log",
+   "url": "https://attack.mitre.org/techniques/T1685/004",
+   "tactics": [
+    "defense-impairment"
+   ],
+   "is_subtechnique": true
+  },
+  "T1685.005": {
+   "name": "Clear Windows Event Logs",
+   "full_name": "Disable or Modify Tools: Clear Windows Event Logs",
+   "url": "https://attack.mitre.org/techniques/T1685/005",
+   "tactics": [
+    "defense-impairment"
+   ],
+   "is_subtechnique": true
+  },
+  "T1685.006": {
+   "name": "Clear Linux or Mac System Logs",
+   "full_name": "Disable or Modify Tools: Clear Linux or Mac System Logs",
+   "url": "https://attack.mitre.org/techniques/T1685/006",
+   "tactics": [
+    "defense-impairment"
+   ],
+   "is_subtechnique": true
+  },
+  "T1685.007": {
+   "name": "Impair Autonomous Defenses",
+   "full_name": "Disable or Modify Tools: Impair Autonomous Defenses",
+   "url": "https://attack.mitre.org/techniques/T1685/007",
+   "tactics": [
+    "defense-impairment"
+   ],
+   "is_subtechnique": true
+  },
+  "T1686": {
+   "name": "Disable or Modify System Firewall",
+   "full_name": "Disable or Modify System Firewall",
+   "url": "https://attack.mitre.org/techniques/T1686",
+   "tactics": [
+    "defense-impairment"
+   ],
+   "is_subtechnique": false
+  },
+  "T1686.001": {
+   "name": "Cloud Firewall",
+   "full_name": "Disable or Modify System Firewall: Cloud Firewall",
+   "url": "https://attack.mitre.org/techniques/T1686/001",
+   "tactics": [
+    "defense-impairment"
+   ],
+   "is_subtechnique": true
+  },
+  "T1686.002": {
+   "name": "Network Device Firewall",
+   "full_name": "Disable or Modify System Firewall: Network Device Firewall",
+   "url": "https://attack.mitre.org/techniques/T1686/002",
+   "tactics": [
+    "defense-impairment"
+   ],
+   "is_subtechnique": true
+  },
+  "T1686.003": {
+   "name": "Windows Host Firewall",
+   "full_name": "Disable or Modify System Firewall: Windows Host Firewall",
+   "url": "https://attack.mitre.org/techniques/T1686/003",
+   "tactics": [
+    "defense-impairment"
+   ],
+   "is_subtechnique": true
+  },
+  "T1687": {
+   "name": "Exploitation for Defense Impairment",
+   "full_name": "Exploitation for Defense Impairment",
+   "url": "https://attack.mitre.org/techniques/T1687",
+   "tactics": [
+    "defense-impairment"
+   ],
+   "is_subtechnique": false
+  },
+  "T1688": {
+   "name": "Safe Mode Boot",
+   "full_name": "Safe Mode Boot",
+   "url": "https://attack.mitre.org/techniques/T1688",
+   "tactics": [
+    "defense-impairment"
+   ],
+   "is_subtechnique": false
+  },
+  "T1689": {
+   "name": "Downgrade Attack",
+   "full_name": "Downgrade Attack",
+   "url": "https://attack.mitre.org/techniques/T1689",
+   "tactics": [
+    "defense-impairment"
+   ],
+   "is_subtechnique": false
+  },
+  "T1690": {
+   "name": "Prevent Command History Logging",
+   "full_name": "Prevent Command History Logging",
+   "url": "https://attack.mitre.org/techniques/T1690",
+   "tactics": [
+    "defense-impairment"
+   ],
+   "is_subtechnique": false
+  },
+  "T1696": {
+   "name": "Anti-Automation Evasion",
+   "full_name": "Anti-Automation Evasion",
+   "url": "https://attack.mitre.org/techniques/T1696",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": false
+  },
+  "T1696.001": {
+   "name": "Automate CAPTCHA Completion",
+   "full_name": "Anti-Automation Evasion: Automate CAPTCHA Completion",
+   "url": "https://attack.mitre.org/techniques/T1696/001",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1696.002": {
+   "name": "Avoid CAPTCHA",
+   "full_name": "Anti-Automation Evasion: Avoid CAPTCHA",
+   "url": "https://attack.mitre.org/techniques/T1696/002",
+   "tactics": [
+    "stealth"
+   ],
+   "is_subtechnique": true
+  },
+  "T1697": {
+   "name": "Steal Application Specific Passwords",
+   "full_name": "Steal Application Specific Passwords",
+   "url": "https://attack.mitre.org/techniques/T1697",
+   "tactics": [
+    "credential-access"
+   ],
+   "is_subtechnique": false
+  },
+  "T1698": {
+   "name": "Indirect Prompt Injection",
+   "full_name": "Indirect Prompt Injection",
+   "url": "https://attack.mitre.org/techniques/T1698",
+   "tactics": [
+    "execution"
+   ],
+   "is_subtechnique": false
+  },
+  "T1699": {
+   "name": "Direct Prompt Injection",
+   "full_name": "Direct Prompt Injection",
+   "url": "https://attack.mitre.org/techniques/T1699",
+   "tactics": [
+    "execution"
+   ],
+   "is_subtechnique": false
+  },
+  "T1700": {
+   "name": "AI-Enabled Exfiltration",
+   "full_name": "AI-Enabled Exfiltration",
+   "url": "https://attack.mitre.org/techniques/T1700",
+   "tactics": [
+    "exfiltration"
+   ],
+   "is_subtechnique": false
+  }
+ }
+}

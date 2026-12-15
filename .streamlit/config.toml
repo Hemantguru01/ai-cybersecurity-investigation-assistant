@@ -1,0 +1,3 @@
+# The dashboard has no login, so it must only be reachable from this computer.
+[server]
+address = "127.0.0.1"

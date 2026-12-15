@@ -1,0 +1,212 @@
+{
+  "latency": {
+    "list incidents": {
+      "n": 100,
+      "median_ms": 10.7,
+      "p95_ms": 13.3,
+      "max_ms": 14.3
+    },
+    "incident detail": {
+      "n": 100,
+      "median_ms": 30.7,
+      "p95_ms": 47.9,
+      "max_ms": 79.9
+    },
+    "list events": {
+      "n": 100,
+      "median_ms": 14.0,
+      "p95_ms": 18.8,
+      "max_ms": 61.6
+    },
+    "list alerts": {
+      "n": 100,
+      "median_ms": 9.8,
+      "p95_ms": 13.5,
+      "max_ms": 53.1
+    },
+    "list anomalies": {
+      "n": 100,
+      "median_ms": 19.3,
+      "p95_ms": 25.3,
+      "max_ms": 43.8
+    },
+    "knowledge search": {
+      "n": 100,
+      "median_ms": 27.5,
+      "p95_ms": 42.4,
+      "max_ms": 60.6
+    },
+    "investigate (offline analyst)": {
+      "n": 50,
+      "median_ms": 139.7,
+      "p95_ms": 267.3,
+      "max_ms": 433.2
+    },
+    "generate report": {
+      "n": 50,
+      "median_ms": 45.0,
+      "p95_ms": 53.7,
+      "max_ms": 309.8
+    }
+  },
+  "sequential_status_codes": {
+    "200": 700
+  },
+  "ten_parallel_clients": {
+    "status_codes": {
+      "200": 400
+    },
+    "requests_per_second": 39.7,
+    "n": 400,
+    "median_ms": 151.5,
+    "p95_ms": 829.2,
+    "max_ms": 1408.8
+  },
+  "bad_input": {
+    "cases": {
+      "upload: empty file": {
+        "status": 400
+      },
+      "upload: wrong extension": {
+        "status": 415
+      },
+      "upload: NUL bytes": {
+        "status": 400
+      },
+      "upload: invalid UTF-8": {
+        "status": 400
+      },
+      "upload: truncated JSON": {
+        "status": 400
+      },
+      "upload: JSON number": {
+        "status": 400
+      },
+      "upload: JSON array of numbers": {
+        "status": 200,
+        "accepted": 0,
+        "rejected": 3
+      },
+      "upload: JSON nested 100,000 deep": {
+        "status": 400
+      },
+      "upload: header only": {
+        "status": 200,
+        "accepted": 0,
+        "rejected": 0
+      },
+      "upload: unreadable time": {
+        "status": 200,
+        "accepted": 0,
+        "rejected": 1
+      },
+      "upload: year 9999999": {
+        "status": 200,
+        "accepted": 0,
+        "rejected": 1
+      },
+      "upload: unclosed quote": {
+        "status": 200,
+        "accepted": 0,
+        "rejected": 1
+      },
+      "upload: 500 KB field": {
+        "status": 200,
+        "accepted": 1,
+        "rejected": 0
+      },
+      "upload: path in file name": {
+        "status": 200,
+        "accepted": 1,
+        "rejected": 0
+      },
+      "upload: good and bad lines": {
+        "status": 200,
+        "accepted": 1,
+        "rejected": 2
+      },
+      "upload: 21 MB file": {
+        "status": 413
+      },
+      "upload: NaN value": {
+        "status": 200,
+        "accepted": 0,
+        "rejected": 1
+      },
+      "upload: invalid Unicode escape": {
+        "status": 200,
+        "accepted": 0,
+        "rejected": 1
+      },
+      "request: unknown incident": {
+        "status": 404
+      },
+      "request: SQL text in an ID": {
+        "status": 404
+      },
+      "request: SQL text in a filter": {
+        "status": 200
+      },
+      "request: limit too large": {
+        "status": 422
+      },
+      "request: negative offset": {
+        "status": 422
+      },
+      "request: huge offset": {
+        "status": 422
+      },
+      "request: unknown category": {
+        "status": 422
+      },
+      "request: 501-character query": {
+        "status": 422
+      },
+      "request: empty review": {
+        "status": 422
+      },
+      "request: invalid Unicode in a review": {
+        "status": 422
+      }
+    },
+    "server_errors": 0,
+    "healthy_afterwards": true
+  },
+  "foreign_requests": {
+    "POST from another website": 403,
+    "request for another host": 400,
+    "API docs page": 200
+  },
+  "tracebacks_in_server_log": 0,
+  "access_control": {
+    "endpoints": 22,
+    "open_without_the_key": [
+      "GET /health"
+    ],
+    "status_with_the_right_key": 200,
+    "status_of_200_wrong_keys": {
+      "401": 200
+    },
+    "key_found_in_status_or_log": false
+  },
+  "scale": [
+    {
+      "events": 9087,
+      "upload_events_per_second": 5800,
+      "analysis_seconds": 19.8,
+      "analysis_events_per_second": 460
+    },
+    {
+      "events": 36348,
+      "upload_events_per_second": 5442,
+      "analysis_seconds": 74.5,
+      "analysis_events_per_second": 488
+    },
+    {
+      "events": 72696,
+      "upload_events_per_second": 4352,
+      "analysis_seconds": 156.9,
+      "analysis_events_per_second": 463
+    }
+  ]
+}

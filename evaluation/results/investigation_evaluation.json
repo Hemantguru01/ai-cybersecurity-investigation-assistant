@@ -1,0 +1,197 @@
+{
+  "synthetic": true,
+  "analyst": "offline templates, not an LLM",
+  "seeds": [
+    3001,
+    3002,
+    3003,
+    3004,
+    3005,
+    3006,
+    3007,
+    3008,
+    3009,
+    3010
+  ],
+  "events": 108805,
+  "criteria": {
+    "minimum_evidence_share": 0.8,
+    "expected_techniques": {
+      "brute_force": [
+        [
+          "T1110",
+          "T1110.001"
+        ]
+      ],
+      "low_and_slow_bruteforce": [
+        [
+          "T1110",
+          "T1110.001"
+        ]
+      ],
+      "password_spray": [
+        [
+          "T1110.003"
+        ]
+      ],
+      "distributed_credential_attack": [
+        [
+          "T1110.004"
+        ]
+      ],
+      "internal_port_scan": [
+        [
+          "T1046"
+        ]
+      ],
+      "off_hours_new_ip_login": [
+        [
+          "T1078"
+        ]
+      ],
+      "brute_force_success": [
+        [
+          "T1110",
+          "T1110.001"
+        ],
+        [
+          "T1078"
+        ]
+      ],
+      "compromise_chain": [
+        [
+          "T1098.007"
+        ],
+        [
+          "T1070"
+        ]
+      ]
+    }
+  },
+  "overall": {
+    "attacks": 190,
+    "detected": 187,
+    "evidence": 140,
+    "classified": 160,
+    "grounded": 187,
+    "success": 140,
+    "mean_evidence_share": 0.814
+  },
+  "by_attack": {
+    "brute_force": {
+      "attacks": 30,
+      "detected": 30,
+      "evidence": 30,
+      "classified": 30,
+      "grounded": 30,
+      "success": 30,
+      "mean_evidence_share": 1.0
+    },
+    "password_spray": {
+      "attacks": 30,
+      "detected": 30,
+      "evidence": 30,
+      "classified": 30,
+      "grounded": 30,
+      "success": 30,
+      "mean_evidence_share": 0.984
+    },
+    "low_and_slow_bruteforce": {
+      "attacks": 30,
+      "detected": 27,
+      "evidence": 0,
+      "classified": 0,
+      "grounded": 27,
+      "success": 0,
+      "mean_evidence_share": 0.174
+    },
+    "distributed_credential_attack": {
+      "attacks": 30,
+      "detected": 30,
+      "evidence": 30,
+      "classified": 30,
+      "grounded": 30,
+      "success": 30,
+      "mean_evidence_share": 1.0
+    },
+    "internal_port_scan": {
+      "attacks": 20,
+      "detected": 20,
+      "evidence": 20,
+      "classified": 20,
+      "grounded": 20,
+      "success": 20,
+      "mean_evidence_share": 1.0
+    },
+    "off_hours_new_ip_login": {
+      "attacks": 20,
+      "detected": 20,
+      "evidence": 0,
+      "classified": 20,
+      "grounded": 20,
+      "success": 0,
+      "mean_evidence_share": 0.5
+    },
+    "brute_force_success": {
+      "attacks": 20,
+      "detected": 20,
+      "evidence": 20,
+      "classified": 20,
+      "grounded": 20,
+      "success": 20,
+      "mean_evidence_share": 1.0
+    },
+    "compromise_chain": {
+      "attacks": 10,
+      "detected": 10,
+      "evidence": 10,
+      "classified": 10,
+      "grounded": 10,
+      "success": 10,
+      "mean_evidence_share": 1.0
+    }
+  },
+  "incidents": {
+    "total": 370,
+    "with_malicious_events": 202,
+    "by_severity": {
+      "critical": {
+        "total": 10,
+        "with_malicious_events": 10
+      },
+      "high": {
+        "total": 187,
+        "with_malicious_events": 109
+      },
+      "medium": {
+        "total": 54,
+        "with_malicious_events": 31
+      },
+      "low": {
+        "total": 119,
+        "with_malicious_events": 52
+      }
+    },
+    "false_positive_causes": {
+      "high: benign_forgotten_password": 78,
+      "low: other": 34,
+      "low: benign_admin_change": 33,
+      "medium: benign_admin_change": 22,
+      "medium: benign_forgotten_password": 1
+    }
+  },
+  "references_checked": {
+    "event": 21618,
+    "citation": 3616,
+    "account_in_text": 3044,
+    "date_in_text": 1268,
+    "alert": 514,
+    "technique": 644,
+    "technique_page": 644,
+    "ip_in_text": 1131
+  },
+  "references_unsupported": {
+    "date_in_text": 4
+  },
+  "reports_rendered": 370
+}

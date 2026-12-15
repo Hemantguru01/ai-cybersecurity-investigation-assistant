@@ -1,0 +1,4 @@
+* text=auto
+# keep datasets byte-identical on every platform: results record their SHA-256
+data/** -text
+*.png binary

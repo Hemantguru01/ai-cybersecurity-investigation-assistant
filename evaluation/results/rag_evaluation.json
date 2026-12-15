@@ -1,0 +1,1257 @@
+{
+  "dataset": "evaluation/datasets/rag_eval.jsonl",
+  "queries": 26,
+  "labels": "document-level relevance written by the project author (small curated set, not a benchmark)",
+  "index": {
+    "embedder": "sentence-transformers:sentence-transformers/all-MiniLM-L6-v2",
+    "dim": 384,
+    "chunks": 2877,
+    "documents": 713,
+    "chunks_per_source": {
+      "mitre-attack-enterprise": 1577,
+      "nist-sp-800-61r3": 167,
+      "nist-sp-800-61r2": 357,
+      "nist-sp-800-63b-4": 448,
+      "nist-sp-800-92": 308,
+      "curated": 20
+    },
+    "built_at": "2026-12-14T19:10:06Z",
+    "injection_suspected_chunks": 4
+  },
+  "index_load_seconds": 41.27,
+  "dense_sentence_transformers": {
+    "summary": {
+      "hit@1": 0.7692,
+      "hit@3": 0.8462,
+      "hit@5": 1.0,
+      "hit@10": 1.0,
+      "recall@1": 0.5641,
+      "recall@3": 0.75,
+      "recall@5": 0.9295,
+      "recall@10": 0.9679,
+      "mrr@10": 0.8423,
+      "citation_integrity": 1.0,
+      "query_latency_ms_median": 18.59,
+      "query_latency_ms_p95": 26.8
+    },
+    "per_query": [
+      {
+        "qid": "q01",
+        "query": "one external address tries a few common passwords against many different user accounts",
+        "relevant": [
+          "attack-T1110.003",
+          "curated-playbook-authentication",
+          "curated-historical-examples"
+        ],
+        "top5_docs": [
+          "curated-playbook-authentication",
+          "curated-historical-examples",
+          "attack-T1110.004",
+          "nist-sp-800-63b-4",
+          "attack-T1078.003"
+        ],
+        "first_relevant_rank": 1,
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 0.3333,
+        "recall@3": 0.6667,
+        "recall@5": 0.6667,
+        "recall@10": 1.0
+      },
+      {
+        "qid": "q02",
+        "query": "adversary repeatedly guessing the password of a single account",
+        "relevant": [
+          "attack-T1110.001",
+          "attack-T1110",
+          "curated-playbook-authentication"
+        ],
+        "top5_docs": [
+          "curated-playbook-authentication",
+          "attack-T1110.001",
+          "nist-sp-800-63b-4",
+          "attack-T1110.004",
+          "curated-historical-examples"
+        ],
+        "first_relevant_rank": 1,
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 0.3333,
+        "recall@3": 0.6667,
+        "recall@5": 0.6667,
+        "recall@10": 1.0
+      },
+      {
+        "qid": "q03",
+        "query": "attackers reuse username and password pairs leaked from breaches of other websites",
+        "relevant": [
+          "attack-T1110.004"
+        ],
+        "top5_docs": [
+          "attack-T1586",
+          "attack-T1586.001",
+          "attack-T1598.002",
+          "attack-T1110.004",
+          "attack-T1555.003"
+        ],
+        "first_relevant_rank": 4,
+        "hit@1": 0,
+        "hit@3": 0,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "qid": "q04",
+        "query": "adversary logs in with legitimate stolen credentials to blend in with normal users",
+        "relevant": [
+          "attack-T1078"
+        ],
+        "top5_docs": [
+          "attack-T1110.004",
+          "curated-playbook-authentication",
+          "nist-sp-800-63b-4",
+          "attack-T1558.004",
+          "attack-T1078"
+        ],
+        "first_relevant_rank": 5,
+        "hit@1": 0,
+        "hit@3": 0,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "qid": "q05",
+        "query": "probing many TCP ports on remote hosts to find listening services",
+        "relevant": [
+          "attack-T1046",
+          "curated-playbook-system-network"
+        ],
+        "top5_docs": [
+          "nist-sp-800-61r2",
+          "curated-playbook-system-network",
+          "attack-T1046",
+          "attack-T1110.001",
+          "attack-T1110.003"
+        ],
+        "first_relevant_rank": 2,
+        "hit@1": 0,
+        "hit@3": 1,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "qid": "q06",
+        "query": "the Windows security event log was wiped on a domain controller",
+        "relevant": [
+          "attack-T1685.005",
+          "attack-T1070",
+          "curated-playbook-system-network"
+        ],
+        "top5_docs": [
+          "attack-T1685.005",
+          "nist-sp-800-92",
+          "attack-T1685.001",
+          "attack-T1547.004",
+          "curated-playbook-system-network"
+        ],
+        "first_relevant_rank": 1,
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 0.3333,
+        "recall@3": 0.3333,
+        "recall@5": 0.6667,
+        "recall@10": 0.6667
+      },
+      {
+        "qid": "q07",
+        "query": "compromised user was added to the domain administrators group",
+        "relevant": [
+          "attack-T1098.007",
+          "curated-playbook-system-network"
+        ],
+        "top5_docs": [
+          "curated-playbook-system-network",
+          "nist-sp-800-61r2",
+          "attack-T1484",
+          "attack-T1087.002",
+          "attack-T1098"
+        ],
+        "first_relevant_rank": 1,
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 0.5,
+        "recall@3": 0.5,
+        "recall@5": 0.5,
+        "recall@10": 0.5
+      },
+      {
+        "qid": "q08",
+        "query": "creating a new local user account to keep access to a system",
+        "relevant": [
+          "attack-T1136",
+          "attack-T1136.001",
+          "curated-playbook-system-network"
+        ],
+        "top5_docs": [
+          "attack-T1136.001",
+          "attack-T1136.002",
+          "attack-T1078.003",
+          "attack-T1087.001",
+          "attack-T1136"
+        ],
+        "first_relevant_rank": 1,
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 0.3333,
+        "recall@3": 0.3333,
+        "recall@5": 0.6667,
+        "recall@10": 1.0
+      },
+      {
+        "qid": "q09",
+        "query": "how long log records should be retained and how to protect their integrity",
+        "relevant": [
+          "nist-sp-800-92"
+        ],
+        "top5_docs": [
+          "nist-sp-800-92",
+          "nist-sp-800-61r2"
+        ],
+        "first_relevant_rank": 1,
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "qid": "q10",
+        "query": "designing a centralized log management infrastructure with log analysis",
+        "relevant": [
+          "nist-sp-800-92"
+        ],
+        "top5_docs": [
+          "nist-sp-800-92"
+        ],
+        "first_relevant_rank": 1,
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "qid": "q11",
+        "query": "incident handling life cycle: preparation, detection and analysis, containment, eradication and recovery",
+        "relevant": [
+          "nist-sp-800-61r2",
+          "nist-sp-800-61r3"
+        ],
+        "top5_docs": [
+          "nist-sp-800-61r2",
+          "nist-sp-800-61r3"
+        ],
+        "first_relevant_rank": 1,
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 0.5,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "qid": "q12",
+        "query": "incident response recommendations aligned with the Cybersecurity Framework 2.0 functions",
+        "relevant": [
+          "nist-sp-800-61r3"
+        ],
+        "top5_docs": [
+          "nist-sp-800-61r3",
+          "nist-sp-800-61r2"
+        ],
+        "first_relevant_rank": 1,
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "qid": "q13",
+        "query": "rate limiting consecutive failed authentication attempts on an account",
+        "relevant": [
+          "nist-sp-800-63b-4"
+        ],
+        "top5_docs": [
+          "nist-sp-800-63b-4",
+          "attack-T1110.003",
+          "curated-playbook-authentication",
+          "attack-T1110",
+          "attack-T1110.001"
+        ],
+        "first_relevant_rank": 1,
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "qid": "q14",
+        "query": "minimum password length and checking passwords against a blocklist of commonly used values",
+        "relevant": [
+          "nist-sp-800-63b-4"
+        ],
+        "top5_docs": [
+          "nist-sp-800-63b-4",
+          "attack-T1201"
+        ],
+        "first_relevant_rank": 1,
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "qid": "q15",
+        "query": "authenticator assurance levels and multi-factor authentication requirements",
+        "relevant": [
+          "nist-sp-800-63b-4"
+        ],
+        "top5_docs": [
+          "nist-sp-800-63b-4"
+        ],
+        "first_relevant_rank": 1,
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "qid": "q16",
+        "query": "earlier case where a user forgot their password, failed many times, then logged in, closed as benign",
+        "relevant": [
+          "curated-historical-examples"
+        ],
+        "top5_docs": [
+          "curated-historical-examples",
+          "curated-playbook-authentication",
+          "nist-sp-800-61r2",
+          "nist-sp-800-63b-4",
+          "attack-T1110"
+        ],
+        "first_relevant_rank": 1,
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "qid": "q17",
+        "query": "previous case where an authorised vulnerability scanner triggered a port scan alert",
+        "relevant": [
+          "curated-historical-examples"
+        ],
+        "top5_docs": [
+          "curated-historical-examples",
+          "curated-playbook-system-network",
+          "nist-sp-800-61r2",
+          "nist-sp-800-92",
+          "attack-T1595.002"
+        ],
+        "first_relevant_rank": 1,
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "qid": "q18",
+        "query": "which evidence to collect when investigating suspicious logins",
+        "relevant": [
+          "curated-playbook-authentication"
+        ],
+        "top5_docs": [
+          "curated-playbook-authentication",
+          "nist-sp-800-61r2",
+          "nist-sp-800-92",
+          "attack-T1589",
+          "curated-historical-examples"
+        ],
+        "first_relevant_rank": 1,
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "qid": "q19",
+        "query": "containment actions such as disabling accounts must be approved by a human",
+        "relevant": [
+          "curated-playbook-system-network"
+        ],
+        "top5_docs": [
+          "curated-playbook-system-network",
+          "nist-sp-800-63b-4",
+          "attack-T1556.009",
+          "attack-T1078",
+          "attack-T1548.002"
+        ],
+        "first_relevant_rank": 1,
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "qid": "q20",
+        "query": "login at an unusual hour from a new IP address while the employee was travelling",
+        "relevant": [
+          "curated-historical-examples",
+          "curated-playbook-authentication"
+        ],
+        "top5_docs": [
+          "curated-playbook-authentication",
+          "curated-historical-examples",
+          "nist-sp-800-61r2",
+          "nist-sp-800-63b-4",
+          "attack-T1110"
+        ],
+        "first_relevant_rank": 1,
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 0.5,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "qid": "q21",
+        "query": "slow password guessing that stays below detection rule thresholds",
+        "relevant": [
+          "curated-historical-examples",
+          "attack-T1110.001"
+        ],
+        "top5_docs": [
+          "nist-sp-800-63b-4",
+          "attack-T1201",
+          "attack-T1110.003",
+          "attack-T1110.001",
+          "curated-historical-examples"
+        ],
+        "first_relevant_rank": 4,
+        "hit@1": 0,
+        "hit@3": 0,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "qid": "q22",
+        "query": "post-incident activity: lessons learned meeting and documenting the incident",
+        "relevant": [
+          "nist-sp-800-61r2",
+          "nist-sp-800-61r3"
+        ],
+        "top5_docs": [
+          "nist-sp-800-61r2",
+          "nist-sp-800-61r3"
+        ],
+        "first_relevant_rank": 1,
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 0.5,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "qid": "q23",
+        "query": "capturing network traffic to obtain credentials sent in cleartext",
+        "relevant": [
+          "attack-T1040"
+        ],
+        "top5_docs": [
+          "attack-T1555.003",
+          "attack-T1040",
+          "attack-T1056.001",
+          "attack-T1056.003",
+          "attack-T1556.008"
+        ],
+        "first_relevant_rank": 2,
+        "hit@1": 0,
+        "hit@3": 1,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "qid": "q24",
+        "query": "authenticating with a stolen NTLM password hash instead of the plaintext password",
+        "relevant": [
+          "attack-T1550.002"
+        ],
+        "top5_docs": [
+          "attack-T1558.004",
+          "attack-T1557.001",
+          "attack-T1003.005",
+          "attack-T1550.003",
+          "attack-T1550.002"
+        ],
+        "first_relevant_rank": 5,
+        "hit@1": 0,
+        "hit@3": 0,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "qid": "q25",
+        "query": "requesting service tickets and cracking them offline to recover service account passwords",
+        "relevant": [
+          "attack-T1558.003"
+        ],
+        "top5_docs": [
+          "attack-T1558.003",
+          "attack-T1550.003",
+          "attack-T1558.002",
+          "attack-T1558.004",
+          "nist-sp-800-63b-4"
+        ],
+        "first_relevant_rank": 1,
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "qid": "q26",
+        "query": "successful login immediately after a series of failed attempts from the same source",
+        "relevant": [
+          "curated-playbook-authentication",
+          "curated-historical-examples",
+          "attack-T1110"
+        ],
+        "top5_docs": [
+          "curated-playbook-authentication",
+          "curated-historical-examples",
+          "attack-T1110",
+          "attack-T1110.003",
+          "nist-sp-800-61r2"
+        ],
+        "first_relevant_rank": 1,
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 0.3333,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      }
+    ],
+    "misses_at_5": []
+  },
+  "lexical_hashing_baseline": {
+    "summary": {
+      "hit@1": 0.6923,
+      "hit@3": 0.8846,
+      "hit@5": 0.9615,
+      "hit@10": 0.9615,
+      "recall@1": 0.5128,
+      "recall@3": 0.7115,
+      "recall@5": 0.8013,
+      "recall@10": 0.8462,
+      "mrr@10": 0.7885,
+      "citation_integrity": 1.0,
+      "query_latency_ms_median": 2.48,
+      "query_latency_ms_p95": 3.98
+    },
+    "per_query": [
+      {
+        "qid": "q01",
+        "query": "one external address tries a few common passwords against many different user accounts",
+        "relevant": [
+          "attack-T1110.003",
+          "curated-playbook-authentication",
+          "curated-historical-examples"
+        ],
+        "top5_docs": [
+          "curated-playbook-authentication",
+          "curated-historical-examples",
+          "attack-T1564.002",
+          "nist-sp-800-61r2",
+          "attack-T1052"
+        ],
+        "first_relevant_rank": 1,
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 0.3333,
+        "recall@3": 0.6667,
+        "recall@5": 0.6667,
+        "recall@10": 0.6667
+      },
+      {
+        "qid": "q02",
+        "query": "adversary repeatedly guessing the password of a single account",
+        "relevant": [
+          "attack-T1110.001",
+          "attack-T1110",
+          "curated-playbook-authentication"
+        ],
+        "top5_docs": [
+          "curated-playbook-authentication",
+          "nist-sp-800-63b-4",
+          "attack-T1098.001",
+          "attack-T1110.001",
+          "attack-T1110.003"
+        ],
+        "first_relevant_rank": 1,
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 0.3333,
+        "recall@3": 0.3333,
+        "recall@5": 0.6667,
+        "recall@10": 1.0
+      },
+      {
+        "qid": "q03",
+        "query": "attackers reuse username and password pairs leaked from breaches of other websites",
+        "relevant": [
+          "attack-T1110.004"
+        ],
+        "top5_docs": [
+          "nist-sp-800-61r2",
+          "attack-T1016.002",
+          "attack-T1098.005",
+          "attack-T1689",
+          "nist-sp-800-92"
+        ],
+        "first_relevant_rank": null,
+        "hit@1": 0,
+        "hit@3": 0,
+        "hit@5": 0,
+        "hit@10": 0,
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "recall@10": 0.0
+      },
+      {
+        "qid": "q04",
+        "query": "adversary logs in with legitimate stolen credentials to blend in with normal users",
+        "relevant": [
+          "attack-T1078"
+        ],
+        "top5_docs": [
+          "attack-T1606",
+          "attack-T1078",
+          "attack-T1555.002",
+          "attack-T1505.005",
+          "nist-sp-800-92"
+        ],
+        "first_relevant_rank": 2,
+        "hit@1": 0,
+        "hit@3": 1,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "qid": "q05",
+        "query": "probing many TCP ports on remote hosts to find listening services",
+        "relevant": [
+          "attack-T1046",
+          "curated-playbook-system-network"
+        ],
+        "top5_docs": [
+          "attack-T1021",
+          "attack-T1110.003",
+          "attack-T1046",
+          "nist-sp-800-63b-4",
+          "attack-T1110.004"
+        ],
+        "first_relevant_rank": 3,
+        "hit@1": 0,
+        "hit@3": 1,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 0.0,
+        "recall@3": 0.5,
+        "recall@5": 0.5,
+        "recall@10": 0.5
+      },
+      {
+        "qid": "q06",
+        "query": "the Windows security event log was wiped on a domain controller",
+        "relevant": [
+          "attack-T1685.005",
+          "attack-T1070",
+          "curated-playbook-system-network"
+        ],
+        "top5_docs": [
+          "attack-T1685.001",
+          "nist-sp-800-92",
+          "attack-T1685.005",
+          "attack-T1207",
+          "attack-T1003.006"
+        ],
+        "first_relevant_rank": 3,
+        "hit@1": 0,
+        "hit@3": 1,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 0.0,
+        "recall@3": 0.3333,
+        "recall@5": 0.3333,
+        "recall@10": 0.3333
+      },
+      {
+        "qid": "q07",
+        "query": "compromised user was added to the domain administrators group",
+        "relevant": [
+          "attack-T1098.007",
+          "curated-playbook-system-network"
+        ],
+        "top5_docs": [
+          "attack-T1069.002",
+          "attack-T1087.002",
+          "attack-T1098.007",
+          "attack-T1552.006",
+          "attack-T1564.008"
+        ],
+        "first_relevant_rank": 3,
+        "hit@1": 0,
+        "hit@3": 1,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 0.0,
+        "recall@3": 0.5,
+        "recall@5": 0.5,
+        "recall@10": 0.5
+      },
+      {
+        "qid": "q08",
+        "query": "creating a new local user account to keep access to a system",
+        "relevant": [
+          "attack-T1136",
+          "attack-T1136.001",
+          "curated-playbook-system-network"
+        ],
+        "top5_docs": [
+          "attack-T1136.001",
+          "attack-T1550.001",
+          "attack-T1528",
+          "attack-T1548.002",
+          "nist-sp-800-63b-4"
+        ],
+        "first_relevant_rank": 1,
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 0.3333,
+        "recall@3": 0.3333,
+        "recall@5": 0.3333,
+        "recall@10": 0.3333
+      },
+      {
+        "qid": "q09",
+        "query": "how long log records should be retained and how to protect their integrity",
+        "relevant": [
+          "nist-sp-800-92"
+        ],
+        "top5_docs": [
+          "nist-sp-800-92",
+          "nist-sp-800-61r3",
+          "nist-sp-800-63b-4"
+        ],
+        "first_relevant_rank": 1,
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "qid": "q10",
+        "query": "designing a centralized log management infrastructure with log analysis",
+        "relevant": [
+          "nist-sp-800-92"
+        ],
+        "top5_docs": [
+          "nist-sp-800-92"
+        ],
+        "first_relevant_rank": 1,
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "qid": "q11",
+        "query": "incident handling life cycle: preparation, detection and analysis, containment, eradication and recovery",
+        "relevant": [
+          "nist-sp-800-61r2",
+          "nist-sp-800-61r3"
+        ],
+        "top5_docs": [
+          "nist-sp-800-61r2",
+          "nist-sp-800-61r3"
+        ],
+        "first_relevant_rank": 1,
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 0.5,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "qid": "q12",
+        "query": "incident response recommendations aligned with the Cybersecurity Framework 2.0 functions",
+        "relevant": [
+          "nist-sp-800-61r3"
+        ],
+        "top5_docs": [
+          "nist-sp-800-61r3"
+        ],
+        "first_relevant_rank": 1,
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "qid": "q13",
+        "query": "rate limiting consecutive failed authentication attempts on an account",
+        "relevant": [
+          "nist-sp-800-63b-4"
+        ],
+        "top5_docs": [
+          "nist-sp-800-63b-4",
+          "attack-T1556.004",
+          "nist-sp-800-92",
+          "curated-playbook-authentication",
+          "attack-T1697"
+        ],
+        "first_relevant_rank": 1,
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "qid": "q14",
+        "query": "minimum password length and checking passwords against a blocklist of commonly used values",
+        "relevant": [
+          "nist-sp-800-63b-4"
+        ],
+        "top5_docs": [
+          "attack-T1201",
+          "attack-T1110.001",
+          "attack-T1110.003",
+          "nist-sp-800-63b-4",
+          "attack-T1027.016"
+        ],
+        "first_relevant_rank": 4,
+        "hit@1": 0,
+        "hit@3": 0,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "qid": "q15",
+        "query": "authenticator assurance levels and multi-factor authentication requirements",
+        "relevant": [
+          "nist-sp-800-63b-4"
+        ],
+        "top5_docs": [
+          "nist-sp-800-63b-4",
+          "attack-T1111",
+          "attack-T1556.006",
+          "attack-T1621"
+        ],
+        "first_relevant_rank": 1,
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "qid": "q16",
+        "query": "earlier case where a user forgot their password, failed many times, then logged in, closed as benign",
+        "relevant": [
+          "curated-historical-examples"
+        ],
+        "top5_docs": [
+          "curated-historical-examples",
+          "curated-playbook-authentication",
+          "attack-T1546.018",
+          "attack-T1550.003",
+          "attack-T1036.010"
+        ],
+        "first_relevant_rank": 1,
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "qid": "q17",
+        "query": "previous case where an authorised vulnerability scanner triggered a port scan alert",
+        "relevant": [
+          "curated-historical-examples"
+        ],
+        "top5_docs": [
+          "curated-historical-examples",
+          "curated-playbook-system-network",
+          "attack-T1211",
+          "nist-sp-800-63b-4",
+          "nist-sp-800-92"
+        ],
+        "first_relevant_rank": 1,
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "qid": "q18",
+        "query": "which evidence to collect when investigating suspicious logins",
+        "relevant": [
+          "curated-playbook-authentication"
+        ],
+        "top5_docs": [
+          "curated-playbook-authentication",
+          "attack-T1602.001",
+          "attack-T1543",
+          "nist-sp-800-61r2",
+          "attack-T1602"
+        ],
+        "first_relevant_rank": 1,
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "qid": "q19",
+        "query": "containment actions such as disabling accounts must be approved by a human",
+        "relevant": [
+          "curated-playbook-system-network"
+        ],
+        "top5_docs": [
+          "curated-playbook-system-network",
+          "attack-T1078.004",
+          "nist-sp-800-61r2",
+          "nist-sp-800-61r3",
+          "attack-T1565.003"
+        ],
+        "first_relevant_rank": 1,
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "qid": "q20",
+        "query": "login at an unusual hour from a new IP address while the employee was travelling",
+        "relevant": [
+          "curated-historical-examples",
+          "curated-playbook-authentication"
+        ],
+        "top5_docs": [
+          "curated-historical-examples",
+          "attack-T1665",
+          "attack-T1557.002",
+          "attack-T1498",
+          "nist-sp-800-61r2"
+        ],
+        "first_relevant_rank": 1,
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 0.5,
+        "recall@3": 0.5,
+        "recall@5": 0.5,
+        "recall@10": 1.0
+      },
+      {
+        "qid": "q21",
+        "query": "slow password guessing that stays below detection rule thresholds",
+        "relevant": [
+          "curated-historical-examples",
+          "attack-T1110.001"
+        ],
+        "top5_docs": [
+          "curated-historical-examples",
+          "attack-T1110.001",
+          "attack-T1555.005",
+          "attack-T1204.003",
+          "attack-T1110.003"
+        ],
+        "first_relevant_rank": 1,
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 0.5,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "qid": "q22",
+        "query": "post-incident activity: lessons learned meeting and documenting the incident",
+        "relevant": [
+          "nist-sp-800-61r2",
+          "nist-sp-800-61r3"
+        ],
+        "top5_docs": [
+          "nist-sp-800-61r2",
+          "nist-sp-800-61r3",
+          "nist-sp-800-92"
+        ],
+        "first_relevant_rank": 1,
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 0.5,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "qid": "q23",
+        "query": "capturing network traffic to obtain credentials sent in cleartext",
+        "relevant": [
+          "attack-T1040"
+        ],
+        "top5_docs": [
+          "attack-T1040",
+          "nist-sp-800-92",
+          "attack-T1557.003",
+          "attack-T1020.001",
+          "attack-T1556.008"
+        ],
+        "first_relevant_rank": 1,
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 1.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "qid": "q24",
+        "query": "authenticating with a stolen NTLM password hash instead of the plaintext password",
+        "relevant": [
+          "attack-T1550.002"
+        ],
+        "top5_docs": [
+          "attack-T1550.003",
+          "attack-T1550.002",
+          "nist-sp-800-63b-4",
+          "attack-T1003.005",
+          "attack-T1110.002"
+        ],
+        "first_relevant_rank": 2,
+        "hit@1": 0,
+        "hit@3": 1,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 0.0,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "qid": "q25",
+        "query": "requesting service tickets and cracking them offline to recover service account passwords",
+        "relevant": [
+          "attack-T1558.003"
+        ],
+        "top5_docs": [
+          "attack-T1550.003",
+          "attack-T1558.002",
+          "attack-T1543.002",
+          "attack-T1558.003",
+          "attack-T1696"
+        ],
+        "first_relevant_rank": 4,
+        "hit@1": 0,
+        "hit@3": 0,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 0.0,
+        "recall@3": 0.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "qid": "q26",
+        "query": "successful login immediately after a series of failed attempts from the same source",
+        "relevant": [
+          "curated-playbook-authentication",
+          "curated-historical-examples",
+          "attack-T1110"
+        ],
+        "top5_docs": [
+          "curated-historical-examples",
+          "nist-sp-800-63b-4",
+          "attack-T1498",
+          "attack-T1557.001",
+          "nist-sp-800-92"
+        ],
+        "first_relevant_rank": 1,
+        "hit@1": 1,
+        "hit@3": 1,
+        "hit@5": 1,
+        "hit@10": 1,
+        "recall@1": 0.3333,
+        "recall@3": 0.3333,
+        "recall@5": 0.3333,
+        "recall@10": 0.6667
+      }
+    ],
+    "misses_at_5": [
+      "q03"
+    ],
+    "build_seconds": 0.96
+  },
+  "environment": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel"
+  }
+}

@@ -1,0 +1,67 @@
+# Knowledge sources for the RAG engine. Public sources are downloaded by
+# scripts/fetch_knowledge.py into knowledge_base/raw/ (git-ignored) and are
+# NOT redistributed in this repository. Curated documents live in
+# knowledge_base/curated/ and are authored for this project.
+sources:
+  - id: mitre-attack-enterprise
+    title: MITRE ATT&CK Enterprise (STIX 2.1 bundle)
+    publisher: The MITRE Corporation
+    # Pinned to a release so that rebuilds are reproducible; bump deliberately and re-run the RAG evaluations.
+    url: https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack-20.1.json
+    homepage: https://attack.mitre.org/
+    format: stix
+    source_type: mitre_attack
+    license: >-
+      MITRE ATT&CK Terms of Use (https://attack.mitre.org/resources/legal-and-branding/terms-of-use/):
+      royalty-free license to use, reproduce and distribute with the MITRE copyright notice.
+      © The MITRE Corporation. This work is reproduced and distributed with the permission of The MITRE Corporation.
+
+  - id: nist-sp-800-61r3
+    title: "NIST SP 800-61 Rev. 3: Incident Response Recommendations and Considerations for Cybersecurity Risk Management"
+    publisher: National Institute of Standards and Technology
+    url: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r3.pdf
+    format: pdf
+    source_type: nist
+    license: U.S. Government work (not subject to copyright in the United States).
+
+  - id: nist-sp-800-61r2
+    title: "NIST SP 800-61 Rev. 2: Computer Security Incident Handling Guide (withdrawn; superseded by Rev. 3)"
+    publisher: National Institute of Standards and Technology
+    url: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r2.pdf
+    format: pdf
+    source_type: nist
+    note: Withdrawn in 2025 and superseded by SP 800-61 Rev. 3. Kept for its detailed handling procedures; cite with this caveat.
+    license: U.S. Government work (not subject to copyright in the United States).
+
+  - id: nist-sp-800-63b-4
+    title: "NIST SP 800-63B-4: Digital Identity Guidelines - Authentication and Authenticator Management"
+    publisher: National Institute of Standards and Technology
+    url: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63B-4.pdf
+    format: pdf
+    source_type: nist
+    license: U.S. Government work (not subject to copyright in the United States).
+
+  - id: nist-sp-800-92
+    title: "NIST SP 800-92: Guide to Computer Security Log Management"
+    publisher: National Institute of Standards and Technology
+    url: https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-92.pdf
+    format: pdf
+    source_type: nist
+    license: U.S. Government work (not subject to copyright in the United States).
+
+  - id: cisa-ir-playbooks
+    title: Federal Government Cybersecurity Incident and Vulnerability Response Playbooks
+    publisher: Cybersecurity and Infrastructure Security Agency (CISA)
+    url: https://www.cisa.gov/sites/default/files/publications/Federal_Government_Cybersecurity_Incident_and_Vulnerability_Response_Playbooks_508C.pdf
+    format: pdf
+    source_type: playbook
+    license: U.S. Government work (not subject to copyright in the United States).
+
+  # Project-authored documents (committed). Clearly labelled; not external publications.
+  - id: curated
+    title: Project-authored playbook notes and SYNTHETIC historical investigation examples
+    publisher: This project
+    path: knowledge_base/curated
+    format: markdown
+    source_type: curated
+    license: Same license as this repository.

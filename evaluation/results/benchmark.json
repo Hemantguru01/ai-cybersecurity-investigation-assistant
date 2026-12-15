@@ -1,0 +1,85 @@
+{
+  "knowledge_index_load_ms": 9880.3,
+  "ingest_demo_csv_ms": 400.2,
+  "ingest_demo_json_plus_pipeline_ms": 4256.0,
+  "pipeline_run": {
+    "run_id": "run_8699a874c08f4ca9",
+    "completed_at": "2026-12-15T07:17:54.567446+00:00",
+    "events": 4319,
+    "alerts": 16,
+    "ml_status": "scored",
+    "ml_model_version": "if-676374779dc7-9d1e1d",
+    "assessments": 1637,
+    "anomalous_windows": 62,
+    "low_priority_windows": 23,
+    "incidents": 12,
+    "incident_changes": {
+      "created": 12,
+      "updated": 0,
+      "superseded": 0,
+      "removed": 0
+    },
+    "timings": {
+      "detection_s": 0.923,
+      "ml_scoring_s": 3.155,
+      "correlation_s": 0.022,
+      "total_s": 4.144
+    }
+  },
+  "pipeline_rerun": {
+    "n": 5,
+    "median_ms": 3767.7,
+    "p95_ms": 3822.0,
+    "max_ms": 3822.0
+  },
+  "incidents": 12,
+  "GET /incidents": {
+    "n": 20,
+    "median_ms": 6.9,
+    "p95_ms": 10.7,
+    "max_ms": 10.7
+  },
+  "GET /incidents/{id}": {
+    "n": 20,
+    "median_ms": 15.5,
+    "p95_ms": 20.1,
+    "max_ms": 20.1
+  },
+  "GET /events?user=": {
+    "n": 20,
+    "median_ms": 7.8,
+    "p95_ms": 9.7,
+    "max_ms": 9.7
+  },
+  "GET /alerts": {
+    "n": 20,
+    "median_ms": 6.5,
+    "p95_ms": 8.8,
+    "max_ms": 8.8
+  },
+  "GET /knowledge/search": {
+    "n": 20,
+    "median_ms": 22.9,
+    "p95_ms": 32.3,
+    "max_ms": 32.3
+  },
+  "POST /incidents/{id}/investigate (offline analyst, includes RAG)": {
+    "n": 12,
+    "median_ms": 115.9,
+    "p95_ms": 211.1,
+    "max_ms": 211.1
+  },
+  "POST /incidents/{id}/report": {
+    "n": 12,
+    "median_ms": 29.8,
+    "p95_ms": 36.8,
+    "max_ms": 36.8
+  },
+  "environment": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+    "logical_cpus": 18,
+    "note": "In-process TestClient; single run on a developer laptop; numbers vary by machine."
+  }
+}

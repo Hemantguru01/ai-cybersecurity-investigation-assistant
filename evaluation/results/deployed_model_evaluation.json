@@ -1,0 +1,189 @@
+{
+  "synthetic": true,
+  "model_version": "if-676374779dc7-9d1e1d",
+  "threshold": 0.6255322708027705,
+  "bundled_test": {
+    "all_flagged": {
+      "precision": 0.4815,
+      "recall": 0.9286,
+      "f1": 0.6341,
+      "false_positive_rate": 0.01832,
+      "confusion_matrix": {
+        "tn": 750,
+        "fp": 14,
+        "fn": 1,
+        "tp": 13
+      },
+      "support_positive": 14,
+      "support_negative": 764,
+      "accuracy": 0.9807,
+      "balanced_accuracy": 0.9551,
+      "roc_auc": 0.9942,
+      "average_precision": 0.7828,
+      "recall_ci95_wilson": [
+        0.685,
+        0.987
+      ],
+      "precision_ci95_wilson": [
+        0.307,
+        0.66
+      ]
+    },
+    "normal_priority": {
+      "precision": 0.7647,
+      "recall": 0.9286,
+      "f1": 0.8387,
+      "false_positive_rate": 0.00524,
+      "confusion_matrix": {
+        "tn": 760,
+        "fp": 4,
+        "fn": 1,
+        "tp": 13
+      },
+      "support_positive": 14,
+      "support_negative": 764,
+      "accuracy": 0.9936,
+      "balanced_accuracy": 0.9617,
+      "roc_auc": 0.9942,
+      "average_precision": 0.7828,
+      "recall_ci95_wilson": [
+        0.685,
+        0.987
+      ],
+      "precision_ci95_wilson": [
+        0.527,
+        0.904
+      ]
+    },
+    "always_benign_accuracy": 0.982,
+    "rule_failure_and_new_address": {
+      "precision": 0.9231,
+      "recall": 0.8571,
+      "f1": 0.8889,
+      "false_positive_rate": 0.00131,
+      "confusion_matrix": {
+        "tn": 763,
+        "fp": 1,
+        "fn": 2,
+        "tp": 12
+      },
+      "support_positive": 14,
+      "support_negative": 764
+    },
+    "roc_auc_of_new_address_feature_alone": 0.9582
+  },
+  "malicious_share": {
+    "train": 0.0215,
+    "validation": 0.0382,
+    "test": 0.018
+  },
+  "leakage_checks": {
+    "events_shared_between_splits": 0,
+    "attacks_crossing_a_split": 0,
+    "use_of_future_events": {
+      "train_end": {
+        "windows": 2516,
+        "changed_by_later_events": 0
+      },
+      "val_end": {
+        "windows": 3381,
+        "changed_by_later_events": 0
+      }
+    },
+    "features_identical_without_labels": true,
+    "test_windows_identical_to_a_training_window": 2,
+    "of_which_malicious": 0
+  },
+  "fresh_seeds": {
+    "seeds": [
+      2001,
+      2002,
+      2003,
+      2004,
+      2005,
+      2006,
+      2007,
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020
+    ],
+    "all_flagged": {
+      "tp": 349,
+      "fp": 334,
+      "fn": 31,
+      "tn": 15063,
+      "precision": 0.511,
+      "recall": 0.9184,
+      "f1": 0.6566,
+      "false_positive_rate": 0.02169
+    },
+    "normal_priority": {
+      "tp": 349,
+      "fp": 67,
+      "fn": 31,
+      "tn": 15330,
+      "precision": 0.8389,
+      "recall": 0.9184,
+      "f1": 0.8769,
+      "false_positive_rate": 0.00435
+    },
+    "rule_failure_and_new_address": {
+      "tp": 340,
+      "fp": 20,
+      "fn": 40,
+      "tn": 15377,
+      "precision": 0.9444,
+      "recall": 0.8947,
+      "f1": 0.9189,
+      "false_positive_rate": 0.0013
+    },
+    "normal_priority_ci95_seed_bootstrap": {
+      "precision": [
+        0.803,
+        0.871
+      ],
+      "recall": [
+        0.909,
+        0.928
+      ],
+      "f1": [
+        0.858,
+        0.894
+      ]
+    },
+    "roc_auc_mean": 0.9915,
+    "average_precision_mean": 0.734,
+    "all_flagged_by_attack": {
+      "off_hours_new_ip_login": {
+        "flagged": 18,
+        "windows": 40
+      },
+      "distributed_credential_attack": {
+        "flagged": 20,
+        "windows": 20
+      },
+      "low_and_slow_bruteforce": {
+        "flagged": 200,
+        "windows": 200
+      },
+      "brute_force_success": {
+        "flagged": 20,
+        "windows": 20
+      },
+      "password_spray": {
+        "flagged": 91,
+        "windows": 100
+      }
+    }
+  }
+}

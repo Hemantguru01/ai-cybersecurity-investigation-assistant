@@ -1,0 +1,317 @@
+{
+  "dataset": {
+    "file": "data/synthetic/synthetic_auth_full.csv",
+    "sha256": "a99e1d92df3a5c3e03efe1638650019566600f8a149d0b14eda0d04ad54d793c",
+    "synthetic": true,
+    "events": 9078,
+    "windows": 4159,
+    "positive_windows": 101
+  },
+  "split": {
+    "train_end": "2026-10-17T21:00:00+00:00",
+    "val_end": "2026-10-23T12:00:00+00:00",
+    "data_start": "2026-10-01T00:00:00+00:00",
+    "data_end": "2026-10-29T03:00:00+00:00",
+    "train": {
+      "windows": 2516,
+      "positives": 54
+    },
+    "validation": {
+      "windows": 865,
+      "positives": 33
+    },
+    "test": {
+      "windows": 778,
+      "positives": 14
+    }
+  },
+  "unit_of_analysis": "account x clock-hour window of authentication events",
+  "features": [
+    "n_events",
+    "n_failures",
+    "failure_ratio",
+    "n_distinct_src_ips",
+    "n_unfamiliar_src_ips",
+    "n_distinct_hosts",
+    "max_failure_streak",
+    "log_min_interarrival_s",
+    "hour_sin",
+    "hour_cos",
+    "is_weekend",
+    "hour_familiarity",
+    "volume_vs_history",
+    "log_history_windows"
+  ],
+  "isolation_forest": {
+    "model_version": "if-676374779dc7-9d1e1d",
+    "params": {
+      "n_estimators": 300,
+      "max_samples": "auto",
+      "contamination": "auto",
+      "random_state": 42
+    },
+    "threshold": 0.625532,
+    "threshold_selection": "max F1 on validation split",
+    "validation_f1_at_threshold": 0.7273,
+    "test": {
+      "precision": 0.4815,
+      "recall": 0.9286,
+      "f1": 0.6341,
+      "false_positive_rate": 0.01832,
+      "confusion_matrix": {
+        "tn": 750,
+        "fp": 14,
+        "fn": 1,
+        "tp": 13
+      },
+      "support_positive": 14,
+      "support_negative": 764
+    },
+    "test_roc_auc": 0.9942,
+    "test_average_precision": 0.7828,
+    "test_at_train_p99_threshold": {
+      "threshold": 0.683172,
+      "precision": 0.8571,
+      "recall": 0.4286,
+      "f1": 0.5714,
+      "false_positive_rate": 0.00131,
+      "confusion_matrix": {
+        "tn": 763,
+        "fp": 1,
+        "fn": 8,
+        "tp": 6
+      },
+      "support_positive": 14,
+      "support_negative": 764
+    },
+    "test_without_history_gate": {
+      "precision": 0.4815,
+      "recall": 0.9286,
+      "f1": 0.6341,
+      "false_positive_rate": 0.01832,
+      "confusion_matrix": {
+        "tn": 750,
+        "fp": 14,
+        "fn": 1,
+        "tp": 13
+      },
+      "support_positive": 14,
+      "support_negative": 764
+    },
+    "history_gate": "windows of accounts with < 5 earlier active hours are never flagged (cold start)",
+    "test_per_scenario_detection": {
+      "benign_forgotten_password (negative)": {
+        "windows": 1,
+        "flagged": 1,
+        "rate": 1.0
+      },
+      "brute_force_success": {
+        "windows": 1,
+        "flagged": 1,
+        "rate": 1.0
+      },
+      "distributed_credential_attack": {
+        "windows": 1,
+        "flagged": 1,
+        "rate": 1.0
+      },
+      "low_and_slow_bruteforce": {
+        "windows": 10,
+        "flagged": 10,
+        "rate": 1.0
+      },
+      "off_hours_new_ip_login": {
+        "windows": 2,
+        "flagged": 1,
+        "rate": 0.5
+      }
+    },
+    "test_normal_priority_only": {
+      "definition": "flagged windows that are not marked low priority; low-priority windows count as not flagged",
+      "rule": {
+        "enabled": true,
+        "max_failures": 2
+      },
+      "precision": 0.7647,
+      "recall": 0.9286,
+      "f1": 0.8387,
+      "false_positive_rate": 0.00524,
+      "confusion_matrix": {
+        "tn": 760,
+        "fp": 4,
+        "fn": 1,
+        "tp": 13
+      },
+      "support_positive": 14,
+      "support_negative": 764
+    }
+  },
+  "supervised_comparison": {
+    "logistic_regression": {
+      "threshold": 0.5,
+      "test": {
+        "precision": 0.8667,
+        "recall": 0.9286,
+        "f1": 0.8966,
+        "false_positive_rate": 0.00262,
+        "confusion_matrix": {
+          "tn": 762,
+          "fp": 2,
+          "fn": 1,
+          "tp": 13
+        },
+        "support_positive": 14,
+        "support_negative": 764
+      },
+      "test_roc_auc": 0.9996,
+      "test_average_precision": 0.9815,
+      "test_per_scenario_detection": {
+        "benign_forgotten_password (negative)": {
+          "windows": 1,
+          "flagged": 0,
+          "rate": 0.0
+        },
+        "brute_force_success": {
+          "windows": 1,
+          "flagged": 1,
+          "rate": 1.0
+        },
+        "distributed_credential_attack": {
+          "windows": 1,
+          "flagged": 1,
+          "rate": 1.0
+        },
+        "low_and_slow_bruteforce": {
+          "windows": 10,
+          "flagged": 9,
+          "rate": 0.9
+        },
+        "off_hours_new_ip_login": {
+          "windows": 2,
+          "flagged": 2,
+          "rate": 1.0
+        }
+      }
+    },
+    "random_forest": {
+      "threshold": 0.5,
+      "test": {
+        "precision": 1.0,
+        "recall": 0.7143,
+        "f1": 0.8333,
+        "false_positive_rate": 0.0,
+        "confusion_matrix": {
+          "tn": 764,
+          "fp": 0,
+          "fn": 4,
+          "tp": 10
+        },
+        "support_positive": 14,
+        "support_negative": 764
+      },
+      "test_roc_auc": 0.9996,
+      "test_average_precision": 0.9787,
+      "test_per_scenario_detection": {
+        "benign_forgotten_password (negative)": {
+          "windows": 1,
+          "flagged": 0,
+          "rate": 0.0
+        },
+        "brute_force_success": {
+          "windows": 1,
+          "flagged": 0,
+          "rate": 0.0
+        },
+        "distributed_credential_attack": {
+          "windows": 1,
+          "flagged": 1,
+          "rate": 1.0
+        },
+        "low_and_slow_bruteforce": {
+          "windows": 10,
+          "flagged": 9,
+          "rate": 0.9
+        },
+        "off_hours_new_ip_login": {
+          "windows": 2,
+          "flagged": 0,
+          "rate": 0.0
+        }
+      }
+    }
+  },
+  "rule_baseline": {
+    "definition": "window flagged if any event is evidence in an AUTH-* alert",
+    "test": {
+      "precision": 0.75,
+      "recall": 0.2143,
+      "f1": 0.3333,
+      "false_positive_rate": 0.00131,
+      "confusion_matrix": {
+        "tn": 763,
+        "fp": 1,
+        "fn": 11,
+        "tp": 3
+      },
+      "support_positive": 14,
+      "support_negative": 764
+    },
+    "test_per_scenario_detection": {
+      "benign_forgotten_password (negative)": {
+        "windows": 1,
+        "flagged": 1,
+        "rate": 1.0
+      },
+      "brute_force_success": {
+        "windows": 1,
+        "flagged": 1,
+        "rate": 1.0
+      },
+      "distributed_credential_attack": {
+        "windows": 1,
+        "flagged": 1,
+        "rate": 1.0
+      },
+      "low_and_slow_bruteforce": {
+        "windows": 10,
+        "flagged": 0,
+        "rate": 0.0
+      },
+      "off_hours_new_ip_login": {
+        "windows": 2,
+        "flagged": 1,
+        "rate": 0.5
+      }
+    }
+  },
+  "rules_or_isolation_forest": {
+    "test": {
+      "precision": 0.4815,
+      "recall": 0.9286,
+      "f1": 0.6341,
+      "false_positive_rate": 0.01832,
+      "confusion_matrix": {
+        "tn": 750,
+        "fp": 14,
+        "fn": 1,
+        "tp": 13
+      },
+      "support_positive": 14,
+      "support_negative": 764
+    }
+  },
+  "saved_model_dir": "models/isolation_forest",
+  "limitations": [
+    "All data is synthetic; metrics describe performance on the generator's scenarios only and say nothing about real-world attacks.",
+    "Supervised models learn the generator's patterns and are expected to look optimistic.",
+    "Windows are labelled malicious if any contained event is labelled malicious.",
+    "The test split covers only the last ~20% of the time range and contains few positive windows, so metrics have high variance."
+  ],
+  "runtime_seconds": 13.29,
+  "generated_at": "2026-12-15T07:15:52Z",
+  "environment": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.10",
+    "processor": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel"
+  }
+}

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 860" font-family="Segoe UI, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">AI Cybersecurity Investigation Assistant architecture</title>
+  <desc id="d">Logs are ingested into SQLite, scored by rules and an Isolation Forest, correlated into incidents, investigated with retrieved knowledge, validated against stored evidence, and reported to a human analyst.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475467"/></marker>
+    <style>
+      .lane{fill:#f8fafc;stroke:#cbd5e1}
+      .lt{font-size:13px;font-weight:600;fill:#475467;letter-spacing:.4px}
+      .b{fill:#fff;stroke:#475467;stroke-width:1.3}
+      .store{fill:#eef4ff;stroke:#3538cd;stroke-width:1.3}
+      .guard{fill:#ecfdf3;stroke:#067647;stroke-width:1.6}
+      .ext{fill:#fffaeb;stroke:#b54708;stroke-width:1.3;stroke-dasharray:5 3}
+      .h{font-size:15px;font-weight:600;fill:#101828;text-anchor:middle}
+      .s{font-size:12px;fill:#475467;text-anchor:middle}
+      .l{fill:none;stroke:#475467;stroke-width:1.5;marker-end:url(#a)}
+      .n{font-size:12px;fill:#344054}
+    </style>
+  </defs>
+  <rect width="1200" height="860" fill="#fff"/>
+
+  <rect class="lane" x="20" y="20" width="1160" height="130" rx="8"/>
+  <text class="lt" x="36" y="42">INTERFACE (local only, 127.0.0.1)</text>
+  <rect class="b" x="60" y="60" width="200" height="70" rx="6"/><text class="h" x="160" y="90">SOC analyst</text><text class="s" x="160" y="111">uploads, reviews, decides</text>
+  <rect class="b" x="400" y="60" width="260" height="70" rx="6"/><text class="h" x="530" y="90">Streamlit dashboard</text><text class="s" x="530" y="111">app/dashboard</text>
+  <rect class="b" x="800" y="60" width="300" height="70" rx="6"/><text class="h" x="950" y="90">FastAPI backend</text><text class="s" x="950" y="111">app/api, optional X-API-Key</text>
+  <path class="l" d="M260 95H398"/><path class="l" d="M660 95H798"/><text class="n" x="705" y="87">HTTP</text>
+
+  <rect class="lane" x="20" y="170" width="1160" height="270" rx="8"/>
+  <text class="lt" x="200" y="192">DETECTION PIPELINE (deterministic, no LLM)</text>
+  <rect class="guard" x="60" y="215" width="220" height="84" rx="6"/><text class="h" x="170" y="242">Ingestion</text><text class="s" x="170" y="262">validate, normalise, dedupe</text><text class="s" x="170" y="280">CSV / JSON / JSONL</text>
+  <rect class="b" x="400" y="205" width="240" height="70" rx="6"/><text class="h" x="520" y="234">Rule engine</text><text class="s" x="520" y="255">detection_rules.yaml, alerts</text>
+  <rect class="b" x="400" y="300" width="240" height="70" rx="6"/><text class="h" x="520" y="329">Isolation Forest</text><text class="s" x="520" y="350">account x hour anomaly scores</text>
+  <rect class="b" x="760" y="250" width="220" height="74" rx="6"/><text class="h" x="870" y="280">Correlation</text><text class="s" x="870" y="301">shared entity and time</text>
+  <path class="l" d="M280 245H398"/><path class="l" d="M280 270C340 270 340 335 398 335"/>
+  <path class="l" d="M640 240C700 240 700 275 758 275"/><path class="l" d="M640 335C700 335 700 300 758 300"/>
+  <path class="l" d="M950 130V160H170V213"/><text class="n" x="560" y="165" style="paint-order:stroke;stroke:#fff;stroke-width:6px">uploaded logs</text>
+
+  <rect class="store" x="60" y="390" width="1080" height="36" rx="6"/>
+  <text class="h" x="600" y="413">SQLite: events with source references, alerts, scores, incidents, investigations, reviews, reports</text>
+  <path class="l" d="M170 299V388"/><path class="l" d="M870 324V388"/><path class="l" d="M520 370V388"/>
+
+  <rect class="lane" x="20" y="460" width="1160" height="250" rx="8"/>
+  <text class="lt" x="390" y="482">INVESTIGATION (per incident, on request)</text>
+  <rect class="guard" x="60" y="510" width="230" height="84" rx="6"/><text class="h" x="175" y="537">Context builder</text><text class="s" x="175" y="557">evidence, ATT&amp;CK candidates,</text><text class="s" x="175" y="575">injection filter</text>
+  <rect class="b" x="390" y="495" width="220" height="62" rx="6"/><text class="h" x="500" y="521">Offline analyst</text><text class="s" x="500" y="541">default, and fallback</text>
+  <rect class="ext" x="390" y="575" width="220" height="62" rx="6"/><text class="h" x="500" y="601">Claude (optional)</text><text class="s" x="500" y="621">external API, no tools</text>
+  <rect class="guard" x="710" y="510" width="210" height="84" rx="6"/><text class="h" x="815" y="537">Evidence validator</text><text class="s" x="815" y="557">drops unsupported IDs,</text><text class="s" x="815" y="575">IPs, claims and commands</text>
+  <rect class="b" x="990" y="510" width="160" height="84" rx="6"/><text class="h" x="1070" y="537">Report</text><text class="s" x="1070" y="557">JSON / MD / HTML</text><text class="s" x="1070" y="575">human review required</text>
+  <path class="l" d="M175 426V508"/><path class="l" d="M290 540C340 540 340 526 388 526"/><path class="l" d="M290 565C340 565 340 606 388 606"/>
+  <path class="l" d="M610 526C660 526 660 540 708 540"/><path class="l" d="M610 606C660 606 660 565 708 565"/><path class="l" d="M920 552H988"/>
+  <path class="l" d="M1070 510V428"/>
+  <text class="n" x="390" y="664">Failure, refusal or invalid output from Claude falls back to the offline analyst; the reason is stored.</text>
+
+  <rect class="lane" x="20" y="730" width="1160" height="110" rx="8"/>
+  <text class="lt" x="370" y="752">KNOWLEDGE (built offline)</text>
+  <rect class="ext" x="700" y="765" width="430" height="60" rx="6"/><text class="h" x="915" y="790">MITRE ATT&amp;CK v20.1, NIST SPs, curated notes</text><text class="s" x="915" y="810">downloaded by fetch_knowledge.py (notes are in the repo)</text>
+  <rect class="b" x="370" y="765" width="240" height="60" rx="6"/><text class="h" x="490" y="790">Chunk and embed</text><text class="s" x="490" y="810">all-MiniLM-L6-v2</text>
+  <rect class="store" x="70" y="765" width="210" height="60" rx="6"/><text class="h" x="175" y="790">FAISS index</text><text class="s" x="175" y="810">chunks with citations</text>
+  <path class="l" d="M700 795H612"/><path class="l" d="M370 795H282"/><path class="l" d="M175 765V596"/>
+</svg>
