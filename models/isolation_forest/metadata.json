@@ -1,0 +1,83 @@
+{
+  "model_name": "isolation_forest",
+  "model_version": "if-676374779dc7-9d1e1d",
+  "params": {
+    "n_estimators": 300,
+    "max_samples": "auto",
+    "contamination": "auto",
+    "random_state": 42
+  },
+  "features": [
+    "n_events",
+    "n_failures",
+    "failure_ratio",
+    "n_distinct_src_ips",
+    "n_unfamiliar_src_ips",
+    "n_distinct_hosts",
+    "max_failure_streak",
+    "log_min_interarrival_s",
+    "hour_sin",
+    "hour_cos",
+    "is_weekend",
+    "hour_familiarity",
+    "volume_vs_history",
+    "log_history_windows"
+  ],
+  "train_rows": 2516,
+  "train_data_hash": "676374779dc7",
+  "train_feature_mean": [
+    2.1701112877583464,
+    0.1136724960254372,
+    0.035454204204204205,
+    1.053656597774245,
+    0.06677265500794913,
+    1.0,
+    0.11287758346581876,
+    7.425635281068475,
+    -0.07765702139121966,
+    -0.35225262232491816,
+    0.12162162162162163,
+    0.22569520513332428,
+    1.1738871224165341,
+    3.5356072999808714
+  ],
+  "train_feature_std": [
+    1.558248013493937,
+    0.8748130997612015,
+    0.1594941584530251,
+    0.2612769480860174,
+    0.2880656072862882,
+    0.0,
+    0.8699045975631862,
+    1.1558474470438296,
+    0.6650922659882673,
+    0.6538652420923244,
+    0.3268482870931845,
+    0.13433768755164732,
+    0.9036220627779212,
+    1.3677389913244462
+  ],
+  "train_score_quantiles": {
+    "0.5": 0.4219137036564631,
+    "0.9": 0.5326404024340486,
+    "0.95": 0.6140293941499678,
+    "0.99": 0.6831719198250514,
+    "0.995": 0.6970969549358625,
+    "0.999": 0.7667865786260584
+  },
+  "threshold": 0.6255322708027705,
+  "min_history_windows": 5,
+  "sklearn_version": "1.8.0",
+  "trained_at": "2026-12-15T07:15:48.913065+00:00",
+  "limitations": "Anomaly scores measure how unusual an account-hour window is relative to the training data; they are NOT probabilities of attack and do not establish malicious intent. The model was trained on SYNTHETIC data, so scores on real logs are uncalibrated. Rare-but-legitimate behaviour (travel, shift changes, new staff, batch jobs) will also score high. Feature deviations shown are a heuristic z-score comparison against training data, not an exact model attribution.",
+  "training_dataset": "synthetic_auth_full.csv",
+  "training_dataset_sha256": "a99e1d92df3a5c3e03efe1638650019566600f8a149d0b14eda0d04ad54d793c",
+  "split": {
+    "train_end": "2026-10-17T21:00:00+00:00",
+    "val_end": "2026-10-23T12:00:00+00:00",
+    "data_start": "2026-10-01T00:00:00+00:00",
+    "data_end": "2026-10-29T03:00:00+00:00"
+  },
+  "synthetic_training_data": true,
+  "threshold_selection": "max F1 on validation split"
+}

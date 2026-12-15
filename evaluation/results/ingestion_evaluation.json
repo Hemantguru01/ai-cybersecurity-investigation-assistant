@@ -1,0 +1,103 @@
+{
+  "correctness": {
+    "total_records": {
+      "actual": 3601,
+      "expected": 3601,
+      "pass": true
+    },
+    "rejected": {
+      "actual": 4,
+      "expected": 4,
+      "pass": true
+    },
+    "rejection_reasons": {
+      "actual": {
+        "unparseable_timestamp": 1,
+        "missing_user": 1,
+        "missing_timestamp": 1,
+        "column_count_mismatch": 1
+      },
+      "expected": {
+        "unparseable_timestamp": 1,
+        "missing_user": 1,
+        "missing_timestamp": 1,
+        "column_count_mismatch": 1
+      },
+      "pass": true
+    },
+    "duplicates_in_file": {
+      "actual": 2,
+      "expected": 2,
+      "pass": true
+    },
+    "accepted": {
+      "actual": 3595,
+      "expected": 3595,
+      "pass": true
+    },
+    "invalid_src_ip_flags": {
+      "actual": 1,
+      "expected": 1,
+      "pass": true
+    },
+    "reupload_accepted": {
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    "reupload_duplicates_existing": {
+      "actual": 3595,
+      "expected": 3595,
+      "pass": true
+    }
+  },
+  "throughput": [
+    {
+      "file": "data/samples/demo_auth_logs.csv",
+      "bytes": 317520,
+      "records": 3601,
+      "accepted": 3595,
+      "rejected": 4,
+      "seconds": 0.329,
+      "records_per_second": 10960
+    },
+    {
+      "file": "data/samples/demo_network_system_events.json",
+      "bytes": 227156,
+      "records": 724,
+      "accepted": 724,
+      "rejected": 0,
+      "seconds": 0.1,
+      "records_per_second": 7237
+    },
+    {
+      "file": "data/samples/windows_security_sample.json",
+      "bytes": 1614,
+      "records": 9,
+      "accepted": 9,
+      "rejected": 0,
+      "seconds": 0.022,
+      "records_per_second": 401
+    },
+    {
+      "file": "data/synthetic/synthetic_auth_full.csv",
+      "bytes": 799175,
+      "records": 9078,
+      "accepted": 9078,
+      "rejected": 0,
+      "seconds": 0.737,
+      "records_per_second": 12319
+    },
+    {
+      "file": "data/synthetic/synthetic_network_system.jsonl",
+      "bytes": 465896,
+      "records": 1982,
+      "accepted": 1982,
+      "rejected": 0,
+      "seconds": 0.248,
+      "records_per_second": 7998
+    }
+  ],
+  "correctness_all_pass": true,
+  "note": "All files are SYNTHETIC. Throughput includes parsing, normalisation, validation and SQLite insert."
+}

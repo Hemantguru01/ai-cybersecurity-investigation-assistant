@@ -1,0 +1,121 @@
+{
+  "author_queries": {
+    "queries": 26,
+    "precision@1": 0.7692,
+    "precision@3": 0.3846,
+    "precision@5": 0.2846,
+    "precision@10": 0.1538,
+    "recall@1": 0.5641,
+    "recall@3": 0.75,
+    "recall@5": 0.9295,
+    "recall@10": 0.9679,
+    "hit@1": 0.7692,
+    "hit@3": 0.8462,
+    "hit@5": 1.0,
+    "hit@10": 1.0,
+    "mrr@10": 0.8423,
+    "hit@5_ci95_bootstrap": [
+      1.0,
+      1.0
+    ],
+    "max_possible_precision@5": 0.3231,
+    "top_score_min_median": [
+      0.48,
+      0.611
+    ]
+  },
+  "independent_500": {
+    "queries": 500,
+    "precision@1": 0.302,
+    "precision@3": 0.1673,
+    "precision@5": 0.118,
+    "precision@10": 0.0704,
+    "recall@1": 0.302,
+    "recall@3": 0.502,
+    "recall@5": 0.59,
+    "recall@10": 0.704,
+    "hit@1": 0.302,
+    "hit@3": 0.502,
+    "hit@5": 0.59,
+    "hit@10": 0.704,
+    "mrr@10": 0.4241,
+    "hit@5_ci95_bootstrap": [
+      0.548,
+      0.632
+    ],
+    "max_possible_precision@5": 0.2,
+    "top_score_min_median": [
+      0.264,
+      0.508
+    ]
+  },
+  "independent_second_sample": {
+    "queries": 1000,
+    "precision@1": 0.296,
+    "precision@3": 0.1577,
+    "precision@5": 0.1126,
+    "precision@10": 0.0667,
+    "recall@1": 0.296,
+    "recall@3": 0.473,
+    "recall@5": 0.563,
+    "recall@10": 0.667,
+    "hit@1": 0.296,
+    "hit@3": 0.473,
+    "hit@5": 0.563,
+    "hit@10": 0.667,
+    "mrr@10": 0.4085,
+    "hit@5_ci95_bootstrap": [
+      0.531,
+      0.592
+    ],
+    "max_possible_precision@5": 0.2,
+    "top_score_min_median": [
+      0.258,
+      0.505
+    ]
+  },
+  "no_answer_available": {
+    "off_topic": {
+      "queries": 20,
+      "returned_5_passages": 20,
+      "top_scores": [
+        0.324,
+        0.167,
+        0.216,
+        0.132,
+        0.17,
+        0.191,
+        0.166,
+        0.096,
+        0.104,
+        0.187,
+        0.148,
+        0.162,
+        0.173,
+        0.198,
+        0.115,
+        0.205,
+        0.144,
+        0.169,
+        0.144,
+        0.271
+      ]
+    },
+    "unanswerable_security_question": {
+      "queries": 6,
+      "returned_5_passages": 6,
+      "top_scores": [
+        0.361,
+        0.287,
+        0.519,
+        0.639,
+        0.357,
+        0.306
+      ]
+    }
+  },
+  "latency_ms_300_queries_k5": {
+    "median": 28.5,
+    "p95": 62.08
+  }
+}

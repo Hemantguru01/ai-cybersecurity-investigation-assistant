@@ -1,0 +1,42 @@
+# Field aliases used by the ingestion normalizer. Matching is case-insensitive
+# and ignores "-", "_", "." and spaces. The first alias present in a record wins.
+# Only the schemas documented in docs/SCHEMA.md are supported; vendor formats
+# not listed here are NOT claimed to be supported.
+aliases:
+  timestamp: [timestamp, "@timestamp", time, event_time, eventtime, datetime, date_time, timecreated, ts, time_generated, logged_at]
+  user: [user, username, user_name, account, account_name, targetusername, target_user, userid, user_id, login, principal]
+  src_ip: [src_ip, source_ip, sourceip, srcip, ip, ip_address, ipaddress, client_ip, clientip, remote_ip, src, source_address]
+  dst_ip: [dst_ip, dest_ip, destination_ip, destinationip, dstip, dst, server_ip, destination_address]
+  src_port: [src_port, source_port, sport, srcport]
+  dst_port: [dst_port, dest_port, destination_port, dport, dstport, port]
+  host: [host, hostname, computer, computer_name, workstation, device, server, machine]
+  protocol: [protocol, proto, transport]
+  event_type: [event_type, eventtype, type, action, activity, event, event_name, operation]
+  outcome: [outcome, status, result, success, auth_result, login_result]
+  event_id_code: [event_id, eventid, event_code, windows_event_id]
+  auth_method: [auth_method, logon_type, logontype, authentication_method, auth_type]
+  message: [message, msg, description, details]
+  category: [event_category, category, log_type, source_type]
+  label: [label, ground_truth, is_malicious, attack_label]
+
+# Outcome normalization (lower-cased values)
+outcome_values:
+  success: [success, succeeded, successful, ok, true, "1", pass, passed, allowed, accept, accepted, "4624"]
+  failure: [failure, failed, fail, false, "0", denied, rejected, invalid, error, "4625", "4771", "4776_fail"]
+
+# Windows Security event codes that determine event type / outcome
+windows_event_codes:
+  "4624": {event_type: login, outcome: success, category: authentication}
+  "4625": {event_type: login, outcome: failure, category: authentication}
+  "4634": {event_type: logout, outcome: success, category: authentication}
+  "4647": {event_type: logout, outcome: success, category: authentication}
+  "4720": {event_type: user_account_created, outcome: success, category: system}
+  "4728": {event_type: user_added_to_privileged_group, outcome: success, category: system}
+  "4732": {event_type: user_added_to_privileged_group, outcome: success, category: system}
+  "1102": {event_type: audit_log_cleared, outcome: success, category: system}
+
+# Normalization of free-text event types
+event_type_values:
+  login: [login, logon, signin, sign_in, sign-in, authentication, auth, user_login, ssh_login, logon_attempt, login_attempt]
+  logout: [logout, logoff, signout, sign_out]
+  connection: [connection, connect, conn, flow, network_connection, tcp_connection]

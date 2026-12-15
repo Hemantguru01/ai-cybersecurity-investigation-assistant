@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.part
+*.sqlite3*
+*.log
+.coverage
+htmlcov/
+.env
+.streamlit/secrets.toml
+# runtime data and rebuildable artifacts
+data/runtime/
+data/index/
+knowledge_base/raw/
+models/**/*.joblib
+# project briefs, kept locally and not published
+docs/MASTER_INSTRUCTIONS.md
+docs/ORIGINAL_SPECIFICATION.txt

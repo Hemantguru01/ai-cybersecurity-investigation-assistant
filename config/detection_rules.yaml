@@ -1,0 +1,95 @@
+# Explainable rule configuration. Every threshold here is used verbatim by
+# app/detection/rules.py and recorded inside each alert (rule_config field).
+# A single rule firing is a SIGNAL for review, never proof of compromise.
+rules:
+  AUTH-001:
+    name: Repeated authentication failures for one account
+    enabled: true
+    severity: medium
+    high_severity_threshold: 20     # failures inside one window that raise severity to high
+    threshold: 5                    # failures for the same account ...
+    window_minutes: 10              # ... inside this sliding window
+    rationale: >-
+      Many failed logins for a single account in a short period can indicate password
+      guessing (brute force). Users mistyping or forgetting passwords produce the same
+      pattern, so the alert requires analyst review.
+
+  AUTH-002:
+    name: One source IP failing against many accounts (possible password spraying)
+    enabled: true
+    severity: high
+    distinct_users_threshold: 8     # distinct accounts with failures from one source IP ...
+    window_minutes: 15              # ... inside this sliding window
+    rationale: >-
+      A single source attempting a few passwords across many accounts is a common
+      password-spraying pattern. Shared NAT/proxy addresses can cause benign matches.
+
+  AUTH-003:
+    name: Multiple source IPs for one account
+    enabled: true
+    severity: medium
+    distinct_ips_threshold: 4       # distinct source IPs for one account ...
+    window_minutes: 60              # ... inside this sliding window (any auth outcome)
+    rationale: >-
+      Authentication attempts for one account from several source addresses in a short
+      time can indicate distributed credential attacks or credential sharing. VPN
+      reconnects and mobile networks are common benign explanations.
+
+  AUTH-004:
+    name: Successful login at an unusual hour for this account
+    enabled: true
+    severity: low
+    new_ip_severity: medium         # severity when the source IP was also never seen for the account
+    min_baseline_logins: 15         # baseline must contain at least this many prior successful logins
+    baseline_days: 30               # baseline = successful logins in the preceding N days (no look-ahead)
+    tolerance_hours: 1              # hour is unusual if > tolerance from every baseline login hour
+    rationale: >-
+      A successful login far outside the account's own historical login hours may indicate
+      use of stolen credentials. Only fires when a per-account baseline exists; shift
+      changes and travel are benign explanations.
+
+  AUTH-005:
+    name: Successful login after repeated failures
+    enabled: true
+    severity: high
+    familiar_ip_severity: medium    # used when the successful source IP was seen in earlier successful logins
+    min_failures: 5                 # failures for the account ...
+    lookback_minutes: 30            # ... in this period before a successful login
+    rationale: >-
+      A success following many failures can mean a guessing attack eventually succeeded.
+      It is also what a user who finally remembers their password looks like.
+
+  AUTH-006:
+    name: Unusual authentication volume for an account
+    enabled: true
+    severity: medium
+    window_minutes: 60              # fixed hourly bins
+    min_events: 30                  # bin must contain at least this many auth events ...
+    k_std: 3.0                      # ... and exceed baseline mean + k * std of the account's prior bins
+    min_baseline_windows: 5         # rule is silent when fewer prior active bins exist
+    baseline_days: 30
+    rationale: >-
+      A sudden spike in authentication volume relative to the account's own history can
+      indicate automated activity. Batch jobs and service accounts may cause spikes.
+
+  NET-001:
+    name: One source contacting many ports on one destination (possible port scan)
+    enabled: true
+    severity: medium
+    distinct_ports_threshold: 25
+    window_minutes: 5
+    rationale: >-
+      Connections to many distinct ports on a host in a short time match network service
+      discovery. Vulnerability scanners run by IT and monitoring tools are benign causes.
+
+  SYS-001:
+    name: Sensitive account or audit-log change
+    enabled: true
+    event_types:
+      audit_log_cleared: high
+      user_added_to_privileged_group: medium
+      user_account_created: low
+    rationale: >-
+      Clearing audit logs, privileged group changes and new accounts are security-relevant
+      administrative actions. Most are legitimate approved changes and must be verified
+      against change records.

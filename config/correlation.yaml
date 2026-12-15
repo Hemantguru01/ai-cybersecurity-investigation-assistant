@@ -1,0 +1,44 @@
+# Incident correlation configuration (app/correlation/engine.py).
+# Two alerts are linked ONLY when they share an entity AND are close in time.
+# Time proximity alone never links alerts.
+links:
+  same_user_max_gap_minutes: 120          # alerts sharing the same account
+  same_src_ip_max_gap_minutes: 120        # alerts sharing the same source IP
+  same_user_and_src_ip_max_gap_minutes: 1440   # alerts sharing BOTH account and source IP (strong link)
+  same_host_max_gap_minutes: 60           # system alerts sharing the same host (and no other entity)
+
+# Entity values that never create links (e.g. shared NAT / proxy addresses, generic accounts)
+ignore_entities:
+  user: [system, unknown, "local service", "network service"]
+  src_ip: []
+
+anomaly:
+  # Anomalous windows that look like a mistyped password are marked LOW PRIORITY. They keep their score, stay
+  # visible and can still form ML-only incidents, but they do not raise the severity of another incident.
+  # Risk: an attacker working from an address the account already uses looks the same. See docs/ML.md.
+  low_priority_mistyped_password:
+    enabled: true
+    max_failures: 2                       # 1..N failures, then a success, all from familiar addresses
+  attach_window_minutes: 120              # anomalous ML window attaches to an incident of the same account within this margin
+  create_incidents_from_anomalies: true   # unattached anomalous windows become low-severity "ML-only" incidents
+  group_gap_minutes: 120                  # consecutive anomalous windows of one account within this gap form one incident
+  standalone_score_quantile: "0.995"      # ML-only incidents need a score >= this quantile of TRAINING scores
+                                          # (stricter than the attach threshold, because nothing corroborates them)
+
+follow_on:
+  # After AUTH-005 (success after failures) from a source IP NOT previously used successfully by the
+  # account, later authentication events of the SAME account from the SAME IP are treated as
+  # continuation of that activity for this many hours. Other alerts of that account within
+  # same_user_max_gap_minutes of such follow-on events are linked to the incident.
+  enabled: true
+  window_hours: 24
+
+severity:
+  # base = highest alert severity (ML-only incidents start at "low")
+  escalate_if_distinct_rules_at_least: 3  # +1 level when this many different rules fired in the incident
+  escalate_if_ml_corroborates: true       # +1 level when an anomalous ML window overlaps a rule-based incident
+  max_escalated_severity: high            # escalation never goes above this ...
+  critical_if:                            # ... except this explicit combination, which sets "critical"
+    all_of_rules: [AUTH-005]
+    any_of_rules: [SYS-001, AUTH-004]
+    require_sys_severity_at_least: medium

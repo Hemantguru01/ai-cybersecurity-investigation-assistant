@@ -1,0 +1,63 @@
+# Candidate MITRE ATT&CK mappings per detection rule (ATT&CK Enterprise v20.1 IDs,
+# verified against knowledge_base/attack_catalog.json). A mapping is only emitted
+# when the rule actually fired on stored evidence. All mappings are HYPOTHESES:
+# authentication/system logs alone cannot prove which technique an adversary used.
+# Optional "when" conditions refer to keys of the alert's "observed" dict.
+rules:
+  AUTH-001:
+    - technique: T1110.001
+      confidence: medium
+      reason: Many failed logins against one account in a short window match password guessing.
+    - technique: T1110
+      confidence: medium
+      reason: Repeated authentication failures are the core observable of brute force.
+  AUTH-002:
+    - technique: T1110.003
+      confidence: medium
+      reason: One source failing against many distinct accounts matches the password spraying pattern.
+  AUTH-003:
+    - technique: T1110.004
+      confidence: low
+      when: {failures_gt: 0}
+      reason: Failed attempts for one account from many source IPs can indicate credential stuffing or distributed guessing.
+    - technique: T1078
+      confidence: low
+      when: {failures_eq: 0}
+      reason: Successful use of one account from many IPs can indicate shared or stolen valid credentials.
+  AUTH-004:
+    - technique: T1078
+      confidence: low
+      reason: A successful login outside the account's normal hours can indicate use of valid credentials by someone else.
+  AUTH-005:
+    - technique: T1078
+      confidence: medium
+      when: {success_ip_familiar: false}
+      reason: A success from a previously unused source after repeated failures suggests valid credentials may have been obtained.
+    - technique: T1078
+      confidence: low
+      when: {success_ip_familiar: true}
+      reason: A success after failures from a familiar source is weak evidence of credential misuse (often a user recovering a password).
+    - technique: T1110
+      confidence: medium
+      reason: The success was preceded by repeated failed attempts consistent with brute force.
+  AUTH-006:
+    - technique: T1110
+      confidence: low
+      reason: An unusual spike in authentication volume can reflect automated guessing.
+  NET-001:
+    - technique: T1046
+      confidence: medium
+      reason: Connections to many ports on one host in minutes match network service discovery.
+  SYS-001:
+    - technique: T1070
+      confidence: medium
+      when: {event_type: audit_log_cleared}
+      reason: Clearing the security audit log removes indicators. The OS-specific sub-technique cannot be determined from the available fields.
+    - technique: T1098.007
+      confidence: medium
+      when: {event_type: user_added_to_privileged_group}
+      reason: Adding an account to a privileged group matches account manipulation via additional groups.
+    - technique: T1136
+      confidence: low
+      when: {event_type: user_account_created}
+      reason: Account creation can be used for persistence; most creations are legitimate onboarding.

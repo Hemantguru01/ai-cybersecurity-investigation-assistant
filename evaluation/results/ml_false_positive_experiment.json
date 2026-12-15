@@ -1,0 +1,437 @@
+{
+  "status": "offline experiment; the typo gate is deployed as a low-priority mark, not as suppression",
+  "synthetic": true,
+  "typo_recovery_definition": "1-2 failures, last login attempt succeeded, and every source IP had an earlier successful login for the account",
+  "extra_features": [
+    "n_failures_unfamiliar_ip",
+    "n_unresolved_failures"
+  ],
+  "dev_seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "holdout_seeds": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120
+  ],
+  "dev": {
+    "baseline": {
+      "standard": {
+        "precision": 0.4082,
+        "recall": 0.8063,
+        "f1": 0.542,
+        "fpr": 0.02399,
+        "tp": 129,
+        "fp": 187,
+        "fn": 31,
+        "tn": 7608,
+        "per_seed_precision_mean_std": [
+          0.444,
+          0.1706
+        ],
+        "per_seed_recall_mean_std": [
+          0.8626,
+          0.1529
+        ],
+        "fp_that_are_typo_recoveries": 148
+      },
+      "familiar_ip": {
+        "precision": 0.3929,
+        "recall": 0.7562,
+        "f1": 0.5171,
+        "fpr": 0.02399,
+        "tp": 121,
+        "fp": 187,
+        "fn": 39,
+        "tn": 7608,
+        "per_seed_precision_mean_std": [
+          0.4363,
+          0.1489
+        ],
+        "per_seed_recall_mean_std": [
+          0.8391,
+          0.2227
+        ]
+      }
+    },
+    "A_typo_gate_same_threshold": {
+      "standard": {
+        "precision": 0.7679,
+        "recall": 0.8063,
+        "f1": 0.7866,
+        "fpr": 0.005,
+        "tp": 129,
+        "fp": 39,
+        "fn": 31,
+        "tn": 7756,
+        "per_seed_precision_mean_std": [
+          0.7902,
+          0.1286
+        ],
+        "per_seed_recall_mean_std": [
+          0.8626,
+          0.1529
+        ],
+        "fp_that_are_typo_recoveries": 0
+      },
+      "familiar_ip": {
+        "precision": 0.7532,
+        "recall": 0.7438,
+        "f1": 0.7484,
+        "fpr": 0.005,
+        "tp": 119,
+        "fp": 39,
+        "fn": 41,
+        "tn": 7756,
+        "per_seed_precision_mean_std": [
+          0.7792,
+          0.1244
+        ],
+        "per_seed_recall_mean_std": [
+          0.8248,
+          0.2187
+        ]
+      }
+    },
+    "B_typo_gate_retuned_threshold": {
+      "standard": {
+        "precision": 0.7679,
+        "recall": 0.8063,
+        "f1": 0.7866,
+        "fpr": 0.005,
+        "tp": 129,
+        "fp": 39,
+        "fn": 31,
+        "tn": 7756,
+        "per_seed_precision_mean_std": [
+          0.7902,
+          0.1286
+        ],
+        "per_seed_recall_mean_std": [
+          0.8626,
+          0.1529
+        ],
+        "fp_that_are_typo_recoveries": 0
+      },
+      "familiar_ip": {
+        "precision": 0.7532,
+        "recall": 0.7438,
+        "f1": 0.7484,
+        "fpr": 0.005,
+        "tp": 119,
+        "fp": 39,
+        "fn": 41,
+        "tn": 7756,
+        "per_seed_precision_mean_std": [
+          0.7792,
+          0.1244
+        ],
+        "per_seed_recall_mean_std": [
+          0.8248,
+          0.2187
+        ]
+      }
+    },
+    "C_two_extra_features": {
+      "standard": {
+        "precision": 0.6316,
+        "recall": 0.75,
+        "f1": 0.6857,
+        "fpr": 0.00898,
+        "tp": 120,
+        "fp": 70,
+        "fn": 40,
+        "tn": 7725,
+        "per_seed_precision_mean_std": [
+          0.6674,
+          0.1547
+        ],
+        "per_seed_recall_mean_std": [
+          0.8067,
+          0.1513
+        ],
+        "fp_that_are_typo_recoveries": 53
+      },
+      "familiar_ip": {
+        "precision": 0.5484,
+        "recall": 0.5312,
+        "f1": 0.5397,
+        "fpr": 0.00898,
+        "tp": 85,
+        "fp": 70,
+        "fn": 75,
+        "tn": 7725,
+        "per_seed_precision_mean_std": [
+          0.5879,
+          0.1279
+        ],
+        "per_seed_recall_mean_std": [
+          0.5987,
+          0.2225
+        ]
+      }
+    },
+    "D_extra_features_and_gate": {
+      "standard": {
+        "precision": 0.8451,
+        "recall": 0.75,
+        "f1": 0.7947,
+        "fpr": 0.00282,
+        "tp": 120,
+        "fp": 22,
+        "fn": 40,
+        "tn": 7773,
+        "per_seed_precision_mean_std": [
+          0.8722,
+          0.1356
+        ],
+        "per_seed_recall_mean_std": [
+          0.8067,
+          0.1513
+        ],
+        "fp_that_are_typo_recoveries": 0
+      },
+      "familiar_ip": {
+        "precision": 0.8167,
+        "recall": 0.6125,
+        "f1": 0.7,
+        "fpr": 0.00282,
+        "tp": 98,
+        "fp": 22,
+        "fn": 62,
+        "tn": 7773,
+        "per_seed_precision_mean_std": [
+          0.8445,
+          0.1475
+        ],
+        "per_seed_recall_mean_std": [
+          0.6916,
+          0.2527
+        ]
+      }
+    }
+  },
+  "holdout": {
+    "baseline": {
+      "standard": {
+        "precision": 0.4132,
+        "recall": 0.7656,
+        "f1": 0.5367,
+        "fpr": 0.02263,
+        "tp": 245,
+        "fp": 348,
+        "fn": 75,
+        "tn": 15029,
+        "per_seed_precision_mean_std": [
+          0.4457,
+          0.1454
+        ],
+        "per_seed_recall_mean_std": [
+          0.8288,
+          0.1739
+        ],
+        "fp_that_are_typo_recoveries": 278
+      },
+      "familiar_ip": {
+        "precision": 0.3927,
+        "recall": 0.7031,
+        "f1": 0.5039,
+        "fpr": 0.02263,
+        "tp": 225,
+        "fp": 348,
+        "fn": 95,
+        "tn": 15029,
+        "per_seed_precision_mean_std": [
+          0.4264,
+          0.1416
+        ],
+        "per_seed_recall_mean_std": [
+          0.7826,
+          0.2277
+        ]
+      }
+    },
+    "A_typo_gate_same_threshold": {
+      "standard": {
+        "precision": 0.7778,
+        "recall": 0.7656,
+        "f1": 0.7717,
+        "fpr": 0.00455,
+        "tp": 245,
+        "fp": 70,
+        "fn": 75,
+        "tn": 15307,
+        "per_seed_precision_mean_std": [
+          0.796,
+          0.0982
+        ],
+        "per_seed_recall_mean_std": [
+          0.8288,
+          0.1739
+        ],
+        "fp_that_are_typo_recoveries": 0
+      },
+      "familiar_ip": {
+        "precision": 0.7595,
+        "recall": 0.6906,
+        "f1": 0.7234,
+        "fpr": 0.00455,
+        "tp": 221,
+        "fp": 70,
+        "fn": 99,
+        "tn": 15307,
+        "per_seed_precision_mean_std": [
+          0.7791,
+          0.1067
+        ],
+        "per_seed_recall_mean_std": [
+          0.7683,
+          0.2213
+        ]
+      }
+    },
+    "B_typo_gate_retuned_threshold": {
+      "standard": {
+        "precision": 0.7818,
+        "recall": 0.8063,
+        "f1": 0.7938,
+        "fpr": 0.00468,
+        "tp": 258,
+        "fp": 72,
+        "fn": 62,
+        "tn": 15305,
+        "per_seed_precision_mean_std": [
+          0.7928,
+          0.0973
+        ],
+        "per_seed_recall_mean_std": [
+          0.8584,
+          0.143
+        ],
+        "fp_that_are_typo_recoveries": 0
+      },
+      "familiar_ip": {
+        "precision": 0.7655,
+        "recall": 0.7344,
+        "f1": 0.7496,
+        "fpr": 0.00468,
+        "tp": 235,
+        "fp": 72,
+        "fn": 85,
+        "tn": 15305,
+        "per_seed_precision_mean_std": [
+          0.7778,
+          0.1068
+        ],
+        "per_seed_recall_mean_std": [
+          0.8057,
+          0.2018
+        ]
+      }
+    },
+    "C_two_extra_features": {
+      "standard": {
+        "precision": 0.6713,
+        "recall": 0.7469,
+        "f1": 0.7071,
+        "fpr": 0.00761,
+        "tp": 239,
+        "fp": 117,
+        "fn": 81,
+        "tn": 15260,
+        "per_seed_precision_mean_std": [
+          0.7015,
+          0.1447
+        ],
+        "per_seed_recall_mean_std": [
+          0.8053,
+          0.1557
+        ],
+        "fp_that_are_typo_recoveries": 70
+      },
+      "familiar_ip": {
+        "precision": 0.5761,
+        "recall": 0.4969,
+        "f1": 0.5336,
+        "fpr": 0.00761,
+        "tp": 159,
+        "fp": 117,
+        "fn": 161,
+        "tn": 15260,
+        "per_seed_precision_mean_std": [
+          0.6168,
+          0.1606
+        ],
+        "per_seed_recall_mean_std": [
+          0.5553,
+          0.2081
+        ]
+      }
+    },
+    "D_extra_features_and_gate": {
+      "standard": {
+        "precision": 0.8241,
+        "recall": 0.7469,
+        "f1": 0.7836,
+        "fpr": 0.00332,
+        "tp": 239,
+        "fp": 51,
+        "fn": 81,
+        "tn": 15326,
+        "per_seed_precision_mean_std": [
+          0.8345,
+          0.0899
+        ],
+        "per_seed_recall_mean_std": [
+          0.8053,
+          0.1557
+        ],
+        "fp_that_are_typo_recoveries": 0
+      },
+      "familiar_ip": {
+        "precision": 0.8031,
+        "recall": 0.65,
+        "f1": 0.7185,
+        "fpr": 0.00332,
+        "tp": 208,
+        "fp": 51,
+        "fn": 112,
+        "tn": 15326,
+        "per_seed_precision_mean_std": [
+          0.8107,
+          0.1008
+        ],
+        "per_seed_recall_mean_std": [
+          0.7303,
+          0.2309
+        ]
+      }
+    }
+  }
+}
